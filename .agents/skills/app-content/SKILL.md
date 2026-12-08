@@ -30,11 +30,15 @@ Kapitel `von-der-zelle-zum-organismus` (Kapitel 2):
 
 ## Content structure
 
-Eine Seite = eine Kompetenz. Abschnitte mit gleichen ids: `einstieg` (etwas ansehen oder zuordnen, vor der Erklärung),
-`erklaerung`, `uebung` (Pflicht, Rückmeldung je Fehler), optional `versuch` (Anleitung für Klasse oder Zuhause mit
-Sicherheitshinweis). Höchstens 350 Wörter Lesetext je Seite. Kapitel enden mit einem Rückblick. Mikrofoto-Seiten zeigen
-die Zoom-Größenleiste (`mikroskop`, `praeparat`, `tierzelle-pflanzenzelle`, `ebenen`), `kennzeichen` nicht.
-Keine Rahmenhandlung; wiederkehrendes Bild ist die Zoom-Größenleiste.
+Eine Seite = eine Kompetenz. Seitendateien: `src/leben-unter-dem-mikroskop/{kennzeichen,mikroskop,praeparat}.yaml`,
+`src/von-der-zelle-zum-organismus/{tierzelle-pflanzenzelle,ebenen}.yaml`. Abschnitte mit festen ids: `einstieg` (etwas
+ansehen, vor der Erklärung), dann sprechende ids je Seite (z. B. `teile`, `ausprobieren`, `zeichnen`, `vergleich`,
+`pflanze`, `mensch`), `versuch` (nur `praeparat`: Anleitung mit Sicherheitshinweis), `uebung` (Pflicht), `rueckblick`
+(letzte Seite eines Kapitels, ein `note`-Kasten „Das kannst du jetzt"). Höchstens 350 Wörter Lesetext je Seite und höchstens 4
+Textblöcke (Definitionen zählen mit) hintereinander: Bild, Tabelle oder Aufgabe dazwischen. Fachwörter stehen als
+`definition` vor ihrem ersten Gebrauch auf der Seite. Es gibt keine Datendateien in `src/data/`: alle Übungen stehen in der Seitendatei.
+Die Zoom-Größenleiste (`zoom-leiste-{cm,mm,um}.svg`, aktive Stufe = Zeiger) steht auf `mikroskop`, `praeparat`,
+`tierzelle-pflanzenzelle`, `ebenen`, nicht auf `kennzeichen`. Keine Rahmenhandlung. `scope` ist nicht gesetzt.
 
 ## Terminology
 
@@ -49,24 +53,35 @@ Nur Deutsch. Keine Sprachausgabe.
 
 ## Exercise patterns
 
-- Prüfen am Fall: `multiple-choice`/`true-false`, Grund je Antwort; Daten `src/data/dinge.yaml`.
-- Teile benennen: `labelled-figure` + `matching` Teil ↔ Aufgabe; Daten `src/data/teile.yaml`.
-- Schritte ordnen: `ordering` (ordering+ vermerkt; heute das einfache `ordering`); Daten `src/data/schritte.yaml`.
-- Fehler finden: `multiple-choice` mit Bild als `material`.
-- Vergleichen: `table` Vergleichsschema Tierzelle/Pflanzenzelle; Daten `src/data/zelltypen.yaml`.
-Falsche Antworten haben je einen eigenen Hinweis mit typischer Fehlvorstellung („Pflanzen leben nicht", „Tierzellen
-haben keinen Kern").
+Jede Seite endet mit `uebung`, 4-6 Aufgaben, mindestens eine `number` (Zahl tippen, `mistakes` für typische Fehler) und
+eine Aufgabe, die Gründe verlangt. Jede falsche Option hat ein `info` mit Fehlvorstellung und Grund.
+- Prüfen am Fall: `multiple-choice`/`single-choice`/`true-false`, Beispiel `kennzeichen` → `lebewesen-auswahl`, `wolke-pruefen`.
+- Teile benennen: `labelled-figure` (Legende) in der Erklärung, in der Aufgabe `matching` mit `pairsFrom: material`
+  und `legend: false`, Beispiel `mikroskop` → `teile-benennen`, `tierzelle-pflanzenzelle` → `pflanzenzelle-benennen`.
+- Schritte/Ebenen ordnen: `ordering` (ordering+ noch nicht verfügbar, dann vermerkt), Beispiel `praeparat` → `praeparat-schritte`, `ebenen` → `ebenen-ordnen`.
+- Fehler finden: `multiple-choice` mit Bild als `material`, Beispiel `praeparat` → `zeichenfehler`.
+- Am Modell beobachten: Übung nach der Komponente `MikroskopZoom`, Beispiel `mikroskop` → `ausschnitt-40x`.
+- Vergleichen: `table` Tierzelle/Pflanzenzelle auf `tierzelle-pflanzenzelle`.
+- Rechnen: Vergrößerung = Okular × Objektiv (`vergroesserung-rechnen`, `vergroesserung-titel`), Zellen pro mm (`zellen-pro-mm`).
+Typische Fehlvorstellungen in den Rückmeldungen: „Pflanzen leben nicht" (bewegen sich nicht), „Tierzellen haben keinen Kern",
+„alle Pflanzenzellen haben Chloroplasten", „Wachsen und Bewegen genügt für Leben", „Gewebe = Organ".
 
 ## Figures
 
-Bilder in `src/images/`; jedes fremde mit Quelle, Urheber, Lizenz, Link (Medienübersicht). Erlaubt: gemeinfrei, CC0,
-CC BY, CC BY-SA. Fotos mindestens 1200 px breit, unter etwa 300 kB, Alternativtext sagt, was man sehen soll.
-Zeichnungen: Fable-Agent, SVG, CC BY-SA 4.0, Urheber Oliver Jägle, kein Text im SVG (Beschriftung über
-`labelled-figure`), unten rechts ca. 35 Einheiten frei fürs Lizenz-Abzeichen, Kontrast mindestens 4,5:1.
-Zoom-Größenleiste: wiederkehrendes Bild, Stufen cm | mm | µm, feste Farben je Stufe: cm #B85400 (Orange), mm #1F6FB2 (Blau), µm #7A3E9D (Violett), nm #1A7F54 (Grün, gestrichelt, kommt in
-K3); Strichmarken cm=3 große, mm=6 mittlere, µm=10 feine, nm=Punkte; Dateien `src/images/zoom-leiste-{cm,mm,um}.svg`, die
-aktive Stufe ist gefüllt, Zeiger darüber. Komponente `MikroskopZoom` mit vorgerenderter Bildfolge. 3D: Zelle als GLB in `assets/3d/`.
-Keine Organ-Fotos von Tieren; Treppe der Ebenen an einer Pflanze mit Fotos und am Menschen als Zeichnung.
+Eigene Zeichnungen (Fable-Agent, SVG, CC BY-SA 4.0, Urheber Oliver Jägle, kein Text im SVG, unten rechts ca. 35 Einheiten frei,
+Beschriftung über `labelled-figure` mit Marken): `src/images/` `kerze`, `mikroskop-schema`, `zoom-leiste-{cm,mm,um}`,
+`zwiebel-{4x,10x,40x}` (nur Vorlage, derzeit nicht eingebaut), `zeichnung-gut`, `zeichnung-fehler`, `zelle-tier`,
+`zelle-pflanze`, `pflanze-{2-gewebe,3-blatt,4-spross,5-pflanze}`. Körperumriss `koerper-umriss`, `koerper-verdauung-mit-umriss`:
+kopiert aus lernapps/biologie-koerper (Herkunft im Dateikopf), nicht ändern.
+Fotos (Wikimedia Commons, Quelle mit Link und Urheber in `source`): `zwiebel-40x-foto.jpg` (loganrickert, CC BY 2.0),
+`mundschleimhaut.jpg` (Mulletsrokk, CC BY-SA 3.0); beide verkleinert, mindestens 1200 px breit, unter 300 kB. Fotos ohne
+Maßstab nennen keine Maßangabe in der Bildunterschrift.
+Zoom-Größenleiste: wiederkehrendes Bild, Stufen cm | mm | µm | nm, feste Farben je Stufe: cm #B85400, mm #1F6FB2, µm #7A3E9D,
+nm #1A7F54 (blass, gestrichelt, kommt in K3); Strichmarken cm=3 große, mm=6 mittlere, µm=10 feine, nm=Punkte; Zeiger über der
+aktiven Stufe. Komponente `MikroskopZoom` (`src/components/`, zeichnet die Zwiebelhaut selbst, ohne Bilddateien,
+Logik und Test in `MikroskopZoom.ts` und `.test.ts`; Objektive 4×, 10×, 40×, Okular 10×, Sichtfeld 18 mm / Objektiv).
+3D: `assets/3d/pflanzenzelle.glb` (CC BY-SA 4.0) mit Ansichten in `src/images/zelle-3d-ansichten.jpg`.
+Keine Organ-Fotos von Tieren. Hohe Bilder (Körperumriss) möglichst klein halten.
 
 ## Sources
 
