@@ -34,6 +34,12 @@ blocks:
         caption: "Ebene 2: Viele gleiche Zellen mit derselben Aufgabe bilden ein Gewebe."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
+      - type: text
+        text: |
+          Warum bilden Zellen Gewebe? Viele gleiche Zellen schaffen eine Aufgabe besser als eine einzelne, wie viele
+          Hände beim Tragen. Muskelzellen sind zum Beispiel lang und können sich zusammenziehen. Viele davon nebeneinander
+          ziehen stark. Hautzellen liegen dicht und schützen. Blattzellen haben viele Chloroplasten und bilden Zucker.
+          Jeder Bau passt zur Aufgabe.
       - type: definition
         term: Ebene
         explanation: Eine Stufe im Aufbau eines Lebewesens, von der Zelle bis zum ganzen Lebewesen.
@@ -48,7 +54,7 @@ blocks:
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organ
-        explanation: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker.
+        explanation: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten Haut, Blattgrün-Gewebe und Leitungsbahnen zusammen.
       - type: figure
         image: images/pflanze-4-spross.svg
         alt: "Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze."
@@ -57,7 +63,7 @@ blocks:
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organsystem
-        explanation: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung.
+        explanation: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung. Der Mund zerkleinert, der Magen mischt, der Darm nimmt Nährstoffe auf. Keines schafft das allein.
       - type: figure
         image: images/pflanze-5-pflanze.svg
         alt: "Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber."
@@ -131,19 +137,19 @@ blocks:
             info: "Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze."
         explanation: "Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ."
       - type: single-choice
-        id: buche-herbst
-        text: "Eine Buche wirft im Herbst alle Blätter ab und lebt weiter. Blätter bilden aber Zucker. Wie passt das zusammen?"
+        id: herzmuskel
+        text: "Herzmuskelzellen sind lang, ziehen sich zusammen und sind fest miteinander verbunden. Was folgt daraus für das Herz?"
         options:
-          - text: Im Winter lebt die Buche von Vorräten und bildet im Frühjahr neue Blätter.
+          - text: Viele solche Zellen als Gewebe ziehen gemeinsam stark und pumpen das Blut durch den Körper.
             correct: true
-            info: "Die Buche speichert Zucker und Stärke in Stamm und Wurzeln und verbraucht sie im Winter."
-          - text: Es passt nicht, denn Blätter bilden gar keinen Zucker.
+            info: "Gleicher Bau, gleiche Aufgabe: Zusammen sind die Zellen stark genug."
+          - text: Jede Zelle pumpt für sich allein, die Verbindung zu den anderen ist unwichtig.
             correct: false
-            info: "Blätter bilden mit Licht Traubenzucker. Das ist ihre wichtigste Aufgabe."
-          - text: Es passt nicht, denn Bäume brauchen zum Leben keine Blätter.
+            info: "Erst die feste Verbindung lässt viele Zellen gemeinsam ziehen."
+          - text: Die langen Zellen speichern Zucker, das Herz ist darum ein Vorratsgewebe.
             correct: false
-            info: "Ohne neue Blätter im Frühjahr würde der Baum verhungern."
-        explanation: "Blätter sind die Zuckerquelle. Im Winter hilft der Vorrat."
+            info: "Lang und zusammenziehbar passt zur Bewegung, nicht zum Speichern."
+        explanation: "Der Bau der Zellen passt zur Aufgabe des Gewebes und des Organs."
   - type: section
     id: rueckblick
     title: Rückblick auf das Kapitel

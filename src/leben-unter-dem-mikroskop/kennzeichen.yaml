@@ -32,26 +32,26 @@ blocks:
         explanation: Ein Lebewesen reagiert auf Reize wie Licht oder Berührung.
       - type: table
         caption: Die sechs Kennzeichen des Lebendigen
-        header: [Kennzeichen, Das heißt, Beispiel]
+        header: [Kennzeichen, Das heißt, Wozu braucht es ein Lebewesen?]
         rows:
           - - "Bewegung"
-            - "Es bewegt sich selbst, auch ganz langsam."
-            - "Eine Schnecke kriecht. Ein Vogel fliegt."
+            - "Es bewegt sich selbst, auch langsam. Eine Schnecke kriecht, ein Vogel fliegt."
+            - "Es kann Nahrung suchen und Gefahr ausweichen."
           - - "Reizbarkeit"
-            - "Es reagiert auf Reize wie Licht oder Berührung."
-            - "Ein Hund bellt, wenn es klingelt."
+            - "Es reagiert auf Reize wie Licht oder Berührung. Tiere haben dafür Sinnesorgane, zum Beispiel Augen, Ohren oder Tasthaare."
+            - "Es merkt, wo Nahrung oder Gefahr ist, und kann reagieren."
           - - "Stoffwechsel"
-            - "Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab."
-            - "Ein Baum nimmt Wasser auf und bildet Zucker."
+            - "Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. Ein Baum nimmt Wasser auf und bildet Zucker."
+            - "Es gewinnt daraus Energie und Baustoffe für den eigenen Körper."
           - - "Wachstum und Entwicklung"
-            - "Es wird größer und verändert sich."
-            - "Aus einer Kaulquappe wird ein Frosch."
+            - "Es wird größer und verändert sich. Aus einer Kaulquappe wird ein Frosch."
+            - "Aus einem kleinen Anfang wird ein Lebewesen, das alles kann."
           - - "Fortpflanzung"
-            - "Lebewesen einer Art bekommen Nachkommen."
-            - "Eine Henne legt Eier, Küken schlüpfen."
+            - "Lebewesen einer Art bekommen Nachkommen. Eine Henne legt Eier, Küken schlüpfen."
+            - "Die Art bleibt bestehen, auch wenn einzelne Lebewesen sterben."
           - - "Aufbau aus Zellen"
-            - "Es besteht aus Zellen."
-            - "Ein Blatt besteht aus vielen kleinen Zellen."
+            - "Es besteht aus Zellen. Ein Blatt besteht aus vielen kleinen Zellen."
+            - "Jede Zelle ist ein Baustein mit eigenen Aufgaben, wie ein Stein in einer Mauer."
       - type: definition
         term: Lebewesen
         explanation: Ein Lebewesen zeigt alle sechs Kennzeichen des Lebendigen, wenigstens in einem Abschnitt seines Lebens. Bei der Fortpflanzung zählt die Art. Nicht jedes einzelne Tier muss Nachkommen haben.
@@ -130,19 +130,19 @@ blocks:
         hint: "Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens."
         explanation: "Ding A und Ding C zeigen alle sechs Kennzeichen. Ding B fehlen vier."
       - type: single-choice
-        id: fremdes-ding
-        text: "Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop findet er keine einzige Zelle. Lebt es?"
+        id: tasthaare
+        text: "Eine Katze hat lange, empfindliche Tasthaare an der Schnauze. Wozu nützt ihr dieser Bau?"
         options:
-          - text: "Ja, denn fünf von sechs Kennzeichen sind schon genug."
-            correct: false
-            info: "Die Regel heißt: alle sechs."
-          - text: "Ja, denn es nimmt Stoffe auf, wie es auch Tiere tun."
-            correct: false
-            info: "Stoffe aufzunehmen reicht nicht. Auch eine Maschine kann Strom aufnehmen."
-          - text: "Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen."
+          - text: Die Haare spüren Berührung, so findet die Katze im Dunkeln den Weg.
             correct: true
-            info: "Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen."
-        explanation: "Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen."
+            info: "Tasthaare sind Sinnesorgane. Sie nehmen Reize auf. Das ist Reizbarkeit."
+          - text: Die Haare halten die Schnauze warm, wenn die Katze schläft.
+            correct: false
+            info: "Zum Wärmen dient das dichte Fell. Tasthaare sind lang, dünn und sehr empfindlich."
+          - text: Die Haare machen die Katze schneller, wenn sie rennt.
+            correct: false
+            info: "Tasthaare haben nichts mit der Geschwindigkeit zu tun. Sie spüren Reize."
+        explanation: "Der Bau (lang, dünn, empfindlich) passt zur Aufgabe: Reize aufnehmen."
       - type: multiple-choice
         id: hefe-teig
         text: "Hefeteig in einer warmen Schüssel hebt sich und bildet Blasen. Dieselbe Menge im Kühlschrank bleibt flach. Was folgt daraus? Wähle alle richtigen aus."

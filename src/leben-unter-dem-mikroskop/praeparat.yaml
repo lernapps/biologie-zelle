@@ -37,6 +37,10 @@ blocks:
           4. Setze das Deckglas schräg an und lasse es langsam sinken.
           5. Sauge überschüssiges Wasser am Rand mit Filterpapier ab.
           6. Schaue zuerst mit dem kleinsten Objektiv.
+
+          **Warum so?** Das Häutchen ist hauchdünn, damit Licht hindurchgeht. Das Wasser hält die Zellen frisch. Das Deckglas
+          drückt das Wasser flach, damit das Bild überall scharf ist, und schützt das Objektiv vor Wasser. Du setzt es
+          schräg an, damit die Luft entweichen kann. Sonst bleiben Luftblasen.
       - type: definition
         term: Frischpräparat
         explanation: Ein Präparat aus frischem, lebendem Material. Es liegt in Wasser auf dem Objektträger und wird nicht haltbar gemacht.
@@ -62,10 +66,10 @@ blocks:
         text: |
           Eine biologische Zeichnung zeigt, was wichtig ist. Dafür gelten Regeln:
 
-          - Zeichne mit einem spitzen Bleistift und nur Umrisse. Male nichts aus und schraffiere nicht.
-          - Zeichne wenige, typische Zellen. Nicht das ganze Bild.
-          - Beschrifte mit geraden, waagerechten Linien. Sie kreuzen sich nicht. Die Wörter stehen rechts.
-          - Schreibe darunter einen Titel und die Vergrößerung, zum Beispiel „Zwiebelhaut, 100-fach“.
+          - Zeichne mit einem spitzen Bleistift nur Umrisse, denn Ausmalen und Schraffur verdecken, was man erkennen soll.
+          - Zeichne wenige, typische Zellen, denn so bleibt die Zeichnung klar.
+          - Beschrifte mit geraden, waagerechten Linien, die sich nicht kreuzen, denn so ist klar, welches Wort zu welchem Teil gehört.
+          - Schreibe darunter einen Titel und die Vergrößerung, denn so weiß jeder, was und wie groß es ist, zum Beispiel „Zwiebelhaut, 100-fach“.
   - type: section
     id: versuch
     title: Mach es selbst
@@ -124,6 +128,20 @@ blocks:
             correct: false
             info: "Ein Fleck auf dem Deckglas würde wie das Präparat wandern."
         explanation: "Der Fleck verrät seinen Ort: Er bewegt sich mit dem Teil, an dem er sitzt."
+      - type: single-choice
+        id: ohne-deckglas
+        text: "Mia lässt das Deckglas weg und schwenkt das Objektiv 40× ein. Was kann passieren?"
+        options:
+          - text: Das Objektiv kann das Wasser berühren, und das Bild ist an den Rändern unscharf.
+            correct: true
+            info: "Das Deckglas schützt das Objektiv vor Wasser und macht die Fläche flach, so wird das Bild überall scharf."
+          - text: Nichts, denn das Deckglas macht die Zellen nur größer.
+            correct: false
+            info: "Vergrößern können nur die Linsen. Das Deckglas hält das Wasser flach und schützt."
+          - text: Das Licht geht nicht mehr durch, das Bild bleibt schwarz.
+            correct: false
+            info: "Wasser und Häutchen lassen Licht durch. Das Bild ist nur schlechter."
+        explanation: "Ein Deckglas hält das Wasser flach und schützt das Objektiv."
       - type: matching
         id: versuch-planen
         text: "Du vermutest: Iod macht die Zellkerne einer Zwiebelhaut sichtbar. Ordne die Teile des Versuchs zu. Eine Möglichkeit rechts gehört zu keinem Teil."

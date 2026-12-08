@@ -111,6 +111,28 @@ blocks:
     id: pflanzenteile
     title: Nur in Pflanzenzellen
     blocks:
+      - type: table
+        caption: Teile der Zelle, ihre Aufgaben und warum sie so gebaut sind
+        header: [Teil und Bau, Aufgabe, Warum so gebaut?]
+        rows:
+          - - "Zellmembran: eine hauchdünne Haut um die Zelle"
+            - "Sie lässt Nährstoffe hinein und Abfall hinaus."
+            - "Die Zelle braucht Nachschub, aber nicht alles darf hinein. Eine dünne Haut mit kleinen Durchlässen wählt aus."
+          - - "Zellplasma: eine zähe, wässrige Masse"
+            - "Hier laufen viele Vorgänge der Zelle ab. Die Teile liegen darin."
+            - "Wasser erlaubt, dass Stoffe sich treffen. Die Teile bleiben an ihrem Platz, weil die Masse zäh ist."
+          - - "Zellkern: eine Kugel mit eigener Hülle"
+            - "Er steuert die Zelle und trägt die Erbinformation."
+            - "Die Zelle braucht eine Bauanleitung. Die Hülle schützt sie wie eine Mappe im Schrank."
+          - - "Zellwand: eine feste Schicht außen, nur bei Pflanzen"
+            - "Sie stützt die Zelle und gibt ihr die Form."
+            - "Pflanzen haben kein Skelett. Die festen Wände vieler Zellen halten Stängel und Blätter aufrecht."
+          - - "Vakuole: ein großer Raum voller Wasser"
+            - "Sie speichert Wasser und drückt die Zelle prall gegen die Zellwand."
+            - "Der Wasserdruck macht die Zelle steif, wie bei einem prall gefüllten Ballon. Fehlt Wasser, welkt die Pflanze."
+          - - "Chloroplast: ein grünes Körperchen, nur in grünen Teilen"
+            - "Er fängt Licht ein und bildet Traubenzucker."
+            - "Der grüne Farbstoff fängt Licht auf. Darum liegen Chloroplasten in Blättern, die im Licht stehen, aber nicht in Wurzeln im Dunkeln."
       - type: definition
         term: Vakuole
         explanation: Ein Raum in der Zelle, gefüllt mit Zellsaft. In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
@@ -185,19 +207,19 @@ blocks:
             info: "Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten."
         explanation: "Chloroplasten bilden sich, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen."
       - type: single-choice
-        id: zelle-bestimmen
-        text: "Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?"
+        id: topfpflanze
+        text: "Eine Topfpflanze lässt die Blätter hängen. Nach dem Gießen richtet sie sich nach einigen Stunden wieder auf. Was geschieht in ihren Zellen?"
         options:
-          - text: "Lena hat recht, denn eine Zelle ohne grüne Körperchen ist eine Tierzelle."
-            correct: false
-            info: "Tierzellen haben keine Zellwand. Diese Zelle hat eine."
-          - text: "Das lässt sich nicht sagen, denn die Farbe ist hier das wichtigste Merkmal."
-            correct: false
-            info: "Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr."
-          - text: "Es ist keine Tierzelle, sondern wohl eine Pflanzenzelle aus einem dunklen Teil, etwa der Zwiebel."
+          - text: Die Vakuolen füllen sich mit Wasser und drücken die Zellen prall gegen die Zellwand.
             correct: true
-            info: "Zellwand und große Vakuole sprechen für eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten."
-        explanation: "Zellwand und große Vakuole entscheiden, nicht die Farbe."
+            info: "Der Wasserdruck in den Zellen hält die Pflanze steif. Ohne Wasser fällt sie zusammen."
+          - text: Die Zellwände wachsen in den Stunden nach dem Gießen kräftig nach.
+            correct: false
+            info: "Zellwände wachsen langsam. Sie sind schon vorher da. Das Aufrichten kommt vom Wasserdruck."
+          - text: Die Chloroplasten pumpen das Gießwasser in die Blätter hoch.
+            correct: false
+            info: "Chloroplasten fangen Licht ein. Das Wasser füllt die Vakuolen."
+        explanation: "Der Bau von Zellwand und Vakuole erklärt das Welken und das Aufrichten."
       - type: number
         id: zellen-pro-mm
         text: "Eine Zelle der Mundschleimhaut ist etwa 50 µm groß. Wie viele solche Zellen passen nebeneinander auf 1 mm? Tippe die Zahl."
