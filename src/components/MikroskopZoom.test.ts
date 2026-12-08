@@ -2,6 +2,7 @@ import { expect, test } from "vite-plus/test";
 import {
   blurPx,
   cells,
+  direction,
   fieldWidthUm,
   fill,
   isSharp,
@@ -58,4 +59,13 @@ test("starting with a strong objective breaks the rule", () => {
 
 test("fill replaces placeholders and keeps unknown ones", () => {
   expect(fill("{n}-fach {x}", { n: 100 })).toBe("100-fach {x}");
+});
+
+test("direction says which way to turn", () => {
+  for (const objective of [4, 10, 40]) {
+    const point = sharpPoint(objective);
+    expect(direction(point, objective)).toBe("sharp");
+    expect(direction(point - 20, objective)).toBe("low");
+    expect(direction(point + 20, objective)).toBe("high");
+  }
 });

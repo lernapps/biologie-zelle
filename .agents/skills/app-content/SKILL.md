@@ -63,8 +63,9 @@ Bilder in `src/images/`; jedes fremde mit Quelle, Urheber, Lizenz, Link (Medien�
 CC BY, CC BY-SA. Fotos mindestens 1200 px breit, unter etwa 300 kB, Alternativtext sagt, was man sehen soll.
 Zeichnungen: Fable-Agent, SVG, CC BY-SA 4.0, Urheber Oliver Jägle, kein Text im SVG (Beschriftung über
 `labelled-figure`), unten rechts ca. 35 Einheiten frei fürs Lizenz-Abzeichen, Kontrast mindestens 4,5:1.
-Zoom-Größenleiste: wiederkehrendes Bild, Stufen cm | mm | µm, feste Farben je Stufe (genaue Werte: siehe Musterseite
-`mikroskop`, hier nachtragen). Komponente `MikroskopZoom` mit vorgerenderter Bildfolge. 3D: Zelle als GLB in `assets/3d/`.
+Zoom-Größenleiste: wiederkehrendes Bild, Stufen cm | mm | µm, feste Farben je Stufe: cm #B85400 (Orange), mm #1F6FB2 (Blau), µm #7A3E9D (Violett), nm #1A7F54 (Grün, gestrichelt, kommt in
+K3); Strichmarken cm=3 große, mm=6 mittlere, µm=10 feine, nm=Punkte; Dateien `src/images/zoom-leiste-{cm,mm,um}.svg`, die
+aktive Stufe ist gefüllt, Zeiger darüber. Komponente `MikroskopZoom` mit vorgerenderter Bildfolge. 3D: Zelle als GLB in `assets/3d/`.
 Keine Organ-Fotos von Tieren; Treppe der Ebenen an einer Pflanze mit Fotos und am Menschen als Zeichnung.
 
 ## Sources

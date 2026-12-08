@@ -19,7 +19,13 @@ export function sharpPoint(objective: number): number {
 /** Blur in pixels for a focus setting; 0 within the sharp zone. */
 export function blurPx(focus: number, objective: number): number {
   const distance = Math.abs(focus - sharpPoint(objective));
-  return distance <= 3 ? 0 : Math.round(Math.min(3, (distance - 3) / 10) * 10) / 10;
+  return distance <= 5 ? 0 : Math.round(Math.min(3, (distance - 5) / 10) * 10) / 10;
+}
+
+/** Which way to turn: "low" (turn up), "high" (turn back) or "sharp". */
+export function direction(focus: number, objective: number): "low" | "high" | "sharp" {
+  if (isSharp(focus, objective)) return "sharp";
+  return focus < sharpPoint(objective) ? "low" : "high";
 }
 
 export function isSharp(focus: number, objective: number): boolean {

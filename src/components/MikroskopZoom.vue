@@ -7,6 +7,7 @@ import { computed, ref, useId } from "vue";
 import {
   blurPx,
   cells,
+  direction,
   fieldWidthUm,
   fill,
   isSharp,
@@ -33,8 +34,10 @@ const props = defineProps<{
   scaleText: string;
   /** The message when the picture is sharp. */
   sharpText: string;
-  /** The message when the picture is blurred. */
-  blurryText: string;
+  /** The message when the picture is blurred and the slider is too far left. */
+  tooLowText: string;
+  /** The message when the picture is blurred and the slider is too far right. */
+  tooHighText: string;
   /** The message when the learner started with a strong objective. */
   ruleText: string;
   /** The names of the size levels in the order centimetres, millimetres, micrometres. */
@@ -132,7 +135,9 @@ function onFocus(): void {
       {{ fill(magnificationText, { n: magnification(eyepiece, objective) }) }}
       · {{ fill(fieldText, { w: lengthText(Math.round(widthUm)) }) }}
     </p>
-    <p class="mz-status" aria-live="polite">{{ sharp ? sharpText : blurryText }}</p>
+    <p class="mz-status" aria-live="polite">
+      {{ sharp ? sharpText : direction(focus, objective) === "low" ? tooLowText : tooHighText }}
+    </p>
     <p v-if="tooStrong" class="mz-rule">{{ ruleText }}</p>
   </div>
 </template>
