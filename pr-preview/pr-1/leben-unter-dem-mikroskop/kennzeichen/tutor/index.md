@@ -105,7 +105,7 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
   - ✓ Der Champignon aus dem Supermarkt – Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen.
   - ✗ Ein Roboterstaubsauger, der Hindernissen ausweicht – Er bewegt sich und reagiert auf Reize, besteht aber nicht aus Zellen.
   - ✓ Die Hefe im Brotteig – Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich.
-  - ✗ Ein Eiszapfen, der jeden Tag länger wird – Er besteht nicht aus Zellen.
+  - ✗ Ein Stück Holz vom gefällten Baum – Holz besteht aus Resten toter Zellen und wächst nicht mehr.
   - ✓ Der trockene Samen einer Bohne – Er ruht, aber er keimt und wächst zur Pflanze.
 - Lösung: Der Champignon aus dem Supermarkt; Die Hefe im Brotteig; Der trockene Samen einer Bohne
 - Erklärung: Lebewesen zeigen alle sechs Kennzeichen.
@@ -115,20 +115,20 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 
 - Aufgabe: Welches Kennzeichen des Lebendigen zeigt die Beobachtung? Zwei der Wörter rechts sind keine Kennzeichen.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Blätter einer Mimose klappen zusammen, wenn man sie anstupst. – Reizbarkeit; Ein Fisch nimmt Sauerstoff aus dem Wasser auf und gibt Kohlenstoffdioxid ab. – Stoffwechsel; Ein Eichhörnchen bringt im Frühjahr Junge zur Welt. – Fortpflanzung; Unter dem Mikroskop besteht ein Zwiebelhäutchen aus lauter kleinen Kammern. – Aufbau aus Zellen
+- Lösung: Die Blätter einer Mimose klappen zusammen, wenn man sie anstupst. – Reizbarkeit; Ein Fisch frisst Algen und baut daraus seinen eigenen Körper auf. – Stoffwechsel; Ein Eichhörnchen bringt im Frühjahr Junge zur Welt. – Fortpflanzung; Unter dem Mikroskop besteht ein Zwiebelhäutchen aus lauter kleinen Kammern. – Aufbau aus Zellen
 - Erklärung: Größe und Farbe gehören nicht zu den sechs Kennzeichen.
 - Link: [../?via=tutor#kennzeichen-zuordnen](../?via=tutor#kennzeichen-zuordnen)
 
 ### Aufgabe lebewesen-zaehlen
 
-- Aufgabe: In der Tabelle steht, was Forscher an drei Dingen über ihr ganzes Leben beobachtet haben. Wie viele der drei Dinge sind Lebewesen? Tippe die Zahl.
+- Aufgabe: In der Tabelle steht, was Forscher an drei unbekannten Dingen beobachtet haben. Wie viele der drei Dinge sind Lebewesen? Tippe die Zahl.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
-- Erklärung: Hase und Bohne zeigen alle sechs Kennzeichen. Dem Feuer fehlen vier. Verbrennen ist kein Stoffwechsel.
+- Erklärung: Ding A und Ding C zeigen alle sechs Kennzeichen. Ding B fehlen vier.
 - Tipp der App: Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens.
 - Typische Fehler und was die App sagt:
-  - 1: Die Bohne ruht lange, zeigt aber im Leben alle Kennzeichen. Zähle auch sie.
-  - 3: Dem Feuer fehlen vier Kennzeichen. Es ist kein Lebewesen.
+  - 1: Ding C ruht lange, zeigt aber insgesamt alle Kennzeichen. Zähle es mit.
+  - 3: Ding B zeigt nicht alle Kennzeichen. Es ist kein Lebewesen.
 - Link: [../?via=tutor#lebewesen-zaehlen](../?via=tutor#lebewesen-zaehlen)
 
 ### Aufgabe fremdes-ding
@@ -137,8 +137,8 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, denn fünf von sechs Kennzeichen sind schon genug. – Die Regel heißt: alle sechs.
-  - ✓ Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen. – Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen.
   - ✗ Ja, denn es nimmt Stoffe auf, wie es auch Tiere tun. – Stoffe aufzunehmen reicht nicht. Auch eine Maschine kann Strom aufnehmen.
+  - ✓ Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen. – Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen.
 - Lösung: Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen.
 - Erklärung: Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen.
 - Link: [../?via=tutor#fremdes-ding](../?via=tutor#fremdes-ding)
@@ -148,9 +148,9 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 - Aufgabe: Hefeteig in einer warmen Schüssel hebt sich und bildet Blasen. Dieselbe Menge im Kühlschrank bleibt flach. Was folgt daraus? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Teig dehnt sich aus, weil Wärme ihn aufbläst. – Das Gas stammt aus der Hefe.
+  - ✗ Der Teig hebt sich, weil warme Luft ihn allein aufbläst. – Das Gas stammt aus der Hefe.
   - ✓ Die Hefe hat Stoffwechsel und bildet im Warmen Gas. – Hefe baut Zucker um und gibt Gas ab.
-  - ✗ Die Hefe ist im Kühlschrank abgestorben. – Kälte macht Hefe nur langsam.
+  - ✗ Die Hefe ist im Kühlschrank abgestorben. – Kälte macht die Hefe langsam, aber nicht tot.
   - ✓ Kälte verlangsamt den Stoffwechsel der Hefe. – Im Kühlschrank arbeitet die Hefe nur langsam.
 - Lösung: Die Hefe hat Stoffwechsel und bildet im Warmen Gas.; Kälte verlangsamt den Stoffwechsel der Hefe.
 - Erklärung: Die Blasen zeigen den Stoffwechsel der Hefe.

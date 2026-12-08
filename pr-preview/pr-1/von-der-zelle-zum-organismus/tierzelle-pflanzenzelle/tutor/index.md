@@ -124,10 +124,10 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Aufgabe: Tom schaut das Zwiebelfoto an. Er sagt: „In den Zellen ohne dunklen Fleck fehlt der Zellkern. Die Zellen sind tot.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben. – Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle.
   - ✗ Diese Zellen sind Tierzellen, deshalb haben sie gar keinen Kern. – Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen.
-  - ✓ Der Kern liegt dort in einer anderen Ebene und ist nicht scharf zu sehen. – Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild.
-- Lösung: Der Kern liegt dort in einer anderen Ebene und ist nicht scharf zu sehen.
+  - ✓ Der Kern liegt dort wahrscheinlich in einer anderen Ebene und ist nicht scharf zu sehen. – Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild.
+  - ✗ Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben. – Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle.
+- Lösung: Der Kern liegt dort wahrscheinlich in einer anderen Ebene und ist nicht scharf zu sehen.
 - Erklärung: Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen.
 - Link: [../?via=tutor#tom-kern](../?via=tutor#tom-kern)
 
@@ -150,8 +150,8 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Lena hat recht, denn eine Zelle ohne grüne Körperchen ist eine Tierzelle. – Tierzellen haben keine Zellwand. Diese Zelle hat eine.
   - ✗ Das lässt sich nicht sagen, denn die Farbe ist hier das wichtigste Merkmal. – Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr.
-  - ✓ Es ist eine Pflanzenzelle aus einem dunklen Teil, zum Beispiel aus der Zwiebel. – Zellwand und große Vakuole zeigen eine Pflanzenzelle.
-- Lösung: Es ist eine Pflanzenzelle aus einem dunklen Teil, zum Beispiel aus der Zwiebel.
+  - ✓ Es ist keine Tierzelle, sondern wohl eine Pflanzenzelle aus einem dunklen Teil, etwa der Zwiebel. – Zellwand und große Vakuole sprechen für eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten.
+- Lösung: Es ist keine Tierzelle, sondern wohl eine Pflanzenzelle aus einem dunklen Teil, etwa der Zwiebel.
 - Erklärung: Zellwand und große Vakuole entscheiden, nicht die Farbe.
 - Link: [../?via=tutor#zelle-bestimmen](../?via=tutor#zelle-bestimmen)
 

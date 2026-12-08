@@ -101,7 +101,7 @@ Interaktiv: Ein virtuelles Mikroskop zeigt Zwiebelhaut-Zellen. Mit dem Objektiv 
 
 - Aufgabe `zu-dunkel` (unten)
 
-- Aufgabe `nichts-erkennbar` (unten)
+- Aufgabe `objektiv-erkennen` (unten)
 
 - Aufgabe `ben-protokoll` (unten)
 
@@ -144,25 +144,25 @@ Zwiebelhaut her und zeichnest, was du siehst.
 - Erklärung: Nach dem Wechsel stellst du Schärfe und Licht neu ein.
 - Link: [../?via=tutor#zu-dunkel](../?via=tutor#zu-dunkel)
 
-### Aufgabe nichts-erkennbar
+### Aufgabe objektiv-erkennen
 
-- Aufgabe: Du hast Objektiv 40× eingeschwenkt und siehst nur ein helles, unscharfes Feld. Was machst du?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf wird. – Das ist gefährlich: Das Objektiv kann das Glas berühren.
-  - ✗ Ich öffne die Blende ganz, damit ich mehr vom Präparat sehe. – Mehr Licht vergrößert den Ausschnitt nicht.
-  - ✓ Ich schwenke das kleinste Objektiv ein und suche das Präparat dort. – Mit dem kleinsten Objektiv siehst du den größten Ausschnitt und findest das Präparat wieder.
-- Lösung: Ich schwenke das kleinste Objektiv ein und suche das Präparat dort.
-- Erklärung: Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an.
-- Link: [../?via=tutor#nichts-erkennbar](../?via=tutor#nichts-erkennbar)
+- Aufgabe: Auf einem Foto vom Mikroskopbild passt eine Zwiebelzelle von 0,3 mm Länge genau 6-mal in die Breite des Sichtfelds. Welches Objektiv war eingeschwenkt? Tippe nur die Zahl vor dem ×.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 10
+- Erklärung: 6 · 0,3 mm = 1,8 mm. So breit ist das Sichtfeld bei Objektiv 10×.
+- Tipp der App: Rechne 6 mal 0,3 mm. Welches Sichtfeld hat diese Breite?
+- Typische Fehler und was die App sagt:
+  - 4: Bei 4× ist das Sichtfeld 4,5 mm breit. Dort passen 15 solche Zellen hinein.
+  - 40: Bei 40× ist das Sichtfeld nur 0,45 mm breit. Dort passen 1,5 solche Zellen hinein.
+- Link: [../?via=tutor#objektiv-erkennen](../?via=tutor#objektiv-erkennen)
 
 ### Aufgabe ben-protokoll
 
 - Aufgabe: Ben schreibt ins Protokoll: „Bei 400-fach sehe ich weniger Zellen als bei 40-fach. Mein Mikroskop ist schlecht.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ben hat recht, denn ein gutes Mikroskop zeigt meistens mehr Zellen. – Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer.
   - ✓ Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen. – Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt.
+  - ✗ Ben hat recht, denn ein gutes Mikroskop zeigt meistens mehr Zellen. – Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer.
   - ✗ Ben muss die Blende zudrehen, dann sieht er wieder mehr Zellen. – Die Blende ändert nur das Licht, nicht den Ausschnitt.
 - Lösung: Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen.
 - Erklärung: Das Sichtfeld wird mit der Vergrößerung kleiner.

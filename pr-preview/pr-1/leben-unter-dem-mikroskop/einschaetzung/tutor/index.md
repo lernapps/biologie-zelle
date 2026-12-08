@@ -58,7 +58,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe hefe-teig der Seite „Ist eine Kerze lebendig?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe teile-benennen der Seite „Das Mikroskop kennenlernen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe zellen-im-sichtfeld der Seite „Das Mikroskop kennenlernen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe nichts-erkennbar der Seite „Das Mikroskop kennenlernen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe objektiv-erkennen der Seite „Das Mikroskop kennenlernen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe kreise-deuten der Seite „Zwiebelhaut sehen und zeichnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A8: Aufgabe versuch-planen der Seite „Zwiebelhaut sehen und zeichnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe echte-laenge der Seite „Zwiebelhaut sehen und zeichnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

@@ -87,7 +87,7 @@ Bild: Umriss eines Menschen von vorn. Darin liegen die Verdauungsorgane: Speiser
 
 - Aufgabe `moehre` (unten)
 
-- Aufgabe `raupen-folge` (unten)
+- Aufgabe `buche-herbst` (unten)
 
 ### Rückblick auf das Kapitel
 
@@ -106,10 +106,10 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 
 ### Aufgabe beispiele-ebenen
 
-- Aufgabe: Löwenzahn kam auf dieser Seite nicht vor. Welcher Ebene gehört jeder Teil an?
+- Aufgabe: Welcher Ebene gehört jedes Beispiel an?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine einzelne Zelle aus der Blattoberfläche – Zelle; Die Blattoberfläche aus vielen gleichen Zellen – Gewebe; Ein Blatt des Löwenzahns – Organ; Stängel, Blätter und Blüte zusammen – Organsystem; Der ganze Löwenzahn mit Wurzel – Organismus
-- Erklärung: Je mehr Teile zusammenarbeiten, desto höher die Ebene.
+- Lösung: Ein Wurzelhaar der Kresse – Zelle; Das Blut – Gewebe; Die Haut – Organ; Das Nervensystem – Organsystem; Eine Kressepflanze – Organismus
+- Erklärung: Ein Wurzelhaar ist eine einzige Zelle. Blut ist ein flüssiges Gewebe, die Haut ein Organ.
 - Link: [../?via=tutor#beispiele-ebenen](../?via=tutor#beispiele-ebenen)
 
 ### Aufgabe moehre
@@ -124,14 +124,14 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 - Erklärung: Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ.
 - Link: [../?via=tutor#moehre](../?via=tutor#moehre)
 
-### Aufgabe raupen-folge
+### Aufgabe buche-herbst
 
-- Aufgabe: Raupen fressen alle Blätter einer Sonnenblume ab. Was ist die Folge für die Pflanze?
+- Aufgabe: Eine Buche wirft im Herbst alle Blätter ab und lebt weiter. Blätter bilden aber Zucker. Wie passt das zusammen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Organ fehlt, darum bildet die Pflanze weniger Zucker. – Blätter machen mit Licht Traubenzucker. Ohne sie fehlt die Nahrung für die ganze Pflanze.
-  - ✗ Nur die Blattzellen sind betroffen, die Pflanze merkt das kaum. – Die Ebenen hängen zusammen. Fehlt ein Organ, leidet der ganze Organismus.
-  - ✗ Die Wurzel übernimmt den Zucker, und die Pflanze wächst weiter. – Die Wurzel nimmt Wasser auf, sie bildet keinen Zucker mit Licht.
-- Lösung: Ein Organ fehlt, darum bildet die Pflanze weniger Zucker.
-- Erklärung: Die Ebenen arbeiten zusammen. Fehlt ein Organ, hat der ganze Organismus ein Problem.
-- Link: [../?via=tutor#raupen-folge](../?via=tutor#raupen-folge)
+  - ✓ Im Winter lebt die Buche von Vorräten und bildet im Frühjahr neue Blätter. – Die Buche speichert Zucker und Stärke in Stamm und Wurzeln und verbraucht sie im Winter.
+  - ✗ Es passt nicht, denn Blätter bilden gar keinen Zucker. – Blätter bilden mit Licht Traubenzucker. Das ist ihre wichtigste Aufgabe.
+  - ✗ Es passt nicht, denn Bäume brauchen zum Leben keine Blätter. – Ohne neue Blätter im Frühjahr würde der Baum verhungern.
+- Lösung: Im Winter lebt die Buche von Vorräten und bildet im Frühjahr neue Blätter.
+- Erklärung: Blätter sind die Zuckerquelle. Im Winter hilft der Vorrat.
+- Link: [../?via=tutor#buche-herbst](../?via=tutor#buche-herbst)

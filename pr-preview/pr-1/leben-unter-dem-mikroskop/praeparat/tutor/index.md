@@ -115,8 +115,8 @@ Pflanze und Tier.
 - Aufgabe: In deinem Präparat siehst du runde Kreise, die nicht zu den Zellen passen: innen hell und außen mit dunklem Rand. Was ist die wahrscheinlichste Ursache?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen. – Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt.
   - ✗ Das sind Zellen, die sich gerade geteilt haben und noch rund sind. – Zellen der Zwiebelhaut sind eckig und liegen in einer Schicht. Die Kreise liegen darüber.
+  - ✓ Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen. – Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt.
   - ✗ Das sind Zellkerne, die in der Zwiebelhaut besonders groß geworden sind. – Zellkerne sind dunkel gefüllt und liegen in den Zellen. Die Kreise sind innen hell.
 - Lösung: Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen.
 - Erklärung: Helle Kreise mit dunklem Rand sind Luftblasen.
@@ -138,7 +138,7 @@ Pflanze und Tier.
 
 - Aufgabe: Du vermutest: Iod macht die Zellkerne einer Zwiebelhaut sichtbar. Ordne die Teile des Versuchs zu. Eine Möglichkeit rechts gehört zu keinem Teil.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Vermutung – Mit Iod sehe ich die Zellkerne besser.; Variable – Das Iod, das ich zugebe oder weglasse.; Kontrolle – Dasselbe Häutchen, nur mit Wasser.; Ergebnis – Mit Iod sind die Kerne gelb-braun, ohne kaum zu sehen.
+- Lösung: Vermutung – Mit Iod sehe ich die Zellkerne besser.; Variable – Das Iod, das ich zugebe oder weglasse.; Kontrolle – Ein zweites Häutchen, nur mit Wasser.; Ergebnis – Mit Iod sind die Kerne gelb-braun, ohne kaum zu sehen.
 - Erklärung: Eine Kontrolle unterscheidet sich vom Versuch nur in der Variablen.
 - Link: [../?via=tutor#versuch-planen](../?via=tutor#versuch-planen)
 
@@ -147,9 +147,9 @@ Pflanze und Tier.
 - Aufgabe: Diese Zeichnung folgt nicht allen Regeln für biologische Zeichnungen. Welche Fehler siehst du? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Zeichnung ist nicht bunt ausgemalt. – Biologische Zeichnungen werden nicht ausgemalt.
+  - ✗ Die Zeichnung müsste bunt ausgemalt sein. – Biologische Zeichnungen werden nicht ausgemalt.
   - ✓ Die Zellen sind schraffiert. – Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll.
-  - ✗ Es sind nicht alle Zellen des Bildes gezeichnet. – Man zeichnet nur wenige, typische Zellen.
+  - ✗ Es müssten alle Zellen des Bildes gezeichnet sein. – Man zeichnet nur wenige, typische Zellen.
   - ✓ Zwei Beschriftungslinien kreuzen sich. – Beschriftungslinien sind gerade und kreuzen sich nicht.
 - Lösung: Die Zellen sind schraffiert.; Zwei Beschriftungslinien kreuzen sich.
 - Erklärung: Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien.
