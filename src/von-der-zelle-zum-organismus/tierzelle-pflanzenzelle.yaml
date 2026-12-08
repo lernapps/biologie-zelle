@@ -10,26 +10,26 @@ blocks:
       - type: figure
         image: images/zwiebel-40x-foto.jpg
         alt: "Mikrofoto von Zwiebelhaut: lange, eckige Zellen mit dunklen Zellwänden liegen dicht nebeneinander. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
-        caption: "Zwiebelhaut, stark vergrößert. Die Zellen sind eckig, die Zellwände sind dunkle Linien."
+        caption: "Zwiebelhaut, stark vergrößert (Objektiv 40×). Die Zellwände sind dunkle Linien."
         source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
         licence: "CC-BY-2.0, loganrickert, verkleinert"
       - type: figure
         image: images/mundschleimhaut.jpg
         alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt: der Zellkern."
-        caption: "Zellen aus der Mundschleimhaut, angefärbt. Die Zellen sind weich und unregelmäßig rund."
+        caption: "Zellen aus der Mundschleimhaut, angefärbt. Solche Zellen sind meist 50 µm bis 70 µm groß."
         source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
         licence: "CC-BY-SA-3.0, Mulletsrokk, verkleinert"
       - type: figure
         image: images/zoom-leiste-um.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
-        caption: "Die Größenleiste. Beide Zellarten sind kleiner als 1 mm, meist 10 µm bis 300 µm. Darum steht der Zeiger auf µm."
+        caption: "Die Größenleiste. Beide Zellarten sind kleiner als 1 mm. µm heißt Mikrometer, ein Tausendstel Millimeter. Darum steht der Zeiger auf µm."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
-          Oben siehst du Zellen einer Pflanze, der Zwiebel. Darunter siehst du Zellen der Mundschleimhaut, also Zellen
-          eines Tiers. Was sieht gleich aus, was anders? Schau auf die Form, auf die Ränder und auf die Punkte in den
-          Zellen.
+          Oben siehst du Zellen einer Pflanze, der Zwiebel, wie in deinem Präparat. Darunter siehst du Zellen aus der
+          Mundschleimhaut eines Menschen, also tierische Zellen. Auch der Mensch gehört zu den Tieren. Was sieht gleich
+          aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte in den Zellen, die Zellkerne.
   - type: section
     id: vergleich
     title: Tierzelle und Pflanzenzelle im Vergleich
@@ -67,10 +67,10 @@ blocks:
         explanation: Die zähe Flüssigkeit in der Zelle. In ihr liegen Zellkern und andere Teile.
       - type: definition
         term: Zellkern
-        explanation: Das runde Steuerzentrum der Zelle. Er enthält die Pläne für das Lebewesen.
+        explanation: Das Steuerzentrum der Zelle. Er enthält die Erbinformation, also die Bauanleitung für das Lebewesen.
       - type: definition
         term: Zellwand
-        explanation: Eine feste Hülle um die Zellmembran. Nur Pflanzenzellen haben sie. Sie gibt der Zelle ihre Form.
+        explanation: Eine feste Hülle um die Zellmembran. Pflanzenzellen haben sie, Tierzellen nicht. Auch Pilze und Bakterien haben eine Zellwand. Sie gibt der Zelle ihre Form.
       - type: table
         caption: Welche Teile haben Tierzelle und Pflanzenzelle?
         header: [Teil, Tierzelle, Pflanzenzelle]
@@ -102,7 +102,10 @@ blocks:
         explanation: Ein Raum in der Zelle, gefüllt mit Zellsaft. In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
       - type: definition
         term: Chloroplast
-        explanation: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
+        explanation: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht aus Wasser und Kohlenstoffdioxid Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
+      - type: definition
+        term: Fotosynthese
+        explanation: So nennt man das Zuckerbilden mit Licht. Pflanzen bilden aus Wasser und Kohlenstoffdioxid Traubenzucker und Sauerstoff.
       - type: figure
         image: images/zelle-3d-ansichten.jpg
         alt: "Eine Pflanzenzelle als aufgeschnittene Schachtel, aus vier Richtungen gesehen. Außen liegt die dicke braune Zellwand. Innen sieht man eine große blassblaue Vakuole, einen violetten Zellkern und mehrere kleine grüne Chloroplasten. Die Ansicht links oben schaut von vorn in die Zelle, die Ansicht links unten von oben."
@@ -111,9 +114,9 @@ blocks:
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
-          Die Zwiebel wächst unter der Erde. Ihre Haut bekommt kein Licht. Darum hat sie keine Chloroplasten, obwohl sie
-          eine Pflanze ist. Die Mundschleimhaut hat wie jede Tierzelle keine Zellwand. Darum sind ihre Zellen weich und
-          unregelmäßig rund, die Zwiebelzellen dagegen eckig und fest.
+          Die Zwiebel wächst unter der Erde und speichert Nahrung. Ihre Haut bekommt kein Licht, darum hat sie keine
+          Chloroplasten, obwohl sie ein Teil einer Pflanze ist. Tierzellen wie die der Mundschleimhaut haben keine
+          Zellwand. Sie sind darum flexibler und haben ganz verschiedene Formen.
   - type: section
     id: uebung
     title: Übung
@@ -137,29 +140,6 @@ blocks:
             source: eigene Zeichnung
             licence: "CC-BY-SA-4.0, Oliver Jägle"
         explanation: "Die Zellwand liegt ganz außen. Die große Vakuole füllt die Mitte, und der Zellkern liegt am Rand."
-      - type: multiple-choice
-        id: tierzelle-teile
-        text: Welche Teile hat eine Tierzelle? Wähle alle richtigen aus.
-        options:
-          - text: Zellmembran
-            correct: true
-            info: "Jede Zelle hat eine Zellmembran als Haut."
-          - text: Zellplasma
-            correct: true
-            info: "Es füllt jede Zelle aus."
-          - text: Zellkern
-            correct: true
-            info: "Auch Tierzellen haben einen Zellkern. Auf dem Foto der Mundschleimhaut siehst du ihn als dunklen Punkt."
-          - text: Zellwand
-            correct: false
-            info: "Die Zellwand gibt es nur bei Pflanzen. Darum sind Tierzellen weich."
-          - text: Chloroplasten
-            correct: false
-            info: "Chloroplasten machen Zucker mit Licht. Das können nur Pflanzen."
-          - text: große Vakuole
-            correct: false
-            info: "Eine große Vakuole mit Zellsaft haben Pflanzenzellen."
-        explanation: "Tierzelle und Pflanzenzelle haben beide Zellmembran, Zellplasma und Zellkern. Zellwand, große Vakuole und Chloroplasten gibt es nur bei Pflanzen."
       - type: single-choice
         id: punkte-deuten
         text: Auf dem Foto der Mundschleimhaut liegt in jeder Zelle ein dunkler Punkt. Was ist das?
@@ -182,19 +162,33 @@ blocks:
             info: "Luftblasen sind Kreise mit dunklem Rand und hellem Innern, außerhalb der Zellen. Die Punkte hier liegen in den Zellen und sind dunkel gefüllt."
         explanation: "Die dunklen Punkte sind die Zellkerne. Tierzellen haben einen Zellkern, aber keine Zellwand und keine Chloroplasten."
       - type: single-choice
-        id: zwiebel-ohne-gruen
-        text: Zwiebelzellen sind Pflanzenzellen. Warum findest du in ihnen trotzdem keine Chloroplasten?
+        id: kartoffel-gruen
+        text: "Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der grünen Schale?"
         options:
-          - text: Die Zwiebelhaut wächst im Dunkeln und braucht kein Licht zum Zuckerbilden.
+          - text: Im Licht entstehen dort Chloroplasten, sie machen die Schale grün.
             correct: true
-            info: "Chloroplasten findest du nur in Teilen, die Licht bekommen, zum Beispiel in grünen Blättern."
-          - text: Alle Pflanzenzellen haben keine Chloroplasten.
+            info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden. Im Dunkeln der Erde gibt es sie nicht."
+          - text: Die Zellen haben jetzt eine Zellwand bekommen.
             correct: false
-            info: "Viele Pflanzenzellen haben Chloroplasten, zum Beispiel die Zellen in Blättern."
-          - text: Die Chloroplasten sind zu klein für das Mikroskop.
+            info: "Pflanzenzellen haben immer eine Zellwand, auch im Dunkeln. Die grüne Farbe kommt von den Chloroplasten."
+          - text: Die Kartoffel ist keine richtige Pflanze mehr, sondern ein Tier geworden.
             correct: false
-            info: "Chloroplasten sind so groß, dass man sie in grünen Pflanzenzellen im Mikroskop gut sieht."
-        explanation: "Chloroplasten gibt es nur in den grünen Teilen einer Pflanze. Dort machen sie mit Licht Traubenzucker."
+            info: "Eine Pflanze wird nicht zum Tier. Die Knolle ist ein Teil der Pflanze, der im Licht grün werden kann."
+        explanation: "Chloroplasten bilden sich nur dort, wo Licht hinkommt. Darum haben Zwiebelhaut und Kartoffelknolle im Dunkeln keine."
+      - type: single-choice
+        id: zelle-bestimmen
+        text: "Unter dem Mikroskop siehst du eine Zelle mit fester Wand, einer großen Vakuole und vielen grünen Körperchen. Woher stammt sie?"
+        options:
+          - text: Aus einem grünen Blatt einer Pflanze
+            correct: true
+            info: "Zellwand, große Vakuole und Chloroplasten gibt es nur in Pflanzenzellen, die Licht bekommen, wie in einem Blatt."
+          - text: Aus der Mundschleimhaut eines Menschen
+            correct: false
+            info: "Tierzellen haben keine Zellwand und keine Chloroplasten."
+          - text: Aus der Haut einer Zwiebel im Boden
+            correct: false
+            info: "Die Zwiebelhaut ist eine Pflanzenzelle, aber ohne Chloroplasten, denn sie bekommt kein Licht."
+        explanation: "Mit Zellwand, großer Vakuole und Chloroplasten ist es eine grüne Pflanzenzelle."
       - type: number
         id: zellen-pro-mm
         text: "Eine Zelle der Mundschleimhaut ist etwa 50 µm groß. Wie viele solche Zellen passen nebeneinander auf 1 mm? Tippe die Zahl."

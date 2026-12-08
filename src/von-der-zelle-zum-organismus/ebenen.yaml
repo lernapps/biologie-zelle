@@ -10,13 +10,13 @@ blocks:
       - type: figure
         image: images/zoom-leiste-cm.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, hervorgehoben, mit Zeiger darüber), Millimeter (blau), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
-        caption: "Die Größenleiste. Beim Herauszoomen wandert der Zeiger von µm über mm bis cm."
+        caption: "Die Größenleiste. Beim Herauszoomen wandert der Zeiger von µm (Tausendstel Millimeter) über mm bis cm."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
-          Eine einzelne Zelle ist winzig. Eine Pflanze ist groß und besteht aus Millionen Zellen. Wie arbeiten die
-          Zellen zusammen? Wir zoomen heraus. Bei jedem Schritt entsteht etwas Größeres aus dem Kleineren. Jeden Schritt
+          Du hast Zellen unter dem Mikroskop gesehen. Eine einzelne Zelle ist winzig. Eine Pflanze ist groß und besteht aus
+          Millionen Zellen. Wie arbeiten die Zellen zusammen? Wir zoomen heraus. Bei jedem Schritt entsteht etwas Größeres aus dem Kleineren. Jeden Schritt
           nennt man eine **Ebene**.
   - type: section
     id: pflanze
@@ -36,7 +36,7 @@ blocks:
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Gewebe
-        explanation: Viele Zellen gleicher Art, die dieselbe Aufgabe haben.
+        explanation: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel Blattgewebe oder die Haut eines Blatts.
       - type: figure
         image: images/pflanze-3-blatt.svg
         alt: "Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern."
@@ -45,20 +45,20 @@ blocks:
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organ
-        explanation: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen. Das Blatt macht zum Beispiel Zucker aus Licht.
+        explanation: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker.
       - type: figure
         image: images/pflanze-4-spross.svg
         alt: "Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze."
-        caption: "Ebene 4: Stängel, Blätter und Blüten bilden zusammen den Spross. Er ist ein Organsystem."
+        caption: "Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es ist ein Organsystem."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organsystem
-        explanation: Mehrere Organe, die zusammenarbeiten.
+        explanation: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung.
       - type: figure
         image: images/pflanze-5-pflanze.svg
         alt: "Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber."
-        caption: "Ebene 5: Wurzel und Spross arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
+        caption: "Ebene 5: Wurzelsystem und Sprosssystem arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
@@ -71,7 +71,8 @@ blocks:
       - type: text
         text: |
           Beim Menschen ist es genauso. Muskelzellen bilden Muskelgewebe. Der Magen ist ein Organ aus mehreren Geweben.
-          Magen, Speiseröhre und Darm bilden das Verdauungssystem. Alle Organsysteme zusammen ergeben den ganzen Menschen.
+          Magen, Speiseröhre, Darm, Leber und andere Organe bilden zusammen das Verdauungssystem. Alle Organsysteme
+          zusammen ergeben den ganzen Menschen.
       - type: labelled-figure
         image: images/koerper-verdauung-mit-umriss.svg
         alt: "Umriss eines Menschen von vorn. Darin liegen die Verdauungsorgane: Speiseröhre von oben bis zum Magen, rechts im Bild der Magen, darunter der Darm in Schlingen. Marken: 1 Speiseröhre, 2 Magen, 3 Darm."
@@ -99,33 +100,33 @@ blocks:
         explanation: "Viele Zellen bilden ein Gewebe, mehrere Gewebe ein Organ, mehrere Organe ein Organsystem, und alle zusammen den Organismus."
       - type: matching
         id: beispiele-ebenen
-        text: Welche Ebene beschreibt das Beispiel aus dem Körper des Menschen?
+        text: Welche Ebene beschreibt das Beispiel?
         pairs:
-          - left: "Eine einzelne Muskelzelle"
+          - left: "Eine einzelne Nervenzelle"
             right: "Zelle"
-          - left: "Das Muskelgewebe"
+          - left: "Das Nervengewebe im Gehirn"
             right: "Gewebe"
-          - left: "Der Magen"
+          - left: "Das Herz"
             right: "Organ"
-          - left: "Das Verdauungssystem"
+          - left: "Das Atmungssystem"
             right: "Organsystem"
-          - left: "Der ganze Mensch"
+          - left: "Ein Hund"
             right: "Organismus"
         explanation: "Je mehr Teile zusammenarbeiten, desto höher die Ebene."
       - type: single-choice
         id: blatt-ebene
-        text: Ein Blatt besteht aus mehreren Geweben und macht Zucker aus Licht. Welche Ebene ist das Blatt?
+        text: "Zwei Kinder streiten. Mia sagt: „Ein Blatt ist ein Gewebe.“ Jona sagt: „Ein Blatt ist ein Organ.“ Wer hat recht?"
         options:
-          - text: Organ
+          - text: Jona. Das Blatt besteht aus verschiedenen Geweben, die zusammenarbeiten.
             correct: true
-            info: "Ein Organ besteht aus mehreren Geweben, die zusammen eine Aufgabe erfüllen."
-          - text: Gewebe
+            info: "Im Blatt arbeiten zum Beispiel die Haut, das grüne Blattgewebe und Leitungsbahnen zusammen. Das macht es zum Organ."
+          - text: Mia. Das Blatt besteht nur aus grünen Zellen.
             correct: false
-            info: "Ein Gewebe besteht nur aus Zellen gleicher Art. Das Blatt hat mehrere Gewebe."
-          - text: Organsystem
+            info: "Im Blatt gibt es verschiedene Zellarten und Gewebe. Ein Gewebe besteht nur aus Zellen gleicher Art."
+          - text: Keiner. Ein Blatt ist ein Organsystem.
             correct: false
-            info: "Ein Organsystem besteht aus mehreren Organen. Ein Blatt ist nur ein Organ des Sprosses."
-        explanation: "Das Blatt vereint mehrere Gewebe und erfüllt eine Aufgabe. Darum ist es ein Organ."
+            info: "Ein Organsystem besteht aus mehreren Organen. Ein Blatt ist nur ein Organ des Sprosssystems."
+        explanation: "Das Blatt vereint mehrere Gewebe. Darum ist es ein Organ."
       - type: single-choice
         id: herz-ebene
         text: "Ein Kind sagt: „Das Herz ist ein Gewebe, denn es besteht aus Herzmuskelzellen.“ Was stimmt?"
