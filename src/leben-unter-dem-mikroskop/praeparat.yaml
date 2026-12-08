@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwiebelhaut sehen und zeichnen
+description: "Ein Frischpräparat aus Zwiebelhaut herstellen und davon eine beschriftete Zeichnung nach Regeln anfertigen."
+competencies: [praeparat-und-zeichnung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was siehst du hier?
+    blocks:
+      - type: figure
+        image: images/zwiebel-40x.svg
+        alt: "Zeichnung von Zwiebelhaut bei 40-facher Vergrößerung: längliche, rechteckige Zellen liegen wie Backsteine nebeneinander. Die Zellwände sind dunkle Linien."
+        caption: "Zwiebelhaut unter dem Mikroskop, 40-fach vergrößert. Die Zellen sind etwa 0,3 mm lang, das sind 300 µm."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Das ist ein **Frischpräparat**: ein Stück Zwiebelhaut, das du frisch auf einen **Objektträger** legst. Es ist so dünn,
+          dass Licht hindurchgeht. Nur dann siehst du die Zellen. Wie kommst du zu so einem Präparat?
+  - type: section
+    id: praeparat
+    title: So stellst du das Präparat her
+    blocks:
+      - type: text
+        text: |
+          1. Schneide die Zwiebel in Viertel. Löse ein dickes, fleischiges Blatt heraus.
+          2. Ziehe mit der Pinzette von der Innenseite ein hauchdünnes Häutchen ab.
+          3. Lege es in einen Tropfen Wasser auf den Objektträger und streiche es glatt.
+          4. Setze das Deckglas schräg an und lasse es langsam sinken.
+          5. Sauge überschüssiges Wasser am Rand mit Filterpapier ab.
+          6. Schaue zuerst mit dem kleinsten Objektiv.
+      - type: definition
+        term: Frischpräparat
+        explanation: Ein Präparat aus frischem, lebendem Material. Es liegt in Wasser auf dem Objektträger und wird nicht haltbar gemacht.
+      - type: definition
+        term: Deckglas
+        explanation: Ein sehr dünnes Glasplättchen. Es liegt über dem Präparat und hält es flach.
+  - type: section
+    id: zeichnen
+    title: So zeichnest du, was du siehst
+    blocks:
+      - type: figure
+        image: images/zeichnung-gut.svg
+        alt: "Eine Zeichnung mit fünf Zwiebelzellen in zwei Reihen. Jede Zelle hat einen runden Zellkern. Drei gerade, waagerechte Linien führen nach rechts zu den Zellteilen. Unten sind Striche für Titel und Vergrößerung."
+        caption: "So sieht eine Zeichnung nach den Regeln aus."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Eine biologische Zeichnung zeigt, was wichtig ist. Dafür gelten Regeln:
+
+          - Zeichne mit einem spitzen Bleistift und nur Umrisse. Male nichts aus und schraffiere nicht.
+          - Zeichne wenige, typische Zellen. Nicht das ganze Bild.
+          - Beschrifte mit geraden, waagerechten Linien. Sie kreuzen sich nicht. Die Wörter stehen rechts.
+          - Schreibe darunter einen Titel und die Vergrößerung, zum Beispiel „Zwiebelhaut, 100-fach“.
+  - type: section
+    id: versuch
+    title: Mach es selbst
+    blocks:
+      - type: note
+        title: Versuch für Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Du brauchst eine Zwiebel, Pinzette, Objektträger, Deckglas, Wasser und ein Mikroskop. Arbeite mit einer
+              erwachsenen Person oder deiner Lehrkraft. Das Messer benutzt nur ein Erwachsener.
+              Mit einem Tropfen Iod-Kaliumiodid-Lösung siehst du die Zellkerne besser. Die Lösung benutzt du nur mit
+              deiner Lehrkraft: Sie darf nicht an Haut, Augen oder in den Mund. Danach wäschst du die Hände.
+              Vermutung: Was siehst du bei 4×, was bei 40×? Notiere zuerst, dann schau nach.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: praeparat-schritte
+        text: Bringe die Schritte für das Zwiebelhaut-Präparat in die richtige Reihenfolge.
+        items:
+          - Zwiebel in Viertel schneiden und ein Blatt herauslösen
+          - Mit der Pinzette ein dünnes Häutchen abziehen
+          - Häutchen in einen Tropfen Wasser auf den Objektträger legen
+          - Deckglas schräg ansetzen und langsam sinken lassen
+          - Überschüssiges Wasser mit Filterpapier absaugen
+          - Mit dem kleinsten Objektiv ansehen
+        explanation: "Erst das dünne Häutchen herstellen, dann in Wasser legen und mit dem Deckglas abdecken. Zum Schluss schaust du mit dem kleinsten Objektiv."
+      - type: single-choice
+        id: deckglas
+        text: Wie legst du das Deckglas auf das Präparat?
+        options:
+          - text: Schräg ansetzen und langsam sinken lassen
+            correct: true
+            info: "So drängt das Glas die Luft vor sich her, und es bleiben kaum Luftblasen im Wasser."
+          - text: Flach von oben fallen lassen
+            correct: false
+            info: "Dabei schließt das Glas Luft ein. Luftblasen sehen aus wie runde Kreise mit dunklem Rand und stören das Bild."
+          - text: Fest auf das Präparat drücken
+            correct: false
+            info: "Das Glas kann brechen, und die Zellen werden gequetscht. Das Deckglas liegt nur auf."
+        explanation: Beim schrägen Aufsetzen entweicht die Luft, und das Deckglas hält das Häutchen flach.
+      - type: multiple-choice
+        id: zeichenfehler
+        text: Diese Zeichnung folgt nicht allen Regeln. Welche Fehler siehst du?
+        material:
+          - type: figure
+            image: images/zeichnung-fehler.svg
+            alt: "Eine Zeichnung mit fünf Zwiebelzellen. Die Zellen sind dicht schraffiert, die Zellkerne bleiben als helle Kreise sichtbar. Zwei der drei Beschriftungslinien sind schräg und kreuzen sich. Unten sind Striche für Titel und Vergrößerung."
+            caption: Eine Zeichnung mit Fehlern.
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+        options:
+          - text: Die Zellen sind schraffiert.
+            correct: true
+            info: "Richtig. In einer biologischen Zeichnung gibt es nur Umrisse. Schraffur verdeckt, was man erkennen soll."
+          - text: Beschriftungslinien sind schräg und kreuzen sich.
+            correct: true
+            info: "Richtig. Beschriftungslinien sind gerade und waagerecht und kreuzen sich nicht. So ist klar, welches Wort zu welchem Teil gehört."
+          - text: Die Zellkerne fehlen.
+            correct: false
+            info: "Die Zellkerne sind da, als helle Kreise in der Schraffur."
+          - text: Es sind zu viele Zellen gezeichnet.
+            correct: false
+            info: "Fünf Zellen sind passend. Die Regel sagt: wenige, typische Zellen zeichnen."
+        explanation: Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien.
+      - type: true-false
+        id: luftblasen
+        text: "Im Bild siehst du kleine Kreise mit dunklem Rand und hellem Innern. Das sind Zellen, die du mitzeichnen musst."
+        answer: false
+        explanation: "Das sind Luftblasen. Sie gehören nicht zur Zwiebelhaut und werden nicht gezeichnet. Zellen sind Rechtecke mit Zellkern."
+      - type: number
+        id: vergroesserung-titel
+        text: "Du hast Zwiebelhaut mit Okular 10× und Objektiv 10× gezeichnet. Welche Vergrößerung schreibst du unter die Zeichnung? Tippe nur die Zahl (… -fach)."
+        answer: 100
+        tolerance: 0
+        mistakes:
+          - { answer: 20, message: "Du hast 10 + 10 gerechnet. Die Vergrößerungen werden malgenommen." }
+          - {
+              answer: 10,
+              message: "Das ist nur eine der beiden Linsen. Das Okular und das Objektiv vergrößern nacheinander.",
+            }
+        hint: Rechne Okular mal Objektiv.
+        explanation: "10 · 10 = 100. Unter die Zeichnung schreibst du: Zwiebelhaut, 100-fach."

@@ -248,10 +248,11 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 - [x] (skipped: Orchestrator hat die Musterseite auf 'mikroskop' geändert; die Seite kennzeichen kommt als normale Seite danach) Musterseite K1 'kennzeichen' (Ist eine Kerze lebendig?): Fable-Agent zeichnet Zoom-Größenleiste (cm-mm-µm) und Kerze; Seite mit Einstieg (Dinge zuordnen), Kennzeichen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; Glossar; Lernenden-Prüfung
 - [x] Musterseite K1 'mikroskop' (ersetzt 'kennzeichen' als Muster, Entscheidung Orchestrator): Fable-Agent zeichnet Zoom-Größenleiste (cm|mm|µm) und Mikroskop-Schema; Foto Mikroskop mit labelled-figure + matching; Komponente MikroskopZoom mit Test und nojs; Pflichtübung mit Rückmeldung je Fehler; Glossar; Lernenden-Prüfung; Name, Farben, Stufen der Leiste melden
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite K1 'mikroskop': Mikroskop-Foto/Schema mit labelled-figure + matching, Komponente MikroskopZoom (Objektiv, scharf stellen) mit Test und nojs; Fable-Agent rendert Bildfolge
+      Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Zoom-Leiste und Farbe #B85400 angenommen, nur auf Seiten mit Größenbezug. Fachprüfer vor Veröffentlichen. Mikroskop-Foto erneut versuchen (User-Agent, Special:FilePath?width=1200); bei Erfolg Foto im Einstieg. Plattform-Funde meldet der Orchestrator. Nichts umbauen.
+- [x] Seite K1 'mikroskop': Mikroskop-Foto/Schema mit labelled-figure + matching, Komponente MikroskopZoom (Objektiv, scharf stellen) mit Test und nojs; Fable-Agent rendert Bildfolge
 - [ ] Seite K1 'praeparat': Zwiebelhaut-Foto, Schritte ordnen (ordering, ordering+ vermerkt), Zeichenregeln mit Fehlerbild, Versuchsanleitung mit Sicherheitshinweis
 - [ ] Kapitel 1 abschließen: chapter.yaml, Rückblick, Bildnachweise (src/images mit Quelle, Urheber, Lizenz), Medienübersicht
 - [ ] Seite K2 'tierzelle-pflanzenzelle': Zwiebelhaut und Mundschleimhaut nebeneinander, Vergleichsschema (data/zelltypen.yaml), Zell-Schema labelled-figure (Fable), Übungen mit Fehlvorstellungen
