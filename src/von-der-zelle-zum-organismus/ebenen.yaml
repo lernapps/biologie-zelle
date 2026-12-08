@@ -93,27 +93,27 @@ blocks:
     blocks:
       - type: ordering
         id: ebenen-ordnen
-        text: Ordne die Beispiele beim Menschen von der kleinsten zur größten Ebene.
+        text: Ein Regenwurm kam auf dieser Seite nicht vor. Ordne seine Teile von der kleinsten zur größten Ebene.
         items:
-          - Eine Muskelzelle
-          - Das Muskelgewebe
-          - Der Oberarmmuskel
-          - Das Bewegungssystem aus Knochen und Muskeln
-          - Der ganze Mensch
-        explanation: "Zellen bilden das Gewebe, Gewebe den Muskel als Organ, Organe das Bewegungssystem, alle Organsysteme den Menschen."
+          - Eine Zelle der Regenwurm-Haut
+          - Das Hautgewebe des Regenwurms
+          - Der Darm des Regenwurms
+          - Der Verdauungsapparat des Regenwurms aus Mund, Darm und After
+          - Der ganze Regenwurm
+        explanation: "Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungsapparat als Organsystem, alle Organsysteme den ganzen Regenwurm."
       - type: matching
         id: beispiele-ebenen
-        text: Welche Ebene beschreibt das Beispiel?
+        text: "Löwenzahn kam auf dieser Seite nicht vor. Welcher Ebene gehört jeder Teil an?"
         pairs:
-          - left: "Eine einzelne Nervenzelle"
+          - left: "Eine einzelne Zelle aus der Blattoberfläche"
             right: "Zelle"
-          - left: "Das Blut"
+          - left: "Die Blattoberfläche aus vielen gleichen Zellen"
             right: "Gewebe"
-          - left: "Die Haut"
+          - left: "Ein Blatt des Löwenzahns"
             right: "Organ"
-          - left: "Das Nervensystem"
+          - left: "Stängel, Blätter und Blüte zusammen"
             right: "Organsystem"
-          - left: "Ein Hund"
+          - left: "Der ganze Löwenzahn mit Wurzel"
             right: "Organismus"
         explanation: "Je mehr Teile zusammenarbeiten, desto höher die Ebene."
       - type: single-choice
