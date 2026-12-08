@@ -15,7 +15,7 @@ blocks:
       - type: figure
         image: images/zoom-leiste-mm.svg
         alt: "Eine Größenleiste mit vier Abschnitten nebeneinander: Zentimeter (orange), Millimeter (blau, hervorgehoben, mit Zeiger darüber), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
-        caption: "Die Größenleiste. Sie zeigt, in welcher Größe du gerade schaust: cm (orange), mm (blau), µm (violett, ein Tausendstel Millimeter). Der Zeiger steht auf der aktuellen Größe, hier auf mm. Das grüne Kästchen kommt später dazu."
+        caption: "Die Größenleiste. Sie zeigt, in welcher Größe du gerade schaust: cm (orange), mm (blau), µm (violett, ein Tausendstel Millimeter). Der Zeiger steht auf der aktuellen Größe, hier auf mm. Das grüne Kästchen brauchst du erst später."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: labelled-figure
@@ -177,12 +177,12 @@ blocks:
         id: nichts-erkennbar
         text: "Du hast Objektiv 40× eingeschwenkt und siehst nur ein helles, unscharfes Feld. Was machst du?"
         options:
-          - text: Ich schwenke das kleinste Objektiv ein, finde das Präparat und stelle dort neu scharf.
-            correct: true
-            info: "Mit dem kleinsten Objektiv findest du das Präparat wieder."
           - text: Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf ist.
             correct: false
             info: "Das ist gefährlich: Das Objektiv kann das Glas berühren."
+          - text: Ich schwenke das kleinste Objektiv ein, finde das Präparat und stelle dort neu scharf.
+            correct: true
+            info: "Mit dem kleinsten Objektiv findest du das Präparat wieder."
           - text: Ich stelle nur mit dem Feintrieb nach und warte.
             correct: false
             info: "Bei 40× siehst du nur einen winzigen Ausschnitt und findest das Präparat so kaum."
@@ -191,15 +191,15 @@ blocks:
         id: grobtrieb-warum
         text: Warum stellst du bei Objektiv 40× nur mit dem Feintrieb scharf?
         options:
-          - text: Das Objektiv ist dem Präparat sehr nah. Der Grobtrieb könnte es berühren.
-            correct: true
-            info: "Der Grobtrieb bewegt in großen Schritten. Beim starken Objektiv ist der Abstand winzig, und das Objektiv kann das Glas berühren."
           - text: Der Grobtrieb ist bei starken Objektiven kaputt.
             correct: false
             info: "Der Grobtrieb funktioniert immer. Er bewegt aber in zu großen Schritten."
           - text: Der Feintrieb vergrößert stärker als der Grobtrieb.
             correct: false
             info: "Beide Räder ändern nur die Schärfe. Die Vergrößerung kommt von Okular und Objektiv."
+          - text: Das Objektiv ist dem Präparat sehr nah. Der Grobtrieb könnte es berühren.
+            correct: true
+            info: "Der Grobtrieb bewegt in großen Schritten. Beim starken Objektiv ist der Abstand winzig, und das Objektiv kann das Glas berühren."
         explanation: "Der Feintrieb bewegt in winzigen Schritten."
   - type: section
     id: ausblick

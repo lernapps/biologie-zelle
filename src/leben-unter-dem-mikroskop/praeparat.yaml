@@ -114,12 +114,12 @@ blocks:
         id: zu-dick
         text: "Beim Drehen am Feintrieb sieht Mia abwechselnd verschiedene Zellen scharf, aber nie alle zusammen. Was verrät ihr das über ihr Präparat?"
         options:
-          - text: Es ist zu dick. Die Zellen liegen in mehreren Schichten übereinander.
-            correct: true
-            info: "Nur in einer dünnen Schicht liegen alle Zellen gleich weit vom Objektiv entfernt."
           - text: Das Okular ist verschmutzt.
             correct: false
             info: "Dann wäre das ganze Bild unscharf, nicht nur ein Teil der Zellen."
+          - text: Es ist zu dick. Die Zellen liegen in mehreren Schichten übereinander.
+            correct: true
+            info: "Nur in einer dünnen Schicht liegen alle Zellen gleich weit vom Objektiv entfernt."
           - text: Die Zellen bewegen sich.
             correct: false
             info: "Zwiebelzellen bewegen sich nicht."
@@ -128,15 +128,15 @@ blocks:
         id: kontrolle
         text: "Du vermutest, dass Iod die Zellkerne einer Zwiebelhaut sichtbar macht. Welches zweite Präparat ist die Kontrolle?"
         options:
-          - text: Dasselbe Zwiebelhäutchen, nur mit Wasser statt Iod
-            correct: true
-            info: "Die Kontrolle ändert nur die Variable, hier das Iod."
           - text: Ein Häutchen mit doppelt so viel Iod
             correct: false
             info: "Es gibt dann keinen Vergleich ohne Iod."
           - text: Ein Stück Kartoffel mit Iod
             correct: false
             info: "Pflanzenteil und Iod ändern sich zugleich."
+          - text: Dasselbe Zwiebelhäutchen, nur mit Wasser statt Iod
+            correct: true
+            info: "Die Kontrolle ändert nur die Variable, hier das Iod."
         explanation: "Eine Kontrolle unterscheidet sich nur in der Variablen."
       - type: multiple-choice
         id: zeichenfehler
@@ -158,9 +158,9 @@ blocks:
           - text: Die Zellkerne fehlen.
             correct: false
             info: "Die Zellkerne sind da, als helle Kreise in der Schraffur."
-          - text: Es sind zu viele Zellen gezeichnet.
+          - text: Die Beschriftungslinien führen nach links.
             correct: false
-            info: "Fünf Zellen sind passend. Die Regel sagt: wenige, typische Zellen zeichnen."
+            info: "Alle Linien führen nach rechts. Das ist erlaubt."
         explanation: Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien.
       - type: number
         id: echte-laenge

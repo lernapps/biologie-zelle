@@ -62,7 +62,7 @@ eine Aufgabe, die Gründe verlangt. Jede falsche Option hat ein `info` mit Fehlv
 - Fehler finden: `multiple-choice` mit Bild als `material`, Beispiel `praeparat` → `zeichenfehler`.
 - Am Modell beobachten: Übung nach der Komponente `MikroskopZoom`, Beispiel `mikroskop` → `ausschnitt-40x`.
 - Vergleichen: `table` Tierzelle/Pflanzenzelle auf `tierzelle-pflanzenzelle`.
-- Rechnen: Vergrößerung = Okular × Objektiv (`vergroesserung-rechnen`, `vergroesserung-titel`), Zellen pro mm (`zellen-pro-mm`).
+- Rechnen mit Größen: Zellen im Sichtfeld (`zellen-im-sichtfeld`), echte Länge aus Zeichnung (`echte-laenge`), Zellen pro mm (`zellen-pro-mm`).
 Typische Fehlvorstellungen in den Rückmeldungen: „Pflanzen leben nicht" (bewegen sich nicht), „Tierzellen haben keinen Kern",
 „alle Pflanzenzellen haben Chloroplasten", „Wachsen und Bewegen genügt für Leben", „Gewebe = Organ".
 
@@ -94,7 +94,7 @@ Fakten übernehmen, keine Sätze. Fachlich geprüft durch den Fachprüfer vor Ve
    Kapitel in `src/app.yaml` eintragen.
 2. Zoom-Größenleiste um die Stufe nm erweitern; `src/data/zelltypen.yaml` um Bakterienzelle und Virus ergänzen.
 3. Viren an den sechs Kennzeichen prüfen (Kapitel 1).
-4. Übungen aus den Mustern, Bilder mit Nachweis, `npx --no -- lernapps check`, Commit auf `increment/9-10`.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. Übungen aus den Mustern (mindestens die Hälfte Anwenden, Erklären oder Deuten; falsche Antworten aus echten Fehlvorstellungen), Bilder mit Nachweis, `npx --no -- lernapps check`, Commit auf `increment/9-10`.
 
 ## Rules learned from mistakes
 

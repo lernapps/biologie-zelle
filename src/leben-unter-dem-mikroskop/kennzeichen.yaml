@@ -129,30 +129,30 @@ blocks:
         id: roboterhund
         text: "Ein Roboterhund bewegt sich, reagiert auf Licht, nimmt Strom auf und baut aus Ersatzteilen Kopien von sich. Er besteht aus Metall und Kunststoff. Lebt er?"
         options:
-          - text: Nein. Er besteht nicht aus Zellen und wächst nicht von selbst. Er ist eine Maschine.
-            correct: true
-            info: "Er zeigt Bewegung und Reaktion, aber nicht alle Kennzeichen. Zellen und eigenes Wachstum fehlen."
           - text: Ja. Er zeigt fast alle Kennzeichen, das reicht.
             correct: false
             info: "Fast alle reichen nicht. Ein Lebewesen zeigt alle sechs."
+          - text: Nein. Er besteht nicht aus Zellen und wächst nicht von selbst. Er ist eine Maschine.
+            correct: true
+            info: "Er zeigt Bewegung und Reaktion, aber nicht alle Kennzeichen. Zellen und eigenes Wachstum fehlen."
           - text: Ja. Er reagiert auf Reize wie ein Hund.
             correct: false
             info: "Reaktion auf Reize haben auch Maschinen, zum Beispiel eine Lampe mit Sensor."
         explanation: "Entscheidend sind alle sechs Kennzeichen, auch der Aufbau aus Zellen."
       - type: single-choice
-        id: sonnenblume
-        text: "Eine junge Sonnenblume wendet ihre Knospe dem Licht zu, aber sie läuft nicht weg. Welches Kennzeichen zeigt das?"
+        id: keimling
+        text: "Ein Bohnenkeimling steht in einem dunklen Karton. Nur links ist ein schmaler Lichtspalt. Was wirst du nach drei Tagen sehen?"
         options:
-          - text: Reizbarkeit. Sie reagiert auf den Reiz Licht und wächst in diese Richtung.
+          - text: Der Keimling wächst gerade nach oben, denn Pflanzen reagieren nicht auf Licht.
+            correct: false
+            info: "Pflanzen reagieren auf Licht. Das ist Reizbarkeit."
+          - text: Der Keimling wächst gar nicht, denn ohne volles Licht wächst keine Pflanze.
+            correct: false
+            info: "Keimlinge wachsen auch mit wenig Licht, oft sogar besonders schnell zum Licht hin."
+          - text: Der Keimling ist zum Spalt hin gebogen. Er hat auf den Reiz Licht reagiert und ist gewachsen.
             correct: true
-            info: "Pflanzen reagieren langsam, zum Beispiel durch Wachsen zum Licht."
-          - text: Keines. Pflanzen zeigen keine Kennzeichen des Lebendigen.
-            correct: false
-            info: "Pflanzen zeigen alle sechs Kennzeichen, nur oft langsam."
-          - text: Fortpflanzung. Die Blüte macht neue Sonnenblumen.
-            correct: false
-            info: "Hier geht es um das Drehen zum Licht, nicht um die Blüte."
-        explanation: "Das Drehen zum Licht ist eine Antwort auf einen Reiz."
+            info: "Pflanzen reagieren langsam auf Reize, zum Beispiel durch Wachsen zum Licht."
+        explanation: "Die Biegung zum Licht zeigt Reizbarkeit und Wachstum."
       - type: single-choice
         id: kerze-fall
         text: Die Kerze verbraucht Sauerstoff, gibt Wärme ab und wird kleiner. Warum ist sie trotzdem kein Lebewesen?

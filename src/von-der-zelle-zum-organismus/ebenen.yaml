@@ -134,12 +134,12 @@ blocks:
         id: atmung-ebene
         text: "Das Atmungssystem besteht aus Nase, Luftröhre und Lunge. Mia sagt: „Das ist ein Organ.“ Stimmt das?"
         options:
-          - text: Nein. Es sind mehrere Organe, die zusammenarbeiten. Das ist ein Organsystem.
-            correct: true
-            info: "Lunge, Luftröhre und Nase sind einzelne Organe. Zusammen bilden sie das Organsystem."
           - text: Ja. Alles, was zusammenarbeitet, ist ein Organ.
             correct: false
             info: "Ein Organ besteht aus Geweben. Was aus mehreren Organen besteht, ist ein Organsystem."
+          - text: Nein. Es sind mehrere Organe, die zusammenarbeiten. Das ist ein Organsystem.
+            correct: true
+            info: "Lunge, Luftröhre und Nase sind einzelne Organe. Zusammen bilden sie das Organsystem."
           - text: Nein. Es ist ein Gewebe, denn es besteht aus Zellen.
             correct: false
             info: "Alles besteht aus Zellen. Ein Gewebe besteht aus gleichen Zellen, das Atmungssystem aus verschiedenen Organen."

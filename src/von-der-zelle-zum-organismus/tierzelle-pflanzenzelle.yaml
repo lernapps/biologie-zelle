@@ -161,12 +161,12 @@ blocks:
         id: kartoffel-gruen
         text: "Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der grünen Schale?"
         options:
-          - text: Im Licht entstehen dort Chloroplasten, sie machen die Schale grün.
-            correct: true
-            info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden. Im Dunkeln der Erde gibt es sie nicht."
           - text: Die Zellen haben jetzt eine Zellwand bekommen.
             correct: false
             info: "Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten."
+          - text: Im Licht entstehen dort Chloroplasten, sie machen die Schale grün.
+            correct: true
+            info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden. Im Dunkeln der Erde gibt es sie nicht."
           - text: Die Kartoffel ist keine richtige Pflanze mehr, sondern ein Tier geworden.
             correct: false
             info: "Eine Pflanze wird nicht zum Tier."
@@ -175,15 +175,15 @@ blocks:
         id: zelle-bestimmen
         text: "Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?"
         options:
-          - text: Es ist eine Pflanzenzelle, zum Beispiel aus der Zwiebelhaut. Ohne Licht gibt es keine Chloroplasten.
-            correct: true
-            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle."
           - text: Lena hat recht. Ohne grüne Körperchen ist es immer eine Tierzelle.
             correct: false
             info: "Tierzellen haben keine Zellwand. Diese Zelle hat eine, also ist es eine Pflanzenzelle."
           - text: Es ist eine Pilzzelle, weil sie keine Chloroplasten hat.
             correct: false
             info: "Pilze haben auch eine Zellwand, aber keine große Vakuole wie hier. Pflanzenzelle ist die bessere Antwort."
+          - text: Es ist eine Pflanzenzelle, zum Beispiel aus der Zwiebelhaut. Ohne Licht gibt es keine Chloroplasten.
+            correct: true
+            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle."
         explanation: "Zellwand und große Vakuole entscheiden, nicht die Farbe."
       - type: number
         id: zellen-pro-mm
@@ -205,4 +205,4 @@ blocks:
           - type: text
             text: |
               Du kennst jetzt den Bau einer Tierzelle und einer Pflanzenzelle. Auf der nächsten Seite zoomst du heraus: Wie
-              werden aus vielen Zellen ein Organ und ein ganzes Lebewesen?
+              werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?

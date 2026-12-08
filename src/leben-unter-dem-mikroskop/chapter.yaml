@@ -2,3 +2,17 @@
 title: Leben unter dem Mikroskop
 summary: Du lernst das Mikroskop kennen und stellst es richtig ein.
 pages: [kennzeichen, mikroskop, praeparat]
+selfAssessment:
+  pages:
+    - exercises:
+        - /leben-unter-dem-mikroskop/kennzeichen/#lebewesen-auswahl
+        - /leben-unter-dem-mikroskop/kennzeichen/#fremdes-ding
+        - /leben-unter-dem-mikroskop/kennzeichen/#roboterhund
+    - exercises:
+        - /leben-unter-dem-mikroskop/mikroskop/#teile-benennen
+        - /leben-unter-dem-mikroskop/mikroskop/#zellen-im-sichtfeld
+        - /leben-unter-dem-mikroskop/mikroskop/#nichts-erkennbar
+    - exercises:
+        - /leben-unter-dem-mikroskop/praeparat/#kreise-deuten
+        - /leben-unter-dem-mikroskop/praeparat/#kontrolle
+        - /leben-unter-dem-mikroskop/praeparat/#echte-laenge

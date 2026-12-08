@@ -2,3 +2,13 @@
 title: Von der Zelle zum Organismus
 summary: Du vergleichst Tierzelle und Pflanzenzelle und ordnest die Ebenen vom Organismus bis zur Zelle.
 pages: [tierzelle-pflanzenzelle, ebenen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /von-der-zelle-zum-organismus/tierzelle-pflanzenzelle/#punkte-deuten
+        - /von-der-zelle-zum-organismus/tierzelle-pflanzenzelle/#zelle-bestimmen
+        - /von-der-zelle-zum-organismus/tierzelle-pflanzenzelle/#zellen-pro-mm
+    - exercises:
+        - /von-der-zelle-zum-organismus/ebenen/#ebenen-ordnen
+        - /von-der-zelle-zum-organismus/ebenen/#beispiele-ebenen
+        - /von-der-zelle-zum-organismus/ebenen/#atmung-ebene
