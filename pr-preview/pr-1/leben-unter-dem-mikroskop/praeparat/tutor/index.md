@@ -95,7 +95,7 @@ Plane den Versuch selbst. Schreibe auf: **Vermutung** (Was erwartest du?), **Var
 
 - Aufgabe `kreise-deuten` (unten)
 
-- Aufgabe `zu-dick` (unten)
+- Aufgabe `fehler-ursachen` (unten)
 
 - Aufgabe `kontrolle` (unten)
 
@@ -122,17 +122,13 @@ Pflanze und Tier.
 - Erklärung: Helle Kreise mit dunklem Rand sind Luftblasen.
 - Link: [../?via=tutor#kreise-deuten](../?via=tutor#kreise-deuten)
 
-### Aufgabe zu-dick
+### Aufgabe fehler-ursachen
 
-- Aufgabe: Beim Drehen am Feintrieb sieht Mia abwechselnd verschiedene Zellen scharf, aber nie alle zusammen. Was verrät ihr das über ihr Präparat?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Okular ist verschmutzt. – Dann wäre das ganze Bild unscharf, nicht nur ein Teil der Zellen.
-  - ✓ Es ist zu dick. Die Zellen liegen in mehreren Schichten übereinander. – Nur in einer dünnen Schicht liegen alle Zellen gleich weit vom Objektiv entfernt.
-  - ✗ Die Zellen bewegen sich. – Zwiebelzellen bewegen sich nicht.
-- Lösung: Es ist zu dick. Die Zellen liegen in mehreren Schichten übereinander.
-- Erklärung: Ein Präparat muss so dünn sein, dass alle Zellen in einer Ebene liegen.
-- Link: [../?via=tutor#zu-dick](../?via=tutor#zu-dick)
+- Aufgabe: Welche Ursache passt zu welchem Fehler im Präparat? Eine Ursache rechts passt zu keinem.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Runde Kreise mit dunklem Rand im Bild – Das Deckglas wurde zu schnell aufgelegt.; Dunkle Knicke und Falten im Häutchen – Das Häutchen wurde nicht glattgestrichen.; Das Bild ist insgesamt zu dunkel, die Zellen liegen übereinander – Das Stück Zwiebelhaut war zu dick.; Das ganze Bild bleibt matt, auch nach dem Scharfstellen – Das Okular oder Objektiv ist verschmutzt.
+- Erklärung: Jeder Fehler hat eine andere Ursache. Luftblasen, Falten und zu dicke Stücke vermeidest du beim Herstellen des Präparats.
+- Link: [../?via=tutor#fehler-ursachen](../?via=tutor#fehler-ursachen)
 
 ### Aufgabe kontrolle
 
