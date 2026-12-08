@@ -38,7 +38,7 @@ blocks:
         image: images/zelle-3d-poster-tier.jpg
         model: models/tierzelle.glb
         alt: "Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern."
-        caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Sie holen aus Zucker Energie für die Zelle, wie ein Kraftwerk, das Strom liefert. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen."
+        caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Es sind viele kleine Kraftwerke: Hier wird aus Nährstoffen Energie für die Zelle frei. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen."
         legend: true
         labels:
           - { marker: "1", x: 9.7, y: 52.8, node: Zellmembran, text: Zellmembran }
