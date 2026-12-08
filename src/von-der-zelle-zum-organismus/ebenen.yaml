@@ -126,24 +126,33 @@ blocks:
             correct: false
             info: "Ein Organsystem besteht aus mehreren Organen. Ein Blatt ist nur ein Organ des Sprosses."
         explanation: "Das Blatt vereint mehrere Gewebe und erfüllt eine Aufgabe. Darum ist es ein Organ."
-      - type: true-false
-        id: organ-zellen
-        text: "Ein Organ besteht aus Zellen, aber nicht aus Geweben."
-        answer: false
-        explanation: "Zellen bilden Gewebe, und mehrere Gewebe bilden ein Organ. Ein Organ besteht also aus Geweben."
+      - type: single-choice
+        id: herz-ebene
+        text: "Ein Kind sagt: „Das Herz ist ein Gewebe, denn es besteht aus Herzmuskelzellen.“ Was stimmt?"
+        options:
+          - text: Das Herz ist ein Organ. Es besteht aus mehreren Geweben, nicht nur aus Muskelgewebe.
+            correct: true
+            info: "Im Herzen arbeitet Muskelgewebe zusammen mit anderen Geweben, zum Beispiel Bindegewebe. Zusammen bilden sie das Organ Herz."
+          - text: Das Herz ist ein Gewebe, weil es nur aus gleichen Zellen besteht.
+            correct: false
+            info: "Ein Gewebe besteht aus gleichen Zellen. Das Herz hat verschiedene Gewebe."
+          - text: Das Herz ist ein Organsystem, weil es sehr wichtig ist.
+            correct: false
+            info: "Wichtig sein macht kein Organsystem. Ein Organsystem besteht aus mehreren Organen, zum Beispiel Herz und Blutgefäße."
+        explanation: "Ein Organ besteht aus mehreren Geweben, die zusammen eine Aufgabe erfüllen."
       - type: number
-        id: ebenen-dazwischen
-        text: Wie viele Ebenen liegen zwischen der Zelle und dem Organismus? Tippe die Zahl.
-        answer: 3
+        id: zellen-im-muskel
+        text: "Ein dünner Muskelstrang ist 2 mm dick. Eine Muskelzelle ist 0,1 mm breit. Wie viele Zellen liegen nebeneinander quer durch den Strang? Tippe die Zahl."
+        answer: 20
         tolerance: 0
         mistakes:
           - {
-              answer: 5,
-              message: "Das sind alle Ebenen mit Zelle und Organismus. Gefragt ist nur, was dazwischen liegt.",
+              answer: 0.05,
+              message: "Du hast 0,1 durch 2 geteilt. Teile die Dicke des Strangs durch die Breite einer Zelle.",
             }
-          - { answer: 4, message: "Zähle nur die Ebenen zwischen den beiden, ohne Zelle und ohne Organismus." }
-        hint: Zähle die Ebenen auf, ohne die erste und die letzte.
-        explanation: "Dazwischen liegen Gewebe, Organ und Organsystem, also drei Ebenen."
+          - { answer: 200, message: "Das Komma ist verrutscht. 2 geteilt durch 0,1 ist weniger." }
+        hint: "Wie oft passen 0,1 mm in 2 mm?"
+        explanation: "2 : 0,1 = 20. Viele solche Zellen nebeneinander und hintereinander bilden das Muskelgewebe."
   - type: section
     id: rueckblick
     title: Rückblick auf das Kapitel

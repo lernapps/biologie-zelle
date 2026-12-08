@@ -90,7 +90,7 @@ blocks:
           - text: Das Auto
             correct: false
             info: "Das Auto bewegt sich. Es wächst aber nicht und hat keine Zellen."
-        explanation: "Lebewesen zeigen alle sechs Kennzeichen. Kerzenflamme, Wolke und Auto haben nur einzelne davon."
+        explanation: "Lebewesen zeigen alle sechs Kennzeichen. Kerzenflamme, Wolke und Auto nur einzelne."
       - type: matching
         id: kennzeichen-zuordnen
         text: Welches Kennzeichen des Lebendigen zeigt das Beispiel?
@@ -107,12 +107,21 @@ blocks:
             right: "Bewegung"
           - left: "Ein Blatt besteht unter dem Mikroskop aus vielen kleinen Kammern."
             right: "Aufbau aus Zellen"
-        explanation: "Jedes Beispiel zeigt ein Kennzeichen besonders deutlich. Ein Lebewesen zeigt alle zusammen."
-      - type: true-false
-        id: pflanzen-bewegen
-        text: "Pflanzen sind keine Lebewesen, weil sie sich nicht bewegen."
-        answer: false
-        explanation: "Pflanzen bewegen sich langsam: Sie wachsen zum Licht, und Blüten öffnen sich. Sie zeigen alle sechs Kennzeichen."
+        explanation: "Ein Lebewesen zeigt alle sechs Kennzeichen zusammen."
+      - type: single-choice
+        id: fremdes-ding
+        text: "Ein Ding bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop sieht man keine Zellen. Ist es ein Lebewesen?"
+        options:
+          - text: Nein. Ihm fehlt ein Kennzeichen, der Aufbau aus Zellen.
+            correct: true
+            info: "Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen."
+          - text: Ja. Fünf von sechs Kennzeichen reichen.
+            correct: false
+            info: "Die Regel heißt: alle sechs."
+          - text: Ja. Es nimmt Stoffe auf, das beweist Leben.
+            correct: false
+            info: "Auch ein Feuer nimmt Stoffe auf."
+        explanation: "Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen."
       - type: single-choice
         id: wolke-pruefen
         text: Eine Wolke wird größer und zieht über den Himmel. Ist sie ein Lebewesen?
@@ -126,7 +135,7 @@ blocks:
           - text: Nein. Sie hat keine Beine.
             correct: false
             info: "Beine braucht ein Lebewesen nicht. Pflanzen und Hefe haben keine und sind trotzdem lebendig."
-        explanation: "Entscheidend sind alle Kennzeichen zusammen, vor allem Stoffwechsel und Aufbau aus Zellen."
+        explanation: "Entscheidend sind alle Kennzeichen zusammen."
       - type: single-choice
         id: kerze-fall
         text: Die Kerze verbraucht Sauerstoff, gibt Wärme ab und wird beim Brennen kleiner. Warum ist sie trotzdem kein Lebewesen?
@@ -142,15 +151,12 @@ blocks:
             info: "Leuchten gehört nicht zu den Kennzeichen. Viele Lebewesen leuchten nie."
         explanation: "Zu einem Lebewesen gehören alle Kennzeichen, auch Zellen und Fortpflanzung."
       - type: number
-        id: alle-kennzeichen
-        text: "Katze, Hefe und Bohnen-Samen sind Lebewesen. Wie viele der sechs Kennzeichen zeigt jedes von ihnen wenigstens in einem Abschnitt seines Lebens? Tippe die Zahl."
-        answer: 6
+        id: wolke-fehlt
+        text: "Eine Wolke wächst und bewegt sich. Das sind zwei der sechs Kennzeichen. Wie viele Kennzeichen fehlen ihr noch? Tippe die Zahl."
+        answer: 4
         tolerance: 0
         mistakes:
-          - { answer: 1, message: "Ein Kennzeichen reicht nicht. Auch eine Kerzenflamme bewegt sich." }
-          - {
-              answer: 3,
-              message: "Die Hälfte reicht nicht. Eine Wolke zeigt zum Beispiel Wachstum und Bewegung, ist aber kein Lebewesen.",
-            }
-        hint: Lies noch einmal, wann etwas ein Lebewesen ist.
-        explanation: "Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens."
+          - { answer: 2, message: "Das sind die Kennzeichen, die sie hat. Gefragt ist, wie viele fehlen." }
+          - { answer: 6, message: "Zwei Kennzeichen hat die Wolke ja. Zähle nur die fehlenden." }
+        hint: "Es gibt sechs Kennzeichen. Ziehe die ab, die die Wolke hat."
+        explanation: "6 − 2 = 4. Der Wolke fehlen Reizbarkeit, Stoffwechsel, Fortpflanzung und der Aufbau aus Zellen. Darum ist sie kein Lebewesen."

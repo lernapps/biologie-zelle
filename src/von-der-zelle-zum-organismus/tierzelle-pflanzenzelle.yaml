@@ -160,11 +160,27 @@ blocks:
             correct: false
             info: "Eine große Vakuole mit Zellsaft haben Pflanzenzellen."
         explanation: "Tierzelle und Pflanzenzelle haben beide Zellmembran, Zellplasma und Zellkern. Zellwand, große Vakuole und Chloroplasten gibt es nur bei Pflanzen."
-      - type: true-false
-        id: tierzelle-kern
-        text: "Tierzellen haben keinen Zellkern."
-        answer: false
-        explanation: "Auch Tierzellen haben einen Zellkern. Auf dem Foto der Mundschleimhaut ist er in jeder Zelle zu sehen."
+      - type: single-choice
+        id: punkte-deuten
+        text: Auf dem Foto der Mundschleimhaut liegt in jeder Zelle ein dunkler Punkt. Was ist das?
+        material:
+          - type: figure
+            image: images/mundschleimhaut.jpg
+            alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt."
+            caption: Zellen aus der Mundschleimhaut.
+            source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
+            licence: CC-BY-SA-3.0
+        options:
+          - text: Der Zellkern
+            correct: true
+            info: "Jede dieser Zellen hat genau einen Kern. Auch Tierzellen haben also einen Zellkern."
+          - text: Ein Chloroplast
+            correct: false
+            info: "Chloroplasten sind grün und kommen nur in Pflanzenzellen vor. Diese Zellen sind rosa und stammen von einem Tier."
+          - text: Eine Luftblase
+            correct: false
+            info: "Luftblasen sind Kreise mit dunklem Rand und hellem Innern, außerhalb der Zellen. Die Punkte hier liegen in den Zellen und sind dunkel gefüllt."
+        explanation: "Die dunklen Punkte sind die Zellkerne. Tierzellen haben einen Zellkern, aber keine Zellwand und keine Chloroplasten."
       - type: single-choice
         id: zwiebel-ohne-gruen
         text: Zwiebelzellen sind Pflanzenzellen. Warum findest du in ihnen trotzdem keine Chloroplasten?
