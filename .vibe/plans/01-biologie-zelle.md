@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -135,9 +135,10 @@ Suche muss ich später wiederholen. Zeichnungen (Zoom-Leiste, Zelle als Schema, 
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Schnitt und Kandidaten passen. Mundschleimhaut-Mikrofoto ja. Kein Organ-Foto (Schafsleber); Treppe an Pflanze mit Fotos (Blattzellen, Blattgewebe, Blatt, Spross, Pflanze) und am Menschen als Zeichnung (Körperumriss aus #410, sobald da). Kerze: Zeichnung oder CC0-Foto. KMK-Volltext: kmk.org .../2024_06_13-WeBiS_Biologie_MSA.pdf. Commons: eigener User-Agent, 1-2 s Pause, Special:FilePath?width=1200, jedes Bild vor Einbau ansehen.
 
 ### Answers
 
@@ -163,15 +164,15 @@ Suche muss ich später wiederholen. Zeichnungen (Zoom-Leiste, Zelle als Schema, 
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -185,6 +186,33 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+
+**Seiten** (Reihenfolge nach `requires`; eine Kompetenz, eine Seite):
+
+| Kap. | Seite (id) | Kompetenz | Öffnung / Wechsel / Belohnung |
+|---|---|---|---|
+| 1 Leben unter dem Mikroskop | `kennzeichen` Ist eine Kerze lebendig? | `kennzeichen-des-lebendigen` | Einstieg: Kerze, Auto, Samen, Hefe, Wolke zuordnen (lebt / lebt nicht) mit Grund; dann die Kennzeichen lesen; Übung: Fall prüfen. Belohnung: eigene Prüfliste. |
+| | `mikroskop` Das Mikroskop kennenlernen | `mikroskopieren` | Einstieg: Teile am Foto benennen (labelled-figure, matching); dann virtuelles Mikroskop: Objektiv wechseln, scharf stellen, Vergrößerung = Okular × Objektiv. |
+| | `praeparat` Zwiebelhaut sehen und zeichnen | `praeparat-und-zeichnung` | Einstieg: Zwiebelhaut-Foto 40×; Schritte des Präparats ordnen (ordering+); Zeichenregeln an einer Zeichnung prüfen (Fehler finden). Belohnung: Zeichnung nach Regeln. Anleitung für Klasse/Zuhause (Iod nur mit Lehrkraft). |
+| 2 Von der Zelle zum Organismus | `tierzelle-pflanzenzelle` Zwiebelhaut und Mundschleimhaut | `tierzelle-pflanzenzelle` | Einstieg: zwei Mikrofotos nebeneinander („Was fällt auf?"); Vergleichsschema füllt sich; Teile benennen (labelled-figure + matching); Fehlvorstellung „Tierzellen haben keinen Kern". |
+| | `ebenen` Zelle, Gewebe, Organ, Organismus | `organisationsebenen` | Einstieg: Treppe an der Pflanze mit Fotos (Blattzellen → Blattgewebe → Blatt → Spross → Pflanze), dann am Menschen (Zeichnung, Körperumriss aus #410 sobald da); ordering+ zum Ordnen. |
+
+Kein Baustein von außen: keine Recap-Seite. Zusätzlich: Seite „Medienübersicht" (Runtime), Glossar, Tutor-Seiten (Runtime).
+Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wiederkehrendes Bild ist der **Zoom mit Größenleiste** am Rand jeder Seite (cm → mm → µm).
+
+**Muster** (Name · Kompetenzart · Form · Beispiel · Daten):
+- `Prüfen am Fall` · beurteilen · `multiple-choice`/`true-false` mit Grund je Antwort · „Kerze: bewegt sich, wächst, braucht Sauerstoff – lebt sie?" · `data/dinge.yaml` (Ding, Kennzeichen erfüllt).
+- `Teile benennen` · benennen · `labelled-figure` + `matching` Teil ↔ Aufgabe · Mikroskop, Zelle · `data/teile.yaml`.
+- `Schritte ordnen` · ordnen · `ordering` (heute; ordering+ wenn veröffentlicht) · Präparat herstellen, Ebenen · `data/schritte.yaml`.
+- `Fehler finden` · prüfen · `multiple-choice` am Bild (Zeichnung mit Fehlern als `material`).
+- `Vergleichen` · unterscheiden · `table` Vergleichsschema Tierzelle/Pflanzenzelle, wächst von Seite zu Seite · `data/zelltypen.yaml`.
+
+**Figuren** (alle Zeichnungen: Fable-Agent, SVG, CC BY-SA 4.0, Urheber Oliver Jägle, keine Texte im SVG, Beschriftung über `labelled-figure`): Zoom-Größenleiste (cm, mm, µm, wiederkehrend, feste Farben pro Stufe), Kerze, Mikroskop-Teile (Schema), Zelle Tier und Pflanze (Schema mit nummerierten Marken), Treppe der Ebenen, Mensch-Ebenen (Zeichnung). Fotos: siehe Bilderliste. 3D: Zelle als GLB in `assets/3d/` mit vorgerenderten Ansichten (Regler dreht), erst nach der Musterseite; melde „ordering+" und 3D-Betrachter dem Orchestrator.
+
+**Komponente** `MikroskopZoom` (einzige): Lernende wählen Objektiv (4×, 10×, 40×), drehen den Schärferegler und sehen das vorgerenderte Bild (scharf/unscharf, Zwiebelhaut Fotofolge); Größenleiste zeigt die Stufe. Prüft: erst Objektiv klein, dann scharf stellen; gibt Vergrößerung aus. Kann nicht: eigenes Präparat, Zeichnen im Browser. Warum kein Block: Regler mit Zustand. Text ohne JavaScript: Beschreibung und Bildfolge. Es ist keine Pflichtübung (Frage daneben).
+
+**Wie ein späterer Agent Kapitel 3 ergänzt:** Datei `chapter.yaml` im neuen Kapitelordner; Zoom-Größenleiste um die Stufe nm erweitern; `zelltypen.yaml` um Bakterienzelle und Virus ergänzen.
 
 ## Code
 
@@ -209,11 +237,19 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite K1 'kennzeichen' (Ist eine Kerze lebendig?): Fable-Agent zeichnet Zoom-Größenleiste (cm-mm-µm) und Kerze; Seite mit Einstieg (Dinge zuordnen), Kennzeichen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; Glossar; Lernenden-Prüfung
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite K1 'mikroskop': Mikroskop-Foto/Schema mit labelled-figure + matching, Komponente MikroskopZoom (Objektiv, scharf stellen) mit Test und nojs; Fable-Agent rendert Bildfolge
+- [ ] Seite K1 'praeparat': Zwiebelhaut-Foto, Schritte ordnen (ordering, ordering+ vermerkt), Zeichenregeln mit Fehlerbild, Versuchsanleitung mit Sicherheitshinweis
+- [ ] Kapitel 1 abschließen: chapter.yaml, Rückblick, Bildnachweise (src/images mit Quelle, Urheber, Lizenz), Medienübersicht
+- [ ] Seite K2 'tierzelle-pflanzenzelle': Zwiebelhaut und Mundschleimhaut nebeneinander, Vergleichsschema (data/zelltypen.yaml), Zell-Schema labelled-figure (Fable), Übungen mit Fehlvorstellungen
+- [ ] Seite K2 'ebenen': Treppe an der Pflanze (Fotos) und am Menschen (Zeichnung, Umriss aus #410 wenn da), ordering+, Fehler Gewebe/Organ; 3D-Zelle als GLB in assets/3d/ mit vorgerenderten Ansichten und Meldung an Orchestrator
+- [ ] Kapitel 2 abschließen: chapter.yaml, Rückblick, Nachweise; Zoom-Leiste und Vergleichsschema in beiden Kapiteln gleich; Alltext und Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten scheitern)
+- [ ] Zwei Prüfer starten (Lernende 11 Jahre, Fachprüfer Biologie) über Musterseite und ganze App; Funde und Änderungen im PR; LICENSE, LICENSE-CONTENT.md, README auf Oliver Jägle (MIT / CC BY-SA 4.0)
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
