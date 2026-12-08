@@ -256,7 +256,7 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 - [x] Seite K1 'praeparat': Zwiebelhaut-Foto, Schritte ordnen (ordering, ordering+ vermerkt), Zeichenregeln mit Fehlerbild, Versuchsanleitung mit Sicherheitshinweis
 - [x] Kapitel 1 abschließen: chapter.yaml, Rückblick, Bildnachweise (src/images mit Quelle, Urheber, Lizenz), Medienübersicht
 - [x] Seite K2 'tierzelle-pflanzenzelle': Zwiebelhaut und Mundschleimhaut nebeneinander, Vergleichsschema (data/zelltypen.yaml), Zell-Schema labelled-figure (Fable), Übungen mit Fehlvorstellungen
-- [ ] Seite K2 'ebenen': Treppe an der Pflanze (Fotos) und am Menschen (Zeichnung, Umriss aus #410 wenn da), ordering+, Fehler Gewebe/Organ; 3D-Zelle als GLB in assets/3d/ mit vorgerenderten Ansichten und Meldung an Orchestrator
+- [x] Seite K2 'ebenen': Treppe an der Pflanze (Fotos) und am Menschen (Zeichnung, Umriss aus #410 wenn da), ordering+, Fehler Gewebe/Organ; 3D-Zelle als GLB in assets/3d/ mit vorgerenderten Ansichten und Meldung an Orchestrator
 - [ ] Kapitel 2 abschließen: chapter.yaml, Rückblick, Nachweise; Zoom-Leiste und Vergleichsschema in beiden Kapiteln gleich; Alltext und Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten scheitern)
 - [ ] Zwei Prüfer starten (Lernende 11 Jahre, Fachprüfer Biologie) über Musterseite und ganze App; Funde und Änderungen im PR; LICENSE, LICENSE-CONTENT.md, README auf Oliver Jägle (MIT / CC BY-SA 4.0)
 - [ ] Seite K1 'kennzeichen' (Ist eine Kerze lebendig?): Kerzen-Zeichnung, sechs Kennzeichen (festgelegte Liste), Dinge zuordnen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; keine Zoom-Leiste

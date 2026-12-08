@@ -19,6 +19,12 @@ blocks:
         caption: "Zellen aus der Mundschleimhaut, angefärbt. Die Zellen sind weich und unregelmäßig rund."
         source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
         licence: CC-BY-SA-3.0
+      - type: figure
+        image: images/zoom-leiste-um.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
+        caption: "Die Größenleiste. Beide Zellarten sind kleiner als 1 mm, meist 10 µm bis 300 µm. Darum steht der Zeiger auf µm."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Oben siehst du Zellen einer Pflanze, der Zwiebel. Darunter siehst du Zellen der Mundschleimhaut, also Zellen
