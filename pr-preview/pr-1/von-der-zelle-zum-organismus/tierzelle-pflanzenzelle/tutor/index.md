@@ -82,6 +82,15 @@ Welche Teile haben Tierzelle und Pflanzenzelle?:
 
 ### Nur in Pflanzenzellen
 
+Teile der Zelle, ihre Aufgaben und warum sie so gebaut sind:
+- Teil und Bau | Aufgabe | Warum so gebaut?
+- Zellmembran: eine hauchdünne Haut um die Zelle | Sie lässt Nährstoffe hinein und Abfall hinaus. | Die Zelle braucht Nachschub, aber nicht alles darf hinein. Eine dünne Haut mit kleinen Durchlässen wählt aus.
+- Zellplasma: eine zähe, wässrige Masse | Hier laufen viele Vorgänge der Zelle ab. Die Teile liegen darin. | Wasser erlaubt, dass Stoffe sich treffen. Die Teile bleiben an ihrem Platz, weil die Masse zäh ist.
+- Zellkern: eine Kugel mit eigener Hülle | Er steuert die Zelle und trägt die Erbinformation. | Die Zelle braucht eine Bauanleitung. Die Hülle schützt sie wie eine Mappe im Schrank.
+- Zellwand: eine feste Schicht außen, nur bei Pflanzen | Sie stützt die Zelle und gibt ihr die Form. | Pflanzen haben kein Skelett. Die festen Wände vieler Zellen halten Stängel und Blätter aufrecht.
+- Vakuole: ein großer Raum voller Wasser | Sie speichert Wasser und drückt die Zelle prall gegen die Zellwand. | Der Wasserdruck macht die Zelle steif, wie bei einem prall gefüllten Ballon. Fehlt Wasser, welkt die Pflanze.
+- Chloroplast: ein grünes Körperchen, nur in grünen Teilen | Er fängt Licht ein und bildet Traubenzucker. | Der grüne Farbstoff fängt Licht auf. Darum liegen Chloroplasten in Blättern, die im Licht stehen, aber nicht in Wurzeln im Dunkeln.
+
 - **Vakuole**: Ein Raum in der Zelle, gefüllt mit Zellsaft. In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
 
 - **Chloroplast**: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht aus Wasser und Kohlenstoffdioxid Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
@@ -100,7 +109,7 @@ Zellwand. Sie sind darum flexibler und haben ganz verschiedene Formen.
 
 - Aufgabe `kartoffel-gruen` (unten)
 
-- Aufgabe `zelle-bestimmen` (unten)
+- Aufgabe `topfpflanze` (unten)
 
 - Aufgabe `zellen-pro-mm` (unten)
 
@@ -143,17 +152,17 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Erklärung: Chloroplasten bilden sich, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen.
 - Link: [../?via=tutor#kartoffel-gruen](../?via=tutor#kartoffel-gruen)
 
-### Aufgabe zelle-bestimmen
+### Aufgabe topfpflanze
 
-- Aufgabe: Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?
+- Aufgabe: Eine Topfpflanze lässt die Blätter hängen. Nach dem Gießen richtet sie sich nach einigen Stunden wieder auf. Was geschieht in ihren Zellen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lena hat recht, denn eine Zelle ohne grüne Körperchen ist eine Tierzelle. – Tierzellen haben keine Zellwand. Diese Zelle hat eine.
-  - ✗ Das lässt sich nicht sagen, denn die Farbe ist hier das wichtigste Merkmal. – Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr.
-  - ✓ Es ist keine Tierzelle, sondern wohl eine Pflanzenzelle aus einem dunklen Teil, etwa der Zwiebel. – Zellwand und große Vakuole sprechen für eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten.
-- Lösung: Es ist keine Tierzelle, sondern wohl eine Pflanzenzelle aus einem dunklen Teil, etwa der Zwiebel.
-- Erklärung: Zellwand und große Vakuole entscheiden, nicht die Farbe.
-- Link: [../?via=tutor#zelle-bestimmen](../?via=tutor#zelle-bestimmen)
+  - ✓ Die Vakuolen füllen sich mit Wasser und drücken die Zellen prall gegen die Zellwand. – Der Wasserdruck in den Zellen hält die Pflanze steif. Ohne Wasser fällt sie zusammen.
+  - ✗ Die Zellwände wachsen in den Stunden nach dem Gießen kräftig nach. – Zellwände wachsen langsam. Sie sind schon vorher da. Das Aufrichten kommt vom Wasserdruck.
+  - ✗ Die Chloroplasten pumpen das Gießwasser in die Blätter hoch. – Chloroplasten fangen Licht ein. Das Wasser füllt die Vakuolen.
+- Lösung: Die Vakuolen füllen sich mit Wasser und drücken die Zellen prall gegen die Zellwand.
+- Erklärung: Der Bau von Zellwand und Vakuole erklärt das Welken und das Aufrichten.
+- Link: [../?via=tutor#topfpflanze](../?via=tutor#topfpflanze)
 
 ### Aufgabe zellen-pro-mm
 

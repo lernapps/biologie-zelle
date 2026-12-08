@@ -57,13 +57,13 @@ also lebendig? Denke kurz nach und halte deine Vermutung fest. Prüfe sie dann m
 - **Reizbarkeit**: Ein Lebewesen reagiert auf Reize wie Licht oder Berührung.
 
 Die sechs Kennzeichen des Lebendigen:
-- Kennzeichen | Das heißt | Beispiel
-- Bewegung | Es bewegt sich selbst, auch ganz langsam. | Eine Schnecke kriecht. Ein Vogel fliegt.
-- Reizbarkeit | Es reagiert auf Reize wie Licht oder Berührung. | Ein Hund bellt, wenn es klingelt.
-- Stoffwechsel | Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. | Ein Baum nimmt Wasser auf und bildet Zucker.
-- Wachstum und Entwicklung | Es wird größer und verändert sich. | Aus einer Kaulquappe wird ein Frosch.
-- Fortpflanzung | Lebewesen einer Art bekommen Nachkommen. | Eine Henne legt Eier, Küken schlüpfen.
-- Aufbau aus Zellen | Es besteht aus Zellen. | Ein Blatt besteht aus vielen kleinen Zellen.
+- Kennzeichen | Das heißt | Wozu braucht es ein Lebewesen?
+- Bewegung | Es bewegt sich selbst, auch langsam. Eine Schnecke kriecht, ein Vogel fliegt. | Es kann Nahrung suchen und Gefahr ausweichen.
+- Reizbarkeit | Es reagiert auf Reize wie Licht oder Berührung. Tiere haben dafür Sinnesorgane, zum Beispiel Augen, Ohren oder Tasthaare. | Es merkt, wo Nahrung oder Gefahr ist, und kann reagieren.
+- Stoffwechsel | Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. Ein Baum nimmt Wasser auf und bildet Zucker. | Es gewinnt daraus Energie und Baustoffe für den eigenen Körper.
+- Wachstum und Entwicklung | Es wird größer und verändert sich. Aus einer Kaulquappe wird ein Frosch. | Aus einem kleinen Anfang wird ein Lebewesen, das alles kann.
+- Fortpflanzung | Lebewesen einer Art bekommen Nachkommen. Eine Henne legt Eier, Küken schlüpfen. | Die Art bleibt bestehen, auch wenn einzelne Lebewesen sterben.
+- Aufbau aus Zellen | Es besteht aus Zellen. Ein Blatt besteht aus vielen kleinen Zellen. | Jede Zelle ist ein Baustein mit eigenen Aufgaben, wie ein Stein in einer Mauer.
 
 - **Lebewesen**: Ein Lebewesen zeigt alle sechs Kennzeichen des Lebendigen, wenigstens in einem Abschnitt seines Lebens. Bei der Fortpflanzung zählt die Art. Nicht jedes einzelne Tier muss Nachkommen haben.
 
@@ -83,7 +83,7 @@ wenigstens in einem Abschnitt seines Lebens. Fehlt auch nur ein Kennzeichen, ist
 
 - Aufgabe `lebewesen-zaehlen` (unten)
 
-- Aufgabe `fremdes-ding` (unten)
+- Aufgabe `tasthaare` (unten)
 
 - Aufgabe `hefe-teig` (unten)
 
@@ -131,17 +131,17 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
   - 3: Ding B zeigt nicht alle Kennzeichen. Es ist kein Lebewesen.
 - Link: [../?via=tutor#lebewesen-zaehlen](../?via=tutor#lebewesen-zaehlen)
 
-### Aufgabe fremdes-ding
+### Aufgabe tasthaare
 
-- Aufgabe: Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop findet er keine einzige Zelle. Lebt es?
+- Aufgabe: Eine Katze hat lange, empfindliche Tasthaare an der Schnauze. Wozu nützt ihr dieser Bau?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, denn fünf von sechs Kennzeichen sind schon genug. – Die Regel heißt: alle sechs.
-  - ✗ Ja, denn es nimmt Stoffe auf, wie es auch Tiere tun. – Stoffe aufzunehmen reicht nicht. Auch eine Maschine kann Strom aufnehmen.
-  - ✓ Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen. – Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen.
-- Lösung: Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen.
-- Erklärung: Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen.
-- Link: [../?via=tutor#fremdes-ding](../?via=tutor#fremdes-ding)
+  - ✓ Die Haare spüren Berührung, so findet die Katze im Dunkeln den Weg. – Tasthaare sind Sinnesorgane. Sie nehmen Reize auf. Das ist Reizbarkeit.
+  - ✗ Die Haare halten die Schnauze warm, wenn die Katze schläft. – Zum Wärmen dient das dichte Fell. Tasthaare sind lang, dünn und sehr empfindlich.
+  - ✗ Die Haare machen die Katze schneller, wenn sie rennt. – Tasthaare haben nichts mit der Geschwindigkeit zu tun. Sie spüren Reize.
+- Lösung: Die Haare spüren Berührung, so findet die Katze im Dunkeln den Weg.
+- Erklärung: Der Bau (lang, dünn, empfindlich) passt zur Aufgabe: Reize aufnehmen.
+- Link: [../?via=tutor#tasthaare](../?via=tutor#tasthaare)
 
 ### Aufgabe hefe-teig
 

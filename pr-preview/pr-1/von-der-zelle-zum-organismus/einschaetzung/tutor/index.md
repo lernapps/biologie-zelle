@@ -54,8 +54,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe tom-kern der Seite „Zwiebelhaut und Mundschleimhaut“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe zelle-bestimmen der Seite „Zwiebelhaut und Mundschleimhaut“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe topfpflanze der Seite „Zwiebelhaut und Mundschleimhaut“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe zellen-pro-mm der Seite „Zwiebelhaut und Mundschleimhaut“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe ebenen-ordnen der Seite „Zelle, Gewebe, Organ, Organismus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe beispiele-ebenen der Seite „Zelle, Gewebe, Organ, Organismus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe buche-herbst der Seite „Zelle, Gewebe, Organ, Organismus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe herzmuskel der Seite „Zelle, Gewebe, Organ, Organismus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

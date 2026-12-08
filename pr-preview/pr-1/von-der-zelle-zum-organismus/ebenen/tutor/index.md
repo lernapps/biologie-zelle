@@ -55,17 +55,22 @@ Bild: Schema einer Pflanzenzelle mit brauner Zellwand, großer blauer Vakuole, v
 
 Bild: Viele gleiche grüne Pflanzenzellen liegen dicht nebeneinander in Reihen. Bildunterschrift: Ebene 2: Viele gleiche Zellen mit derselben Aufgabe bilden ein Gewebe.
 
+Warum bilden Zellen Gewebe? Viele gleiche Zellen schaffen eine Aufgabe besser als eine einzelne, wie viele
+Hände beim Tragen. Muskelzellen sind zum Beispiel lang und können sich zusammenziehen. Viele davon nebeneinander
+ziehen stark. Hautzellen liegen dicht und schützen. Blattzellen haben viele Chloroplasten und bilden Zucker.
+Jeder Bau passt zur Aufgabe.
+
 - **Ebene**: Eine Stufe im Aufbau eines Lebewesens, von der Zelle bis zum ganzen Lebewesen.
 
 - **Gewebe**: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel Blattgewebe oder die Haut eines Blatts.
 
 Bild: Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern. Bildunterschrift: Ebene 3: Ein Blatt besteht aus mehreren Geweben. Es ist ein Organ.
 
-- **Organ**: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker.
+- **Organ**: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten Haut, Blattgrün-Gewebe und Leitungsbahnen zusammen.
 
 Bild: Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze. Bildunterschrift: Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es ist ein Organsystem.
 
-- **Organsystem**: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung.
+- **Organsystem**: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung. Der Mund zerkleinert, der Magen mischt, der Darm nimmt Nährstoffe auf. Keines schafft das allein.
 
 Bild: Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber. Bildunterschrift: Ebene 5: Wurzelsystem und Sprosssystem arbeiten zusammen. Die ganze Pflanze ist ein Organismus.
 
@@ -87,7 +92,7 @@ Bild: Umriss eines Menschen von vorn. Darin liegen die Verdauungsorgane: Speiser
 
 - Aufgabe `moehre` (unten)
 
-- Aufgabe `buche-herbst` (unten)
+- Aufgabe `herzmuskel` (unten)
 
 ### Rückblick auf das Kapitel
 
@@ -124,14 +129,14 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 - Erklärung: Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ.
 - Link: [../?via=tutor#moehre](../?via=tutor#moehre)
 
-### Aufgabe buche-herbst
+### Aufgabe herzmuskel
 
-- Aufgabe: Eine Buche wirft im Herbst alle Blätter ab und lebt weiter. Blätter bilden aber Zucker. Wie passt das zusammen?
+- Aufgabe: Herzmuskelzellen sind lang, ziehen sich zusammen und sind fest miteinander verbunden. Was folgt daraus für das Herz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Winter lebt die Buche von Vorräten und bildet im Frühjahr neue Blätter. – Die Buche speichert Zucker und Stärke in Stamm und Wurzeln und verbraucht sie im Winter.
-  - ✗ Es passt nicht, denn Blätter bilden gar keinen Zucker. – Blätter bilden mit Licht Traubenzucker. Das ist ihre wichtigste Aufgabe.
-  - ✗ Es passt nicht, denn Bäume brauchen zum Leben keine Blätter. – Ohne neue Blätter im Frühjahr würde der Baum verhungern.
-- Lösung: Im Winter lebt die Buche von Vorräten und bildet im Frühjahr neue Blätter.
-- Erklärung: Blätter sind die Zuckerquelle. Im Winter hilft der Vorrat.
-- Link: [../?via=tutor#buche-herbst](../?via=tutor#buche-herbst)
+  - ✓ Viele solche Zellen als Gewebe ziehen gemeinsam stark und pumpen das Blut durch den Körper. – Gleicher Bau, gleiche Aufgabe: Zusammen sind die Zellen stark genug.
+  - ✗ Jede Zelle pumpt für sich allein, die Verbindung zu den anderen ist unwichtig. – Erst die feste Verbindung lässt viele Zellen gemeinsam ziehen.
+  - ✗ Die langen Zellen speichern Zucker, das Herz ist darum ein Vorratsgewebe. – Lang und zusammenziehbar passt zur Bewegung, nicht zum Speichern.
+- Lösung: Viele solche Zellen als Gewebe ziehen gemeinsam stark und pumpen das Blut durch den Körper.
+- Erklärung: Der Bau der Zellen passt zur Aufgabe des Gewebes und des Organs.
+- Link: [../?via=tutor#herzmuskel](../?via=tutor#herzmuskel)

@@ -61,18 +61,14 @@ Bild: Ein Lichtmikroskop von der Seite mit zehn Marken. 1 Okular oben, 2 Tubus, 
 
 ### Die Teile und ihre Aufgaben
 
-Teile des Mikroskops und ihre Aufgaben:
-- Teil | Aufgabe
-- Okular | Hier schaust du hinein. Es vergrößert 10-fach.
-- Tubus | Das Rohr zwischen Okular und Objektiv.
-- Objektivrevolver | Die drehbare Scheibe mit den Objektiven. Du schwenkst ein Objektiv ein.
-- Objektiv | Es sitzt über dem Präparat. Es gibt Objektive mit 4×, 10× und 40×.
-- Objekttisch | Hier liegt der Objektträger mit dem Präparat. Klammern halten ihn fest.
-- Blende | Sie regelt, wie viel Licht durch das Präparat geht.
-- Grobtrieb (großes Rad) | Er stellt das Bild grob scharf.
-- Feintrieb (kleines Rad) | Er stellt das Bild fein scharf.
-- Stativ | Es trägt alle Teile.
-- Lampe | Sie macht Licht. Ohne Licht siehst du nichts.
+Teile des Mikroskops, ihre Aufgaben und warum sie so gebaut sind:
+- Teil und Bau | Aufgabe | Warum so gebaut?
+- Okular und Tubus: eine Linse oben, darunter ein Rohr | Du schaust hinein. Das Okular vergrößert 10-fach. | Eine Glaslinse ist in der Mitte dick und lenkt Licht so, dass Dinge größer aussehen, wie bei einer Lupe. Das Mikroskop hat zwei Linsen hintereinander und vergrößert darum stärker. Das Rohr hält den Abstand fest.
+- Objektivrevolver mit drei Objektiven: kurz, mittel, lang | Du schwenkst ein Objektiv ein: 4×, 10× oder 40×. | Ein schwaches Objektiv zeigt viel und hilft beim Finden. Ein starkes zeigt wenig, aber groß. Mit der drehbaren Scheibe wechselst du schnell.
+- Objekttisch mit Klammern: eine flache Platte | Hier liegt der Objektträger. | Die Klammern halten das Glas fest. Sonst wackelt das Bild schon bei kleiner Berührung.
+- Blende: ein Ring mit verstellbarer Öffnung unter dem Tisch | Sie lässt viel oder wenig Licht durch. | Zellen sind fast durchsichtig. Zu viel Licht lässt sie verschwinden, zu wenig macht das Bild dunkel.
+- Grobtrieb (großes Rad) und Feintrieb (kleines Rad) | Sie bewegen den Tisch nach oben oder unten, bis das Bild scharf ist. | Das große Rad bewegt in großen Schritten, das geht schnell. Das kleine Rad bewegt in winzigen Schritten und stellt genau scharf.
+- Lampe im Fuß und Stativ als Säule | Die Lampe leuchtet von unten durch das Präparat. Das Stativ trägt alles. | Das Licht geht durch das Präparat in dein Auge, darum muss ein Präparat dünn sein. Der schwere Fuß verhindert Wackeln.
 
 - **Objektträger**: Eine kleine, flache Glasplatte. Das Präparat liegt darauf.
 
@@ -85,7 +81,7 @@ Bild 10 · 10 = 100-fach vergrößert. Unten liegt ein Zwiebelhaut-Präparat. Du
 **Sichtfeld**. Die violetten Punkte sind die Zellkerne, die Steuerzentren der Zellen. Im echten Präparat sind
 Zellkerne ungefärbt kaum zu sehen und mit Iod gelb-braun. Beginne mit dem kleinsten Objektiv. Am echten Mikroskop
 stellst du erst mit dem Grobtrieb grob scharf und dann mit dem Feintrieb fein. Dabei schaust du ins Okular und
-drehst vom Präparat weg, nie darauf zu. Hier im Modell gibt es nur den Feintrieb. Trage ein Mikroskop immer mit
+drehst vom Präparat weg, nie darauf zu, sonst kann das Objektiv das Glas berühren. Hier im Modell gibt es nur den Feintrieb. Trage ein Mikroskop immer mit
 zwei Händen. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
 Zellen und auf den schwarzen Balken im Bild.
 
@@ -103,7 +99,7 @@ Interaktiv: Ein virtuelles Mikroskop zeigt Zwiebelhaut-Zellen. Mit dem Objektiv 
 
 - Aufgabe `objektiv-erkennen` (unten)
 
-- Aufgabe `ben-protokoll` (unten)
+- Aufgabe `muenze` (unten)
 
 ### Wie geht es weiter?
 
@@ -156,14 +152,14 @@ Zwiebelhaut her und zeichnest, was du siehst.
   - 40: Bei 40× ist das Sichtfeld nur 0,45 mm breit. Dort passen 1,5 solche Zellen hinein.
 - Link: [../?via=tutor#objektiv-erkennen](../?via=tutor#objektiv-erkennen)
 
-### Aufgabe ben-protokoll
+### Aufgabe muenze
 
-- Aufgabe: Ben schreibt ins Protokoll: „Bei 400-fach sehe ich weniger Zellen als bei 40-fach. Mein Mikroskop ist schlecht.“ Was stimmt?
+- Aufgabe: Ein Kind will eine Münze unter dem Mikroskop ansehen. Sie liegt auf dem Objekttisch, aber das Bild bleibt schwarz. Woran liegt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen. – Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt.
-  - ✗ Ben hat recht, denn ein gutes Mikroskop zeigt meistens mehr Zellen. – Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer.
-  - ✗ Ben muss die Blende zudrehen, dann sieht er wieder mehr Zellen. – Die Blende ändert nur das Licht, nicht den Ausschnitt.
-- Lösung: Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen.
-- Erklärung: Das Sichtfeld wird mit der Vergrößerung kleiner.
-- Link: [../?via=tutor#ben-protokoll](../?via=tutor#ben-protokoll)
+  - ✓ Das Licht kommt von unten und geht durch das Präparat. Durch Metall geht es nicht. – Dieses Mikroskop durchleuchtet Dinge. Darum müssen Präparate dünn und durchsichtig sein.
+  - ✗ Das Kind hat die Blende zu weit geöffnet, darum ist alles schwarz. – Eine offene Blende macht das Bild eher heller. Hier fehlt das Licht von unten.
+  - ✗ Die Münze ist zu klein für das Objektiv, es kann sie nicht erkennen. – Auch kleine Dinge sieht ein Mikroskop. Es braucht nur Licht durch das Objekt.
+- Lösung: Das Licht kommt von unten und geht durch das Präparat. Durch Metall geht es nicht.
+- Erklärung: Der Bau mit der Lampe unten verlangt dünne, durchsichtige Präparate.
+- Link: [../?via=tutor#muenze](../?via=tutor#muenze)
