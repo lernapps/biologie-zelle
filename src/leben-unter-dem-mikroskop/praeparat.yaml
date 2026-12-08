@@ -110,20 +110,20 @@ blocks:
             correct: false
             info: "Zellen haben eine Zellwand und liegen dicht nebeneinander. Die Kreise liegen darüber und sind innen leer."
         explanation: "Helle Kreise mit dunklem Rand sind Luftblasen."
-      - type: single-choice
-        id: zu-dick
-        text: "Beim Drehen am Feintrieb sieht Mia abwechselnd verschiedene Zellen scharf, aber nie alle zusammen. Was verrät ihr das über ihr Präparat?"
-        options:
-          - text: Das Okular ist verschmutzt.
-            correct: false
-            info: "Dann wäre das ganze Bild unscharf, nicht nur ein Teil der Zellen."
-          - text: Es ist zu dick. Die Zellen liegen in mehreren Schichten übereinander.
-            correct: true
-            info: "Nur in einer dünnen Schicht liegen alle Zellen gleich weit vom Objektiv entfernt."
-          - text: Die Zellen bewegen sich.
-            correct: false
-            info: "Zwiebelzellen bewegen sich nicht."
-        explanation: "Ein Präparat muss so dünn sein, dass alle Zellen in einer Ebene liegen."
+      - type: matching
+        id: fehler-ursachen
+        text: Welche Ursache passt zu welchem Fehler im Präparat? Eine Ursache rechts passt zu keinem.
+        distractors: [Das Iod war zu alt]
+        pairs:
+          - left: "Runde Kreise mit dunklem Rand im Bild"
+            right: "Das Deckglas wurde zu schnell aufgelegt."
+          - left: "Dunkle Knicke und Falten im Häutchen"
+            right: "Das Häutchen wurde nicht glattgestrichen."
+          - left: "Das Bild ist insgesamt zu dunkel, die Zellen liegen übereinander"
+            right: "Das Stück Zwiebelhaut war zu dick."
+          - left: "Das ganze Bild bleibt matt, auch nach dem Scharfstellen"
+            right: "Das Okular oder Objektiv ist verschmutzt."
+        explanation: "Jeder Fehler hat eine andere Ursache. Luftblasen, Falten und zu dicke Stücke vermeidest du beim Herstellen des Präparats."
       - type: single-choice
         id: kontrolle
         text: "Du vermutest, dass Iod die Zellkerne einer Zwiebelhaut sichtbar macht. Welches zweite Präparat ist die Kontrolle?"
