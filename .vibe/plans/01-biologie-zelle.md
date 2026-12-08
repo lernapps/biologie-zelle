@@ -40,6 +40,9 @@ Organsystem und Organismus. Ein Zoom mit Größenleiste zeigt immer, wo man gera
   Berührung"). Regel: Ein Lebewesen zeigt alle Kennzeichen, wenigstens in einem Abschnitt seines Lebens.
 - Zoom-Leiste nur auf Seiten mit Größenbezug: mikroskop, praeparat, tierzelle-pflanzenzelle, ebenen; nicht auf kennzeichen.
 - Kein `scope` in app.yaml: kein `open-task`, kein eigenes Material der Lehrkraft; optional laut structure.md.
+- Vorlagen vor eigenen Zeichnungen (Nachtrag 3), geprüft am 2026-12-08: (a) Tier- und Pflanzenzelle: LadyofHats `Animal cell structure en.svg` und `Plant cell structure-en.svg` (gemeinfrei) geöffnet und angesehen: viel zu detailliert für Klasse 5-6 (Golgi, ER, Ribosomen, Geißel), Beschriftung englisch und fest eingebaut; nicht übernommen, die eigenen Schemata zeigen nur die geforderten Teile. (b) Mikroskop: das Commons-Foto `Optical microscope nikon alphaphot.jpg` (gemeinfrei) trägt eingebrannte Nummern 1-9, eine Nikon-Marke und ist ein Binokular, nicht übernommen; eine beschriftete Zeichnung habe ich nicht gefunden (Commons sperrte die Suche mit HTTP 429), darum eigene Zeichnung. (c) Körperumriss und Verdauung: aus lernapps/biologie-koerper übernommen. (d) Pflanzentreppe: kein Foto-Satz gefunden, darum eigene Zeichnungen (Foto-Blattzelle von Commons war ein Elektronenmikroskopbild, nicht für Klasse 5-6).
+- Nachweis in der Medienübersicht: Die Seite zeigt nur das Feld `licence`, nicht `source`. Umgehung: Urheber im Feld `licence` (z. B. „CC-BY-2.0, loganrickert, verkleinert"). TODO(app-templates): Medienübersicht soll `source` zeigen.
+- 3D (Nachtrag 5): Freie Modelle geprüft: NIH 3D (Suche liefert 404), Smithsonian 3D (403), Sketchfab (Suche erreichbar, Download braucht Konto: nicht möglich). Darum baut Fable beide Zellen (Schema, CC BY-SA 4.0).
 - Musterseite ist `mikroskop` (nicht `kennzeichen`): sie trägt Zoom-Leiste und MikroskopZoom. Name, Farben, Stufen der Leiste
   mit der Musterseite melden.
 
