@@ -51,6 +51,15 @@ Experiment: Vermutung, Variable, Kontrolle, Ergebnis. Einheiten mit Leerzeichen:
 „Du"-Anrede, einfache Sprache. Fachwörter auf jeder Seite beim ersten Vorkommen erklären und ins Glossar.
 Nur Deutsch. Keine Sprachausgabe.
 
+## Structure and function (Nachtrag 7, vor allen anderen Regeln)
+
+Zu jedem Teil, das eine Seite zeigt oder nennt, steht im Text Bau, Aufgabe und Grund („weil …, darum …"), kindgerecht mit
+Vergleich aus dem Alltag, **vor** jeder Übung dazu. Einstieg und Übungen fragen keinen Zusammenhang, den die Seite nicht vorher
+erklärt hat. Mindestens eine Übung je Seite schließt an einem neuen Fall von Bau auf Aufgabe oder umgekehrt
+(`tasthaare`, `muenze`, `ohne-deckglas`, `topfpflanze`, `herzmuskel`). Die Tabelle Teil | Bau | Funktion | Grund | Stelle im Text |
+Übung liegt in `.vibe/research/struktur-funktion.md` und wird bei jedem neuen Teil ergänzt. Tabellen im Text haben höchstens drei
+Spalten („Teil und Bau", „Aufgabe", „Warum so gebaut?").
+
 ## Exercise patterns
 
 Jede Seite endet mit `uebung`, 4-6 Aufgaben, gemischte Typen (mindestens ein `matching` mit `distractors` oder eine `number`),
