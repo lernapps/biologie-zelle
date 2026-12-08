@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -105,6 +105,24 @@ Größen: cm, mm, µm. Nur Deutsch. Keine Fotos von Menschen als Ganzes; Mundsch
 Lücken: Wasserpest (Elodea) mit Chloroplasten, beschriftetes Lichtmikroskop-Schema, Gewebe Pflanze (Blattquerschnitt),
 Kerze/Lebewesen-Fotos für Kennzeichen (Tiere, Pflanzen, Hefe). Commons und Wikipedia sperrten die Abfragen (HTTP 429);
 Suche muss ich später wiederholen. Zeichnungen (Zoom-Leiste, Zelle als Schema, Treppe, Mikroskop-Teile) beauftrage ich nach dem Plan beim Fable-Agenten.
+
+### Prüfungen (Lernende Klasse 5, Fachprüfer Biologie), Funde und Änderungen
+
+- Musterseite `mikroskop`, Lernenden-Prüfung: Zelle/µm ohne Erklärung, Größenleiste unverständlich, Fachwörter nach Gebrauch,
+  Regler schwer, „40" dreifach, Übungen am Text. Geändert: Einstieg mit Haar-Vergleich, Bildunterschrift der Leiste,
+  Definitionen vor Gebrauch, Regler mit Richtung, 10×10 als Beispiel, Übung am Modell.
+- Ganze App, Fachprüfer (Lauf 1): Sachfehler (Zellwand „nur Pflanzen", Chloroplasten „nur Pflanzen", Zwiebel bildet keinen Zucker,
+  Blatt macht „Zucker aus Licht", Lebewesen/Fortpflanzung einzeln, „Zellen nur mit Mikroskop"), Sicherheit im Versuch (Messer, Iod nur
+  Klasse, Schutzbrille), Fachbegriffe Fotosynthese, Tubus/Revolver. Alles geändert.
+- Ganze App, beide Prüfer (Lauf 1+2), Anspruch der Übungen (Nachtrag 4): rund 40 % mehr als Wiedergabe. Ersetzt: u. a. „Pflanzen
+  sind keine Lebewesen (wahr/falsch)" → Keimling-Vorhersage; „Katze, Hefe, Bohne: wie viele Kennzeichen?" → Fremdes-Ding-Fall;
+  „Tierzellen haben keinen Zellkern" → Foto deuten; „Ein Organ besteht nicht aus Geweben" → Blatt-Streitfall; „Wie viele Ebenen
+  dazwischen?" → Atmungssystem-Fall; „Okular×Objektiv rechnen" (doppelt) → Zellen im Sichtfeld, echte Länge aus Zeichnung.
+  Antwortpositionen gemischt. Lauf 2 (Fachprüfer): 27 Übungen, 74 % mehr als Wiedergabe, 37 % davon nicht trivial; danach weitere
+  triviale ersetzt (Roboterhund, Keimling, Selin-Dunkelbild, Kontrolle, Mia-zu-dick, Zeichenfehler mit Regeln).
+- Nicht durch mich lösbar (Plattform, gemeldet): Knopf „Lösung" nach dem ersten Fehlversuch, „Richtige Antwort" doppelt, Matching-Hinweis
+  ohne Ort, Medienübersicht ohne Quelle/Link, Mehrfachauswahl verrät nach dem ersten Fehler die Lösung, Quellenband verdeckt Bildrand.
+- Ungeprüft: Lauf auf echten Schul-Tablets; Fotos haben keinen Maßstab (Quelle nennt keinen); Mitochondrien nur in der Tierzelle.
 
 ## Explore
 
@@ -261,14 +279,14 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 - [x] Seite K2 'tierzelle-pflanzenzelle': Zwiebelhaut und Mundschleimhaut nebeneinander, Vergleichsschema (data/zelltypen.yaml), Zell-Schema labelled-figure (Fable), Übungen mit Fehlvorstellungen
 - [x] Seite K2 'ebenen': Treppe an der Pflanze (Fotos) und am Menschen (Zeichnung, Umriss aus #410 wenn da), ordering+, Fehler Gewebe/Organ; 3D-Zelle als GLB in assets/3d/ mit vorgerenderten Ansichten und Meldung an Orchestrator
 - [x] Kapitel 2 abschließen: chapter.yaml, Rückblick, Nachweise; Zoom-Leiste und Vergleichsschema in beiden Kapiteln gleich; Alltext und Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten scheitern)
-- [ ] Zwei Prüfer starten (Lernende 11 Jahre, Fachprüfer Biologie) über Musterseite und ganze App; Funde und Änderungen im PR; LICENSE, LICENSE-CONTENT.md, README auf Oliver Jägle (MIT / CC BY-SA 4.0)
-- [ ] Seite K1 'kennzeichen' (Ist eine Kerze lebendig?): Kerzen-Zeichnung, sechs Kennzeichen (festgelegte Liste), Dinge zuordnen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; keine Zoom-Leiste
+- [x] Zwei Prüfer starten (Lernende 11 Jahre, Fachprüfer Biologie) über Musterseite und ganze App; Funde und Änderungen im PR; LICENSE, LICENSE-CONTENT.md, README auf Oliver Jägle (MIT / CC BY-SA 4.0)
+- [x] Seite K1 'kennzeichen' (Ist eine Kerze lebendig?): Kerzen-Zeichnung, sechs Kennzeichen (festgelegte Liste), Dinge zuordnen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; keine Zoom-Leiste
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
@@ -281,7 +299,7 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
