@@ -98,17 +98,17 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 
 ### Aufgabe ebenen-ordnen
 
-- Aufgabe: Ordne die Beispiele beim Menschen von der kleinsten zur größten Ebene.
+- Aufgabe: Ein Regenwurm kam auf dieser Seite nicht vor. Ordne seine Teile von der kleinsten zur größten Ebene.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Eine Muskelzelle, 2. Das Muskelgewebe, 3. Der Oberarmmuskel, 4. Das Bewegungssystem aus Knochen und Muskeln, 5. Der ganze Mensch
-- Erklärung: Zellen bilden das Gewebe, Gewebe den Muskel als Organ, Organe das Bewegungssystem, alle Organsysteme den Menschen.
+- Lösung: 1. Eine Zelle der Regenwurm-Haut, 2. Das Hautgewebe des Regenwurms, 3. Der Darm des Regenwurms, 4. Der Verdauungsapparat des Regenwurms aus Mund, Darm und After, 5. Der ganze Regenwurm
+- Erklärung: Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungsapparat als Organsystem, alle Organsysteme den ganzen Regenwurm.
 - Link: [../?via=tutor#ebenen-ordnen](../?via=tutor#ebenen-ordnen)
 
 ### Aufgabe beispiele-ebenen
 
-- Aufgabe: Welche Ebene beschreibt das Beispiel?
+- Aufgabe: Löwenzahn kam auf dieser Seite nicht vor. Welcher Ebene gehört jeder Teil an?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine einzelne Nervenzelle – Zelle; Das Blut – Gewebe; Die Haut – Organ; Das Nervensystem – Organsystem; Ein Hund – Organismus
+- Lösung: Eine einzelne Zelle aus der Blattoberfläche – Zelle; Die Blattoberfläche aus vielen gleichen Zellen – Gewebe; Ein Blatt des Löwenzahns – Organ; Stängel, Blätter und Blüte zusammen – Organsystem; Der ganze Löwenzahn mit Wurzel – Organismus
 - Erklärung: Je mehr Teile zusammenarbeiten, desto höher die Ebene.
 - Link: [../?via=tutor#beispiele-ebenen](../?via=tutor#beispiele-ebenen)
 
