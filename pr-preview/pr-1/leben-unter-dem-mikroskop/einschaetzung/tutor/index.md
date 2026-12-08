@@ -54,11 +54,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe lebewesen-auswahl der Seite „Ist eine Kerze lebendig?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe fremdes-ding der Seite „Ist eine Kerze lebendig?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe roboterhund der Seite „Ist eine Kerze lebendig?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe lebewesen-zaehlen der Seite „Ist eine Kerze lebendig?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe hefe-teig der Seite „Ist eine Kerze lebendig?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe teile-benennen der Seite „Das Mikroskop kennenlernen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe zellen-im-sichtfeld der Seite „Das Mikroskop kennenlernen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe nichts-erkennbar der Seite „Das Mikroskop kennenlernen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe kreise-deuten der Seite „Zwiebelhaut sehen und zeichnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A8: Aufgabe kontrolle der Seite „Zwiebelhaut sehen und zeichnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A8: Aufgabe versuch-planen der Seite „Zwiebelhaut sehen und zeichnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe echte-laenge der Seite „Zwiebelhaut sehen und zeichnen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

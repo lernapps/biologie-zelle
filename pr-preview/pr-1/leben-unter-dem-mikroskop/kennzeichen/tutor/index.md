@@ -81,11 +81,11 @@ wenigstens in einem Abschnitt seines Lebens. Fehlt auch nur ein Kennzeichen, ist
 
 - Aufgabe `kennzeichen-zuordnen` (unten)
 
-- Aufgabe `welpe-wachstum` (unten)
+- Aufgabe `lebewesen-zaehlen` (unten)
 
 - Aufgabe `fremdes-ding` (unten)
 
-- Aufgabe `roboterhund` (unten)
+- Aufgabe `hefe-teig` (unten)
 
 - Aufgabe `keimling` (unten)
 
@@ -103,11 +103,11 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Champignon aus dem Supermarkt – Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen.
   - ✓ Die Hefe im Brotteig – Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich.
-  - ✓ Der Samen einer Bohne – Er ruht, aber er keimt und wächst zur Pflanze.
-  - ✗ Ein wachsender Salzkristall – Der Kristall wächst, hat aber keine Zellen.
-  - ✗ Die Kerzenflamme – Die Flamme bewegt sich. Sie besteht aber nicht aus Zellen.
-  - ✗ Das Auto – Das Auto bewegt sich. Es wächst aber nicht und hat keine Zellen.
-- Lösung: Der Champignon aus dem Supermarkt; Die Hefe im Brotteig; Der Samen einer Bohne
+  - ✓ Der trockene Samen einer Bohne – Er ruht, aber er keimt und wächst zur Pflanze.
+  - ✗ Ein Salzkristall, der in der Lösung wächst – Der Kristall wächst, hat aber keine Zellen und keinen Stoffwechsel.
+  - ✗ Ein Eiszapfen, der jeden Tag länger wird – Er besteht nicht aus Zellen.
+  - ✗ Ein Lagerfeuer, das sich ausbreitet – Das Feuer besteht nicht aus Zellen.
+- Lösung: Der Champignon aus dem Supermarkt; Die Hefe im Brotteig; Der trockene Samen einer Bohne
 - Erklärung: Lebewesen zeigen alle sechs Kennzeichen.
 - Link: [../?via=tutor#lebewesen-auswahl](../?via=tutor#lebewesen-auswahl)
 
@@ -115,54 +115,55 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 
 - Aufgabe: Welches Kennzeichen des Lebendigen zeigt die Beobachtung? Zwei der Wörter rechts sind keine Kennzeichen.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Mimose klappt ihre Blätter zusammen, wenn man sie berührt. – Reizbarkeit; Ein Fisch nimmt Sauerstoff aus dem Wasser auf und gibt Kohlenstoffdioxid ab. – Stoffwechsel; Ein Eichhörnchen bringt im Frühjahr Junge zur Welt. – Fortpflanzung; Ein Zwiebelhäutchen besteht unter dem Mikroskop aus lauter kleinen Kammern. – Aufbau aus Zellen
-- Erklärung: Atmung gehört zum Stoffwechsel, und nicht jedes Lebewesen hat ein Fell.
+- Lösung: Die Blätter einer Mimose klappen zusammen, wenn man sie anstupst. – Reizbarkeit; Ein Fisch nimmt Sauerstoff aus dem Wasser auf und gibt Kohlenstoffdioxid ab. – Stoffwechsel; Ein Eichhörnchen bringt im Frühjahr Junge zur Welt. – Fortpflanzung; Unter dem Mikroskop besteht ein Zwiebelhäutchen aus lauter kleinen Kammern. – Aufbau aus Zellen
+- Erklärung: Größe und Farbe gehören nicht zu den sechs Kennzeichen.
 - Link: [../?via=tutor#kennzeichen-zuordnen](../?via=tutor#kennzeichen-zuordnen)
 
-### Aufgabe welpe-wachstum
+### Aufgabe lebewesen-zaehlen
 
-- Aufgabe: Ein Welpe wiegt bei der Geburt 400 g. Nach acht Wochen wiegt er 4 kg. Um das Wievielfache ist er schwerer geworden? Tippe die Zahl.
+- Aufgabe: In der Tabelle steht, was Forscher an drei Dingen über ihr ganzes Leben beobachtet haben. Wie viele der drei Dinge sind Lebewesen? Tippe die Zahl.
 - Antwortformat: eine Zahl eintippen
-- Lösung: 10
-- Erklärung: 4 kg sind 4000 g. 4000 : 400 = 10.
-- Tipp der App: Rechne 4 kg in Gramm um und teile durch 400 g.
+- Lösung: 2
+- Erklärung: Hase und Bohne zeigen alle sechs Kennzeichen. Dem Feuer fehlen drei.
+- Tipp der App: Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens.
 - Typische Fehler und was die App sagt:
-  - 3600: Das ist der Unterschied in Gramm. Gefragt ist, um das Wievielfache er schwerer ist.
-  - 1: 4 kg und 400 g sind nicht gleich. 1 kg sind 1000 g.
-- Link: [../?via=tutor#welpe-wachstum](../?via=tutor#welpe-wachstum)
+  - 1: Die Bohne ruht lange, zeigt aber im Leben alle Kennzeichen. Zähle auch sie.
+  - 3: Beim Feuer fehlen drei Kennzeichen. Es ist kein Lebewesen.
+- Link: [../?via=tutor#lebewesen-zaehlen](../?via=tutor#lebewesen-zaehlen)
 
 ### Aufgabe fremdes-ding
 
-- Aufgabe: Ein Ding bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop sieht man keine Zellen. Ist es ein Lebewesen?
+- Aufgabe: Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop sieht er nur eine gleichmäßige Masse ohne Kammern. Lebt es?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein. Ihm fehlt ein Kennzeichen, der Aufbau aus Zellen. – Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen.
-  - ✗ Ja. Fünf von sechs Kennzeichen reichen. – Die Regel heißt: alle sechs.
-  - ✗ Ja. Es nimmt Stoffe auf, das beweist Leben. – Auch ein Feuer nimmt Stoffe auf.
-- Lösung: Nein. Ihm fehlt ein Kennzeichen, der Aufbau aus Zellen.
+  - ✓ Nein, denn der Aufbau aus Zellen fehlt. – Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen.
+  - ✗ Ja, denn fünf von sechs Kennzeichen reichen. – Die Regel heißt: alle sechs.
+  - ✗ Ja, denn es nimmt Stoffe auf wie ein Tier. – Auch ein Feuer nimmt Stoffe auf.
+- Lösung: Nein, denn der Aufbau aus Zellen fehlt.
 - Erklärung: Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen.
 - Link: [../?via=tutor#fremdes-ding](../?via=tutor#fremdes-ding)
 
-### Aufgabe roboterhund
+### Aufgabe hefe-teig
 
-- Aufgabe: Ein Roboterhund bewegt sich, reagiert auf Licht, nimmt Strom auf und baut Kopien von sich. Er besteht aus Metall. Lebt er?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Hefeteig in einer warmen Schüssel hebt sich und bildet Blasen. Dieselbe Menge im Kühlschrank bleibt flach. Was folgt daraus? Wähle alle richtigen aus.
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja. Er zeigt fast alle Kennzeichen, das reicht. – Fast alle reichen nicht. Ein Lebewesen zeigt alle sechs.
-  - ✓ Nein. Er besteht nicht aus Zellen und wächst nicht von selbst. Er ist eine Maschine. – Zellen und eigenes Wachstum fehlen.
-  - ✗ Ja. Er reagiert auf Reize wie ein Hund. – Auch Maschinen reagieren auf Reize.
-- Lösung: Nein. Er besteht nicht aus Zellen und wächst nicht von selbst. Er ist eine Maschine.
-- Erklärung: Entscheidend sind alle sechs Kennzeichen, auch der Aufbau aus Zellen.
-- Link: [../?via=tutor#roboterhund](../?via=tutor#roboterhund)
+  - ✓ Die Hefe hat Stoffwechsel und bildet im Warmen Gas. – Hefe baut Zucker um und gibt Gas ab.
+  - ✓ Kälte verlangsamt den Stoffwechsel der Hefe. – Im Kühlschrank arbeitet die Hefe nur langsam.
+  - ✗ Der Teig dehnt sich nur aus, weil Wärme ihn aufbläst. – Das Gas stammt aus der Hefe.
+  - ✗ Die Hefe ist im Kühlschrank gestorben. – Kälte macht Hefe nur langsam.
+- Lösung: Die Hefe hat Stoffwechsel und bildet im Warmen Gas.; Kälte verlangsamt den Stoffwechsel der Hefe.
+- Erklärung: Die Blasen zeigen den Stoffwechsel der Hefe.
+- Link: [../?via=tutor#hefe-teig](../?via=tutor#hefe-teig)
 
 ### Aufgabe keimling
 
 - Aufgabe: Ein Bohnenkeimling steht in einem dunklen Karton. Nur links ist ein schmaler Lichtspalt. Was wirst du nach drei Tagen sehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Keimling wächst gerade nach oben, denn Pflanzen reagieren nicht auf Licht. – Pflanzen reagieren auf Licht. Das ist Reizbarkeit.
-  - ✗ Der Keimling wächst gar nicht, denn ohne volles Licht wächst keine Pflanze. – Keimlinge wachsen auch mit wenig Licht.
-  - ✓ Der Keimling ist zum Spalt hin gebogen. Er hat auf den Reiz Licht reagiert und ist gewachsen. – Pflanzen reagieren langsam, zum Beispiel durch Wachsen zum Licht.
-- Lösung: Der Keimling ist zum Spalt hin gebogen. Er hat auf den Reiz Licht reagiert und ist gewachsen.
+  - ✗ Der Keimling wächst gerade hoch, denn Pflanzen reagieren nicht auf Licht. – Pflanzen reagieren auf Licht. Das ist Reizbarkeit.
+  - ✗ Der Keimling bleibt klein, denn ohne volles Licht wächst keine Pflanze. – Keimlinge wachsen auch mit wenig Licht.
+  - ✓ Der Keimling biegt sich zum Spalt, denn er reagiert auf Licht und wächst. – Pflanzen reagieren langsam, zum Beispiel durch Wachsen zum Licht.
+- Lösung: Der Keimling biegt sich zum Spalt, denn er reagiert auf Licht und wächst.
 - Erklärung: Die Biegung zum Licht zeigt Reizbarkeit und Wachstum.
 - Link: [../?via=tutor#keimling](../?via=tutor#keimling)

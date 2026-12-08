@@ -95,9 +95,9 @@ Plane den Versuch selbst. Schreibe auf: **Vermutung** (Was erwartest du?), **Var
 
 - Aufgabe `kreise-deuten` (unten)
 
-- Aufgabe `fehler-ursachen` (unten)
+- Aufgabe `fleck-ort` (unten)
 
-- Aufgabe `kontrolle` (unten)
+- Aufgabe `versuch-planen` (unten)
 
 - Aufgabe `zeichenfehler` (unten)
 
@@ -112,46 +112,46 @@ Pflanze und Tier.
 
 ### Aufgabe kreise-deuten
 
-- Aufgabe: In deinem Präparat siehst du einige runde Kreise mit dunklem Rand und hellem Innern, die nicht zu den Zellen passen. Was ist die wahrscheinlichste Ursache?
+- Aufgabe: In deinem Präparat siehst du runde Kreise, die nicht zu den Zellen passen: innen hell und außen mit dunklem Rand. Was ist die wahrscheinlichste Ursache?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim Auflegen des Deckglases wurde Luft eingeschlossen. Das sind Luftblasen. – Luftblasen sind helle Kreise mit dunklem Rand. Du vermeidest sie mit einem schräg angesetzten Deckglas. Gezeichnet werden sie nicht.
-  - ✗ Das sind besonders große Zellkerne. – Zellkerne liegen in den Zellen und sind dunkel gefüllt, nicht hell mit Rand.
-  - ✗ Das sind Zellen von einem Tier, die auf die Zwiebel gekommen sind. – Zellen haben eine Zellwand und liegen dicht nebeneinander. Die Kreise liegen darüber und sind innen leer.
-- Lösung: Beim Auflegen des Deckglases wurde Luft eingeschlossen. Das sind Luftblasen.
+  - ✓ Beim Auflegen des Deckglases wurde Luft eingeschlossen. – Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt. Gezeichnet werden sie nicht.
+  - ✗ Das sind Zellen, die sich gerade teilen. – Sich teilende Zellen liegen in der Zellschicht und haben eine Wand. Die Kreise liegen darüber.
+  - ✗ Das sind Öltropfen, die aus der Zwiebel austreten. – Ein Öltropfen wäre gelblich und nicht leer. Die Kreise sind innen hell.
+- Lösung: Beim Auflegen des Deckglases wurde Luft eingeschlossen.
 - Erklärung: Helle Kreise mit dunklem Rand sind Luftblasen.
 - Link: [../?via=tutor#kreise-deuten](../?via=tutor#kreise-deuten)
 
-### Aufgabe fehler-ursachen
+### Aufgabe fleck-ort
 
-- Aufgabe: Welche Ursache passt zu welchem Fehler im Präparat? Eine Ursache rechts passt zu keinem.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Runde Kreise mit dunklem Rand im Bild – Das Deckglas wurde zu schnell aufgelegt.; Dunkle Knicke und Falten im Häutchen – Das Häutchen wurde nicht glattgestrichen.; Das Bild ist insgesamt zu dunkel, die Zellen liegen übereinander – Das Stück Zwiebelhaut war zu dick.; Das ganze Bild bleibt matt, auch nach dem Scharfstellen – Das Okular oder Objektiv ist verschmutzt.
-- Erklärung: Jeder Fehler hat eine andere Ursache. Luftblasen, Falten und zu dicke Stücke vermeidest du beim Herstellen des Präparats.
-- Link: [../?via=tutor#fehler-ursachen](../?via=tutor#fehler-ursachen)
-
-### Aufgabe kontrolle
-
-- Aufgabe: Du vermutest, dass Iod die Zellkerne einer Zwiebelhaut sichtbar macht. Welches zweite Präparat ist die Kontrolle?
+- Aufgabe: Im Sichtfeld sitzt ein dunkler Fleck. Er bleibt an derselben Stelle, wenn du den Objektträger verschiebst. Er dreht sich mit, wenn du das Okular drehst. Wo sitzt er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Häutchen mit doppelt so viel Iod – Es gibt dann keinen Vergleich ohne Iod.
-  - ✗ Ein Stück Kartoffel mit Iod – Pflanzenteil und Iod ändern sich zugleich.
-  - ✓ Dasselbe Zwiebelhäutchen, nur mit Wasser statt Iod – Die Kontrolle ändert nur die Variable, hier das Iod.
-- Lösung: Dasselbe Zwiebelhäutchen, nur mit Wasser statt Iod
-- Erklärung: Eine Kontrolle unterscheidet sich nur in der Variablen.
-- Link: [../?via=tutor#kontrolle](../?via=tutor#kontrolle)
+  - ✓ Im Okular, zum Beispiel als Staubkorn. – Was sich mit dem Okular dreht, sitzt im Okular. Du kannst es mit einem Tuch reinigen.
+  - ✗ Im Präparat, zum Beispiel als Zellkern. – Ein Fleck im Präparat würde mit dem Objektträger wandern.
+  - ✗ Auf dem Deckglas, zum Beispiel als Fingerabdruck. – Ein Fleck auf dem Deckglas würde wie das Präparat wandern.
+- Lösung: Im Okular, zum Beispiel als Staubkorn.
+- Erklärung: Der Fleck verrät seinen Ort: Er bewegt sich mit dem Teil, an dem er sitzt.
+- Link: [../?via=tutor#fleck-ort](../?via=tutor#fleck-ort)
+
+### Aufgabe versuch-planen
+
+- Aufgabe: Du vermutest: Iod macht die Zellkerne einer Zwiebelhaut sichtbar. Ordne die Teile des Versuchs zu. Eine Möglichkeit rechts gehört zu keinem Teil.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Vermutung – Mit Iod sehe ich die Zellkerne besser.; Variable – Das Iod, das ich zugebe oder weglasse.; Kontrolle – Dasselbe Häutchen, nur mit Wasser.; Ergebnis – Mit Iod sind die Kerne gelb-braun, ohne kaum zu sehen.
+- Erklärung: Eine Kontrolle unterscheidet sich vom Versuch nur in der Variablen.
+- Link: [../?via=tutor#versuch-planen](../?via=tutor#versuch-planen)
 
 ### Aufgabe zeichenfehler
 
-- Aufgabe: Regeln für eine Zeichnung: nur Umrisse, nicht schraffieren, gerade waagerechte Beschriftungslinien, die sich nicht kreuzen. Diese Zeichnung folgt nicht allen Regeln. Welche Fehler siehst du?
+- Aufgabe: Diese Zeichnung folgt nicht allen Regeln für biologische Zeichnungen. Welche Fehler siehst du? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Zellen sind schraffiert. – Richtig. In einer biologischen Zeichnung gibt es nur Umrisse. Schraffur verdeckt, was man erkennen soll.
-  - ✓ Beschriftungslinien sind schräg und kreuzen sich. – Richtig. Beschriftungslinien sind gerade und waagerecht und kreuzen sich nicht. So ist klar, welches Wort zu welchem Teil gehört.
-  - ✗ Die Zellkerne fehlen. – Die Zellkerne sind da, als helle Kreise in der Schraffur.
-  - ✗ Die Beschriftungslinien führen nach links. – Alle Linien führen nach rechts. Das ist erlaubt.
-- Lösung: Die Zellen sind schraffiert.; Beschriftungslinien sind schräg und kreuzen sich.
+  - ✓ Die Zellen sind schraffiert. – Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll.
+  - ✓ Zwei Beschriftungslinien kreuzen sich. – Beschriftungslinien sind gerade und kreuzen sich nicht.
+  - ✗ Die Zeichnung ist nicht bunt ausgemalt. – Biologische Zeichnungen werden nicht ausgemalt.
+  - ✗ Es sind nicht alle Zellen des Bildes gezeichnet. – Man zeichnet nur wenige, typische Zellen.
+- Lösung: Die Zellen sind schraffiert.; Zwei Beschriftungslinien kreuzen sich.
 - Erklärung: Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien.
 - Link: [../?via=tutor#zeichenfehler](../?via=tutor#zeichenfehler)
 
@@ -161,7 +161,7 @@ Pflanze und Tier.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 0,3 (erlaubte Abweichung: 0,01)
 - Erklärung: 30 mm : 100 = 0,3 mm. Das passt zu einer Zwiebelzelle.
-- Tipp der App: Die Zeichnung ist 100-fach vergrößert.
+- Tipp der App: Teile die Länge auf der Zeichnung durch die Vergrößerung.
 - Typische Fehler und was die App sagt:
   - 3000: Du hast mal 100 gerechnet. Die Zeichnung ist vergrößert, also teilst du.
   - 30: Das ist die Länge auf der Zeichnung. In Wirklichkeit ist die Zelle viel kleiner.

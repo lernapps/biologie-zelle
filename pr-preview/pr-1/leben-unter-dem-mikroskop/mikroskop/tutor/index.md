@@ -103,7 +103,7 @@ Interaktiv: Ein virtuelles Mikroskop zeigt Zwiebelhaut-Zellen. Mit dem Objektiv 
 
 - Aufgabe `nichts-erkennbar` (unten)
 
-- Aufgabe `grobtrieb-warum` (unten)
+- Aufgabe `ben-protokoll` (unten)
 
 ### Wie geht es weiter?
 
@@ -134,14 +134,14 @@ Zwiebelhaut her und zeichnest, was du siehst.
 
 ### Aufgabe zu-dunkel
 
-- Aufgabe: Selin hat ein scharfes, aber dunkles Bild. Sie dreht am Objektivrevolver, damit es heller wird. Was sagst du ihr?
+- Aufgabe: Bei 10× ist dein Bild scharf. Du schwenkst auf 40× und lässt alles andere stehen. Das Bild ist unscharf und dunkler. Was machst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das ändert die Helligkeit nicht. Stelle die Blende oder die Lampe nach. – Die Blende lässt Licht durch das Präparat, die Lampe macht Licht. Ein anderes Objektiv ändert die Vergrößerung.
-  - ✗ Gute Idee, ein stärkeres Objektiv macht jedes Bild heller. – Ein stärkeres Objektiv zeigt einen kleineren Ausschnitt und lässt oft sogar weniger Licht ankommen.
-  - ✗ Dreh lieber am Grobtrieb, dann wird es heller. – Der Grobtrieb ändert nur die Schärfe, nicht die Helligkeit.
-- Lösung: Das ändert die Helligkeit nicht. Stelle die Blende oder die Lampe nach.
-- Erklärung: Für die Helligkeit sind Blende und Lampe zuständig.
+  - ✓ Ich stelle mit dem Feintrieb nach und öffne die Blende etwas. – Bei jedem Objektiv liegt die scharfe Stelle woanders, und das stärkere Objektiv lässt weniger Licht ankommen.
+  - ✗ Ich lege das Präparat neu auf, es ist verrutscht. – Das Präparat liegt noch richtig. Bei 40× zeigt das Sichtfeld nur einen anderen, kleineren Ausschnitt.
+  - ✗ Ich nehme wieder das 10×-Objektiv, das 40× ist kaputt. – Das 40×-Objektiv funktioniert. Es braucht nur neue Einstellungen.
+- Lösung: Ich stelle mit dem Feintrieb nach und öffne die Blende etwas.
+- Erklärung: Nach dem Wechsel stellst du Schärfe und Licht neu ein.
 - Link: [../?via=tutor#zu-dunkel](../?via=tutor#zu-dunkel)
 
 ### Aufgabe nichts-erkennbar
@@ -156,14 +156,14 @@ Zwiebelhaut her und zeichnest, was du siehst.
 - Erklärung: Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an.
 - Link: [../?via=tutor#nichts-erkennbar](../?via=tutor#nichts-erkennbar)
 
-### Aufgabe grobtrieb-warum
+### Aufgabe ben-protokoll
 
-- Aufgabe: Warum stellst du bei Objektiv 40× nur mit dem Feintrieb scharf?
+- Aufgabe: Ben schreibt ins Protokoll: „Bei 400-fach sehe ich weniger Zellen als bei 40-fach. Mein Mikroskop ist schlecht.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Grobtrieb ist bei starken Objektiven kaputt. – Der Grobtrieb funktioniert immer. Er bewegt aber in zu großen Schritten.
-  - ✗ Der Feintrieb vergrößert stärker als der Grobtrieb. – Beide Räder ändern nur die Schärfe. Die Vergrößerung kommt von Okular und Objektiv.
-  - ✓ Das Objektiv ist dem Präparat sehr nah. Der Grobtrieb könnte es berühren. – Der Grobtrieb bewegt in großen Schritten. Beim starken Objektiv ist der Abstand winzig, und das Objektiv kann das Glas berühren.
-- Lösung: Das Objektiv ist dem Präparat sehr nah. Der Grobtrieb könnte es berühren.
-- Erklärung: Der Feintrieb bewegt in winzigen Schritten.
-- Link: [../?via=tutor#grobtrieb-warum](../?via=tutor#grobtrieb-warum)
+  - ✓ Das ist normal, denn das Sichtfeld wird kleiner, und es passen weniger Zellen hinein. – Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt.
+  - ✗ Ben hat recht, ein gutes Mikroskop zeigt immer mehr Zellen. – Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer.
+  - ✗ Ben muss die Blende zudrehen, dann sieht er wieder alle Zellen. – Die Blende ändert nur das Licht, nicht den Ausschnitt.
+- Lösung: Das ist normal, denn das Sichtfeld wird kleiner, und es passen weniger Zellen hinein.
+- Erklärung: Das Sichtfeld wird mit der Vergrößerung kleiner.
+- Link: [../?via=tutor#ben-protokoll](../?via=tutor#ben-protokoll)

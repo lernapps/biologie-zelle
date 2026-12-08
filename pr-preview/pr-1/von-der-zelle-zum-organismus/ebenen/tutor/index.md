@@ -85,9 +85,9 @@ Bild: Umriss eines Menschen von vorn. Darin liegen die Verdauungsorgane: Speiser
 
 - Aufgabe `beispiele-ebenen` (unten)
 
-- Aufgabe `blatt-ebene` (unten)
+- Aufgabe `moehre` (unten)
 
-- Aufgabe `atmung-ebene` (unten)
+- Aufgabe `raupen-folge` (unten)
 
 ### Rückblick auf das Kapitel
 
@@ -112,26 +112,26 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 - Erklärung: Je mehr Teile zusammenarbeiten, desto höher die Ebene.
 - Link: [../?via=tutor#beispiele-ebenen](../?via=tutor#beispiele-ebenen)
 
-### Aufgabe blatt-ebene
+### Aufgabe moehre
 
-- Aufgabe: Zwei Kinder streiten. Mia sagt: „Ein Blatt ist ein Gewebe.“ Jona sagt: „Ein Blatt ist ein Organ.“ Wer hat recht?
+- Aufgabe: Eine Möhre ist die Wurzel der Möhrenpflanze. Sie besteht aus Speichergewebe, Leitungsbahnen und einer Haut. Auf welcher Ebene steht die Möhre?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jona. Das Blatt besteht aus verschiedenen Geweben, die zusammenarbeiten. – Im Blatt arbeiten zum Beispiel die Haut, das grüne Blattgewebe und Leitungsbahnen zusammen. Das macht es zum Organ.
-  - ✗ Mia. Das Blatt besteht nur aus grünen Zellen. – Im Blatt gibt es verschiedene Zellarten und Gewebe. Ein Gewebe besteht nur aus Zellen gleicher Art.
-  - ✗ Keiner. Ein Blatt ist ein Organsystem. – Ein Organsystem besteht aus mehreren Organen. Ein Blatt ist nur ein Organ des Sprosssystems.
-- Lösung: Jona. Das Blatt besteht aus verschiedenen Geweben, die zusammenarbeiten.
-- Erklärung: Das Blatt vereint mehrere Gewebe. Darum ist es ein Organ.
-- Link: [../?via=tutor#blatt-ebene](../?via=tutor#blatt-ebene)
+  - ✓ Organ, denn mehrere Gewebe arbeiten zusammen. – Eine Wurzel hat mehrere Gewebe mit gemeinsamer Aufgabe. Das ist ein Organ.
+  - ✗ Gewebe, denn sie besteht aus vielen Zellen. – Alles besteht aus vielen Zellen. Ein Gewebe besteht nur aus gleichartigen Zellen.
+  - ✗ Organismus, denn sie lebt und wächst. – Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze.
+- Lösung: Organ, denn mehrere Gewebe arbeiten zusammen.
+- Erklärung: Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ.
+- Link: [../?via=tutor#moehre](../?via=tutor#moehre)
 
-### Aufgabe atmung-ebene
+### Aufgabe raupen-folge
 
-- Aufgabe: Das Atmungssystem besteht aus Nase, Luftröhre und Lunge. Mia sagt: „Das ist ein Organ.“ Stimmt das?
+- Aufgabe: Raupen fressen alle Blätter einer Sonnenblume ab. Was ist die Folge für die Pflanze?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja. Alles, was zusammenarbeitet, ist ein Organ. – Ein Organ besteht aus Geweben. Was aus mehreren Organen besteht, ist ein Organsystem.
-  - ✓ Nein. Es sind mehrere Organe, die zusammenarbeiten. Das ist ein Organsystem. – Lunge, Luftröhre und Nase sind einzelne Organe. Zusammen bilden sie das Organsystem.
-  - ✗ Nein. Es ist ein Gewebe, denn es besteht aus Zellen. – Alles besteht aus Zellen. Ein Gewebe besteht aus gleichen Zellen, das Atmungssystem aus verschiedenen Organen.
-- Lösung: Nein. Es sind mehrere Organe, die zusammenarbeiten. Das ist ein Organsystem.
-- Erklärung: Mehrere Organe, die gemeinsam eine Aufgabe erfüllen, bilden ein Organsystem.
-- Link: [../?via=tutor#atmung-ebene](../?via=tutor#atmung-ebene)
+  - ✓ Ein Organ fehlt. Die Pflanze bildet weniger Zucker und wächst schlecht. – Blätter machen mit Licht Traubenzucker. Ohne sie fehlt die Nahrung für die ganze Pflanze.
+  - ✗ Nur die Blattzellen sind betroffen. Der Rest merkt nichts. – Die Ebenen hängen zusammen. Fehlt ein Organ, leidet der ganze Organismus.
+  - ✗ Die Wurzel übernimmt sofort die Arbeit der Blätter. – Die Wurzel nimmt Wasser auf, sie bildet keinen Zucker mit Licht.
+- Lösung: Ein Organ fehlt. Die Pflanze bildet weniger Zucker und wächst schlecht.
+- Erklärung: Die Ebenen arbeiten zusammen. Fehlt ein Organ, hat der ganze Organismus ein Problem.
+- Link: [../?via=tutor#raupen-folge](../?via=tutor#raupen-folge)

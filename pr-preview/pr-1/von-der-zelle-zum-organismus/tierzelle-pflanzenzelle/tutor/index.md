@@ -92,7 +92,7 @@ Zellwand. Sie sind darum flexibler und haben ganz verschiedene Formen.
 
 - Aufgabe `pflanzenzelle-benennen` (unten)
 
-- Aufgabe `punkte-deuten` (unten)
+- Aufgabe `tom-kern` (unten)
 
 - Aufgabe `kartoffel-gruen` (unten)
 
@@ -115,28 +115,28 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Erklärung: Die Zellwand liegt ganz außen. Die große Vakuole füllt die Mitte, und der Zellkern liegt am Rand.
 - Link: [../?via=tutor#pflanzenzelle-benennen](../?via=tutor#pflanzenzelle-benennen)
 
-### Aufgabe punkte-deuten
+### Aufgabe tom-kern
 
-- Aufgabe: Auf dem Foto der Mundschleimhaut liegt in jeder Zelle ein dunkler Punkt. Was ist das?
+- Aufgabe: Tom schaut das Zwiebelfoto an. Er sagt: „In den Zellen ohne dunklen Fleck fehlt der Zellkern. Die Zellen sind tot.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Zellkern – Jede dieser Zellen hat genau einen Kern. Auch Tierzellen haben also einen Zellkern.
-  - ✗ Ein Chloroplast – Chloroplasten sind grün und kommen nur in Pflanzenzellen vor. Diese Zellen sind rosa und stammen von einem Tier.
-  - ✗ Eine Luftblase – Luftblasen sind Kreise mit dunklem Rand und hellem Innern, außerhalb der Zellen. Die Punkte hier liegen in den Zellen und sind dunkel gefüllt.
-- Lösung: Der Zellkern
-- Erklärung: Die dunklen Punkte sind die Zellkerne. Tierzellen haben einen Zellkern, aber keine Zellwand und keine Chloroplasten.
-- Link: [../?via=tutor#punkte-deuten](../?via=tutor#punkte-deuten)
+  - ✓ Der Kern liegt dort vor oder hinter der scharfen Ebene, denn jede lebende Zelle hat einen. – Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild.
+  - ✗ Tom hat recht, denn Zellen ohne sichtbaren Fleck sind tot. – Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle.
+  - ✗ Die Zellen ohne Fleck sind Tierzellen, die haben keinen Kern. – Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen.
+- Lösung: Der Kern liegt dort vor oder hinter der scharfen Ebene, denn jede lebende Zelle hat einen.
+- Erklärung: Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen.
+- Link: [../?via=tutor#tom-kern](../?via=tutor#tom-kern)
 
 ### Aufgabe kartoffel-gruen
 
-- Aufgabe: Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der grünen Schale?
+- Aufgabe: Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der Schale?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Zellen haben jetzt eine Zellwand bekommen. – Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten.
-  - ✓ Im Licht entstehen dort Chloroplasten, sie machen die Schale grün. – Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden. Im Dunkeln der Erde gibt es sie nicht.
-  - ✗ Die Kartoffel ist keine richtige Pflanze mehr, sondern ein Tier geworden. – Eine Pflanze wird nicht zum Tier.
-- Lösung: Im Licht entstehen dort Chloroplasten, sie machen die Schale grün.
-- Erklärung: Chloroplasten bilden sich nur dort, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen.
+  - ✓ Im Licht bilden sich dort Chloroplasten, die Schale wird grün. – Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden.
+  - ✗ Die Kartoffel nimmt grünen Farbstoff aus der Luft auf. – Die Farbe entsteht in den Zellen selbst, nicht aus der Luft.
+  - ✗ Die Zellen haben eine Zellwand bekommen und sind darum grün. – Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten.
+- Lösung: Im Licht bilden sich dort Chloroplasten, die Schale wird grün.
+- Erklärung: Chloroplasten bilden sich, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen.
 - Link: [../?via=tutor#kartoffel-gruen](../?via=tutor#kartoffel-gruen)
 
 ### Aufgabe zelle-bestimmen
@@ -144,10 +144,10 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Aufgabe: Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lena hat recht. Ohne grüne Körperchen ist es immer eine Tierzelle. – Tierzellen haben keine Zellwand. Diese Zelle hat eine, also ist es eine Pflanzenzelle.
-  - ✗ Es ist eine Pilzzelle, weil sie keine Chloroplasten hat. – Pilze haben auch eine Zellwand, aber keine große Vakuole wie hier. Pflanzenzelle ist die bessere Antwort.
-  - ✓ Es ist eine Pflanzenzelle, zum Beispiel aus der Zwiebelhaut. Ohne Licht gibt es keine Chloroplasten. – Zellwand und große Vakuole zeigen eine Pflanzenzelle.
-- Lösung: Es ist eine Pflanzenzelle, zum Beispiel aus der Zwiebelhaut. Ohne Licht gibt es keine Chloroplasten.
+  - ✓ Es ist eine Pflanzenzelle aus einem Teil ohne Licht, zum Beispiel aus der Zwiebel. – Zellwand und große Vakuole zeigen eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten.
+  - ✗ Lena hat recht, denn ohne grüne Körperchen ist es eine Tierzelle. – Tierzellen haben keine Zellwand. Diese Zelle hat eine.
+  - ✗ Man kann es nicht sagen, denn die Farbe ist das einzige Merkmal. – Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr.
+- Lösung: Es ist eine Pflanzenzelle aus einem Teil ohne Licht, zum Beispiel aus der Zwiebel.
 - Erklärung: Zellwand und große Vakuole entscheiden, nicht die Farbe.
 - Link: [../?via=tutor#zelle-bestimmen](../?via=tutor#zelle-bestimmen)
 
