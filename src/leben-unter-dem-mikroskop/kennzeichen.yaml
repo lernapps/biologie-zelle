@@ -36,7 +36,7 @@ blocks:
         rows:
           - - "Bewegung"
             - "Es bewegt sich selbst, auch ganz langsam."
-            - "Eine Schnecke kriecht. Eine Ranke wickelt sich langsam um einen Stab."
+            - "Eine Schnecke kriecht. Ein Vogel fliegt."
           - - "Reizbarkeit"
             - "Es reagiert auf Reize wie Licht oder Berührung."
             - "Ein Hund bellt, wenn es klingelt."
@@ -102,7 +102,7 @@ blocks:
             right: "Reizbarkeit"
           - left: "Ein Fisch nimmt Sauerstoff aus dem Wasser auf und gibt Kohlenstoffdioxid ab."
             right: "Stoffwechsel"
-          - left: "Ein Welpe wiegt nach vier Wochen doppelt so viel wie bei der Geburt."
+          - left: "Ein Welpe ist nach drei Monaten viel größer und schwerer als bei der Geburt."
             right: "Wachstum und Entwicklung"
           - left: "Ein Eichhörnchen bringt im Frühjahr Junge zur Welt."
             right: "Fortpflanzung"
@@ -126,22 +126,22 @@ blocks:
             info: "Auch ein Feuer nimmt Stoffe auf."
         explanation: "Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen."
       - type: single-choice
-        id: feuer-pruefen
-        text: Ein Lagerfeuer wird größer, bewegt sich und braucht Sauerstoff. Ist es ein Lebewesen?
+        id: roboterhund
+        text: "Ein Roboterhund bewegt sich, reagiert auf Licht, nimmt Strom auf und baut aus Ersatzteilen Kopien von sich. Er besteht aus Metall und Kunststoff. Lebt er?"
         options:
-          - text: Nein. Es baut keine Stoffe um und besteht nicht aus Zellen. Es verbrennt nur.
+          - text: Nein. Er besteht nicht aus Zellen und wächst nicht von selbst. Er ist eine Maschine.
             correct: true
-            info: "Beim Verbrennen wird Holz zerstört. Ein Lebewesen baut Stoffe in eigene Stoffe um und besteht aus Zellen."
-          - text: Ja. Es wächst, bewegt sich und braucht Sauerstoff wie wir.
+            info: "Er zeigt Bewegung und Reaktion, aber nicht alle Kennzeichen. Zellen und eigenes Wachstum fehlen."
+          - text: Ja. Er zeigt fast alle Kennzeichen, das reicht.
             correct: false
-            info: "Wachsen, Bewegen und Sauerstoff reichen nicht. Ein Lebewesen zeigt alle sechs Kennzeichen."
-          - text: Nein. Es hat keine Beine.
+            info: "Fast alle reichen nicht. Ein Lebewesen zeigt alle sechs."
+          - text: Ja. Er reagiert auf Reize wie ein Hund.
             correct: false
-            info: "Pflanzen und Hefe haben keine Beine und leben trotzdem."
-        explanation: "Entscheidend sind alle Kennzeichen zusammen. Dem Feuer fehlen mehrere."
+            info: "Reaktion auf Reize haben auch Maschinen, zum Beispiel eine Lampe mit Sensor."
+        explanation: "Entscheidend sind alle sechs Kennzeichen, auch der Aufbau aus Zellen."
       - type: single-choice
         id: sonnenblume
-        text: "Eine Sonnenblume wendet ihre Blüte dem Licht zu, aber sie läuft nicht weg. Welches Kennzeichen zeigt das?"
+        text: "Eine junge Sonnenblume wendet ihre Knospe dem Licht zu, aber sie läuft nicht weg. Welches Kennzeichen zeigt das?"
         options:
           - text: Reizbarkeit. Sie reagiert auf den Reiz Licht und wächst in diese Richtung.
             correct: true

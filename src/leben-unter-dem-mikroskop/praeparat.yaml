@@ -76,27 +76,19 @@ blocks:
           - type: text
             text: |
               Du brauchst eine Zwiebel, Pinzette, Objektträger, Deckglas, Wasser, Iod-Kaliumiodid-Lösung und ein Mikroskop.
-              **Sicherheit:** Das Messer benutzt nur ein Erwachsener. Die Iod-Lösung benutzt du nur in der Schule mit
-              deiner Lehrkraft, mit Schutzbrille. Sie darf nicht an Haut, Augen oder in den Mund und macht Flecken auf
-              Kleidung. Objektträger und Deckgläser können brechen. Trage das Mikroskop mit zwei Händen. Wasche danach die Hände.
+              **Sicherheit:** Das Messer benutzt nur ein Erwachsener. Iod-Lösung gibt es nur in der Schule mit deiner
+              Lehrkraft und mit Schutzbrille. Sie darf nicht an Haut, Augen oder in den Mund und macht Flecken. Gläser
+              können brechen. Trage das Mikroskop mit zwei Händen. Wasche danach die Hände.
 
-              **Vermutung:** Mit Iod sehe ich die Zellkerne besser. **Variable:** das Iod. **Kontrolle:** ein Präparat nur
-              mit Wasser. **Ergebnis:** Schreibe auf, was du bei beiden siehst, und ob deine Vermutung gestimmt hat.
+              Das Iod kommt so ans Präparat: Ein Tropfen am Deckglasrand, am anderen Rand saugt das Filterpapier ihn durch.
+              Wer allergisch auf Iod ist, arbeitet mit Wasser.
+
+              Plane den Versuch selbst. Schreibe auf: **Vermutung** (Was erwartest du?), **Variable** (Was änderst du?),
+              **Kontrolle** (Womit vergleichst du?) und nach dem Versuch das **Ergebnis**.
   - type: section
     id: uebung
     title: Übung
     blocks:
-      - type: ordering
-        id: praeparat-schritte
-        text: Bringe die Schritte für das Zwiebelhaut-Präparat in die richtige Reihenfolge.
-        items:
-          - Zwiebel in Viertel schneiden und ein Blatt herauslösen
-          - Mit der Pinzette ein dünnes Häutchen abziehen
-          - Häutchen in einen Tropfen Wasser auf den Objektträger legen
-          - Deckglas schräg ansetzen und langsam sinken lassen
-          - Überschüssiges Wasser mit Filterpapier absaugen
-          - Mit dem kleinsten Objektiv ansehen
-        explanation: "Erst das dünne Häutchen herstellen, dann in Wasser legen und mit dem Deckglas abdecken. Zum Schluss schaust du mit dem kleinsten Objektiv."
       - type: single-choice
         id: kreise-deuten
         text: "In deinem Präparat siehst du einige runde Kreise mit dunklem Rand und hellem Innern, die nicht zu den Zellen passen. Was ist die wahrscheinlichste Ursache?"
@@ -110,31 +102,45 @@ blocks:
         options:
           - text: Beim Auflegen des Deckglases wurde Luft eingeschlossen. Das sind Luftblasen.
             correct: true
-            info: "Luftblasen sind helle Kreise mit dunklem Rand. Du vermeidest sie, wenn du das Deckglas schräg ansetzt und langsam sinken lässt. Gezeichnet werden sie nicht."
+            info: "Luftblasen sind helle Kreise mit dunklem Rand. Du vermeidest sie mit einem schräg angesetzten Deckglas. Gezeichnet werden sie nicht."
           - text: Das sind besonders große Zellkerne.
             correct: false
             info: "Zellkerne liegen in den Zellen und sind dunkel gefüllt, nicht hell mit Rand."
           - text: Das sind Zellen von einem Tier, die auf die Zwiebel gekommen sind.
             correct: false
             info: "Zellen haben eine Zellwand und liegen dicht nebeneinander. Die Kreise liegen darüber und sind innen leer."
-        explanation: "Helle Kreise mit dunklem Rand sind Luftblasen. Sie entstehen oft, wenn das Deckglas zu schnell aufliegt."
+        explanation: "Helle Kreise mit dunklem Rand sind Luftblasen."
       - type: single-choice
         id: zu-dick
-        text: "Dein Präparat ist so dunkel, dass du keine einzelnen Zellen erkennst. Du hast ein dickes Stück Zwiebel mit mehreren Schichten genommen. Warum siehst du nichts?"
+        text: "Beim Drehen am Feintrieb sieht Mia abwechselnd verschiedene Zellen scharf, aber nie alle zusammen. Was verrät ihr das über ihr Präparat?"
         options:
-          - text: Das Licht kommt durch mehrere Schichten nicht gut hindurch. Die Zellen liegen übereinander.
+          - text: Es ist zu dick. Die Zellen liegen in mehreren Schichten übereinander.
             correct: true
-            info: "Nur ein hauchdünnes Häutchen lässt Licht durch. So siehst du eine Schicht Zellen."
+            info: "Nur in einer dünnen Schicht liegen alle Zellen gleich weit vom Objektiv entfernt."
           - text: Das Okular ist verschmutzt.
             correct: false
-            info: "Dann wären auch andere Präparate dunkel. Hier liegt es am Präparat."
-          - text: Die Zellen sind zu klein für das Mikroskop.
+            info: "Dann wäre das ganze Bild unscharf, nicht nur ein Teil der Zellen."
+          - text: Die Zellen bewegen sich.
             correct: false
-            info: "Zwiebelzellen sind groß genug. Du siehst sie schon bei schwacher Vergrößerung."
-        explanation: "Ein Präparat muss so dünn sein, dass Licht hindurchgeht."
+            info: "Zwiebelzellen bewegen sich nicht."
+        explanation: "Ein Präparat muss so dünn sein, dass alle Zellen in einer Ebene liegen."
+      - type: single-choice
+        id: kontrolle
+        text: "Du vermutest, dass Iod die Zellkerne einer Zwiebelhaut sichtbar macht. Welches zweite Präparat ist die Kontrolle?"
+        options:
+          - text: Dasselbe Zwiebelhäutchen, nur mit Wasser statt Iod
+            correct: true
+            info: "Die Kontrolle ändert nur die Variable, hier das Iod."
+          - text: Ein Häutchen mit doppelt so viel Iod
+            correct: false
+            info: "Es gibt dann keinen Vergleich ohne Iod."
+          - text: Ein Stück Kartoffel mit Iod
+            correct: false
+            info: "Pflanzenteil und Iod ändern sich zugleich."
+        explanation: "Eine Kontrolle unterscheidet sich nur in der Variablen."
       - type: multiple-choice
         id: zeichenfehler
-        text: Diese Zeichnung folgt nicht allen Regeln. Welche Fehler siehst du?
+        text: "Regeln für eine Zeichnung: nur Umrisse, nicht schraffieren, gerade waagerechte Beschriftungslinien, die sich nicht kreuzen. Diese Zeichnung folgt nicht allen Regeln. Welche Fehler siehst du?"
         material:
           - type: figure
             image: images/zeichnung-fehler.svg
@@ -157,15 +163,15 @@ blocks:
             info: "Fünf Zellen sind passend. Die Regel sagt: wenige, typische Zellen zeichnen."
         explanation: Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien.
       - type: number
-        id: objektiv-aus-titel
-        text: "Auf der Zeichnung eines anderen Kindes steht „Zwiebelhaut, 400-fach“. Das Okular vergrößert 10-fach. Mit welchem Objektiv hat es geschaut? Tippe die Zahl vor dem ×."
-        answer: 40
-        tolerance: 0
+        id: echte-laenge
+        text: "Auf deiner Zeichnung mit der Angabe „100-fach“ ist eine Zelle 30 mm lang. Wie lang ist sie in Wirklichkeit, in mm? Tippe die Zahl, mit Komma."
+        answer: 0.3
+        tolerance: 0.01
         mistakes:
-          - { answer: 390, message: "Du hast 400 − 10 gerechnet. Die Vergrößerungen werden malgenommen." }
-          - { answer: 4000, message: "Du hast 400 mal 10 gerechnet. Gesucht ist, was mal 10 gleich 400 ist." }
-        hint: "Okular mal Objektiv ergibt die Gesamtvergrößerung."
-        explanation: "10 · 40 = 400. Das Kind hat das Objektiv 40× benutzt."
+          - { answer: 3000, message: "Du hast mal 100 gerechnet. Die Zeichnung ist vergrößert, also teilst du." }
+          - { answer: 30, message: "Das ist die Länge auf der Zeichnung. In Wirklichkeit ist die Zelle viel kleiner." }
+        hint: "Die Zeichnung ist 100-fach vergrößert."
+        explanation: "30 mm : 100 = 0,3 mm. Das passt zu einer Zwiebelzelle."
   - type: section
     id: rueckblick
     title: Rückblick auf das Kapitel
@@ -175,5 +181,5 @@ blocks:
         blocks:
           - type: text
             text: |
-              Du kannst sagen, was ein Lebewesen ist. Du kennst die Teile des Mikroskops und stellst scharf. Du stellst
-              ein Zwiebelhaut-Präparat her und zeichnest es nach Regeln. Als Nächstes vergleichst du Zellen von Pflanze und Tier.
+              Du stellst ein Zwiebelhaut-Präparat her und zeichnest es nach Regeln. Als Nächstes vergleichst du Zellen von
+              Pflanze und Tier.

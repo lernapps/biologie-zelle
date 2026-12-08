@@ -91,8 +91,10 @@ blocks:
           Das Mikroskop vergrößert in zwei Schritten: Okular mal Objektiv. Mit Okular 10× und Objektiv 10× siehst du das
           Bild 10 · 10 = 100-fach vergrößert. Unten liegt ein Zwiebelhaut-Präparat. Du siehst einen runden Ausschnitt: das
           **Sichtfeld**. Die violetten Punkte sind die Zellkerne, die Steuerzentren der Zellen. Im echten Präparat sind
-          Zellkerne ungefärbt kaum zu sehen und mit Iod gelb-braun. Beginne mit dem kleinsten Objektiv und drehe am
-          Feintrieb, bis das Bild scharf ist. Trage ein Mikroskop immer mit zwei Händen. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
+          Zellkerne ungefärbt kaum zu sehen und mit Iod gelb-braun. Beginne mit dem kleinsten Objektiv. Am echten Mikroskop
+          stellst du erst mit dem Grobtrieb grob scharf und dann mit dem Feintrieb fein. Dabei schaust du ins Okular und
+          drehst vom Präparat weg, nie darauf zu. Hier im Modell gibt es nur den Feintrieb. Trage ein Mikroskop immer mit
+          zwei Händen. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
           Zellen und auf den schwarzen Balken im Bild.
       - type: definition
         term: Sichtfeld
@@ -144,33 +146,32 @@ blocks:
             source: eigene Zeichnung
             licence: "CC-BY-SA-4.0, Oliver Jägle"
         explanation: "Du schaust durch das Okular. Das Objektiv sitzt über dem Präparat. Das große Rad ist der Grobtrieb, das kleine der Feintrieb."
-      - type: single-choice
-        id: ausschnitt-40x
-        text: Du schaltest im Mikroskop von Objektiv 4× auf Objektiv 40×. Was siehst du dann?
-        options:
-          - text: Einen kleineren Ausschnitt, in dem die Zellen größer aussehen
-            correct: true
-            info: "Das starke Objektiv vergrößert mehr. Darum passt weniger ins Sichtfeld."
-          - text: Einen größeren Ausschnitt mit mehr Zellen
-            correct: false
-            info: "Stärker vergrößern heißt nicht, mehr zu sehen."
-          - text: Denselben Ausschnitt, nur heller
-            correct: false
-            info: "Die Helligkeit regeln Blende und Lampe."
-        explanation: "Je stärker das Objektiv, desto kleiner der Ausschnitt."
+      - type: number
+        id: zellen-im-sichtfeld
+        text: "Bei 100-fach ist das Sichtfeld 1,8 mm breit. Eine Zwiebelzelle ist 0,3 mm lang, also passen 6 solche Zellen in die Breite. Das Sichtfeld bei 400-fach ist 0,45 mm breit. Wie viele solche Zellen passen jetzt in die Breite? Tippe die Zahl, mit Komma."
+        answer: 1.5
+        tolerance: 0.1
+        mistakes:
+          - {
+              answer: 24,
+              message: "Du hast 6 mal 4 gerechnet. Bei stärkerer Vergrößerung passen weniger Zellen ins Sichtfeld, nicht mehr.",
+            }
+          - { answer: 6, message: "Das ist der Wert bei 100-fach. Das Sichtfeld wird bei 400-fach kleiner." }
+        hint: "Wie oft passen 0,3 mm in 0,45 mm?"
+        explanation: "0,45 : 0,3 = 1,5. Je stärker die Vergrößerung, desto kleiner das Sichtfeld und desto weniger Zellen siehst du."
       - type: single-choice
         id: zu-dunkel
-        text: "Das Bild ist scharf, aber so dunkel, dass du kaum Zellen erkennst. Welches Teil stellst du als Erstes nach?"
+        text: "Selin hat ein scharfes, aber dunkles Bild. Sie dreht am Objektivrevolver, damit es heller wird. Was sagst du ihr?"
         options:
-          - text: Die Blende
+          - text: Das ändert die Helligkeit nicht. Stelle die Blende oder die Lampe nach.
             correct: true
-            info: "Die Blende regelt das Licht durch das Präparat."
-          - text: Den Feintrieb
+            info: "Die Blende lässt Licht durch das Präparat, die Lampe macht Licht. Ein anderes Objektiv ändert die Vergrößerung."
+          - text: Gute Idee, ein stärkeres Objektiv macht jedes Bild heller.
             correct: false
-            info: "Das Bild ist schon scharf, nur dunkel."
-          - text: Den Objektivrevolver
+            info: "Ein stärkeres Objektiv zeigt einen kleineren Ausschnitt und lässt oft sogar weniger Licht ankommen."
+          - text: Dreh lieber am Grobtrieb, dann wird es heller.
             correct: false
-            info: "Damit wechselst du das Objektiv, nicht die Helligkeit."
+            info: "Der Grobtrieb ändert nur die Schärfe, nicht die Helligkeit."
         explanation: "Für die Helligkeit sind Blende und Lampe zuständig."
       - type: single-choice
         id: nichts-erkennbar
@@ -186,16 +187,6 @@ blocks:
             correct: false
             info: "Bei 40× siehst du nur einen winzigen Ausschnitt und findest das Präparat so kaum."
         explanation: "Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an."
-      - type: number
-        id: objektiv-gesucht
-        text: "Das Bild soll 100-fach vergrößert sein. Das Okular vergrößert 10-fach. Welches Objektiv brauchst du? Tippe die Zahl vor dem ×."
-        answer: 10
-        tolerance: 0
-        mistakes:
-          - { answer: 90, message: "Du hast 100 − 10 gerechnet. Die Vergrößerungen werden malgenommen." }
-          - { answer: 1000, message: "Du hast 100 mal 10 gerechnet. Gesucht ist, was mal 10 gleich 100 ist." }
-        hint: "Okular mal Objektiv ergibt die Gesamtvergrößerung. Was mal 10 ist 100?"
-        explanation: "10 · 10 = 100. Du brauchst das Objektiv 10×."
       - type: single-choice
         id: grobtrieb-warum
         text: Warum stellst du bei Objektiv 40× nur mit dem Feintrieb scharf?

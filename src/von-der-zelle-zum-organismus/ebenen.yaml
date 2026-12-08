@@ -93,25 +93,25 @@ blocks:
     blocks:
       - type: ordering
         id: ebenen-ordnen
-        text: Ordne die Ebenen von der kleinsten zur größten.
+        text: Ordne die Beispiele beim Menschen von der kleinsten zur größten Ebene.
         items:
-          - Zelle
-          - Gewebe
-          - Organ
-          - Organsystem
-          - Organismus
-        explanation: "Viele Zellen bilden ein Gewebe, mehrere Gewebe ein Organ, mehrere Organe ein Organsystem, und alle zusammen den Organismus."
+          - Eine Muskelzelle
+          - Das Muskelgewebe
+          - Der Oberarmmuskel
+          - Das Bewegungssystem aus Knochen und Muskeln
+          - Der ganze Mensch
+        explanation: "Zellen bilden das Gewebe, Gewebe den Muskel als Organ, Organe das Bewegungssystem, alle Organsysteme den Menschen."
       - type: matching
         id: beispiele-ebenen
         text: Welche Ebene beschreibt das Beispiel?
         pairs:
           - left: "Eine einzelne Nervenzelle"
             right: "Zelle"
-          - left: "Das Nervengewebe im Gehirn"
+          - left: "Das Blut"
             right: "Gewebe"
-          - left: "Das Herz"
+          - left: "Die Haut"
             right: "Organ"
-          - left: "Das Atmungssystem"
+          - left: "Das Nervensystem"
             right: "Organsystem"
           - left: "Ein Hund"
             right: "Organismus"
@@ -131,32 +131,19 @@ blocks:
             info: "Ein Organsystem besteht aus mehreren Organen. Ein Blatt ist nur ein Organ des Sprosssystems."
         explanation: "Das Blatt vereint mehrere Gewebe. Darum ist es ein Organ."
       - type: single-choice
-        id: herz-ebene
-        text: "Ein Kind sagt: „Das Herz ist ein Gewebe, denn es besteht aus Herzmuskelzellen.“ Was stimmt?"
+        id: atmung-ebene
+        text: "Das Atmungssystem besteht aus Nase, Luftröhre und Lunge. Mia sagt: „Das ist ein Organ.“ Stimmt das?"
         options:
-          - text: Das Herz ist ein Organ. Es besteht aus mehreren Geweben, nicht nur aus Muskelgewebe.
+          - text: Nein. Es sind mehrere Organe, die zusammenarbeiten. Das ist ein Organsystem.
             correct: true
-            info: "Im Herzen arbeitet Muskelgewebe zusammen mit anderen Geweben, zum Beispiel Bindegewebe. Zusammen bilden sie das Organ Herz."
-          - text: Das Herz ist ein Gewebe, weil es nur aus gleichen Zellen besteht.
+            info: "Lunge, Luftröhre und Nase sind einzelne Organe. Zusammen bilden sie das Organsystem."
+          - text: Ja. Alles, was zusammenarbeitet, ist ein Organ.
             correct: false
-            info: "Ein Gewebe besteht aus gleichen Zellen. Das Herz hat verschiedene Gewebe."
-          - text: Das Herz ist ein Organsystem, weil es sehr wichtig ist.
+            info: "Ein Organ besteht aus Geweben. Was aus mehreren Organen besteht, ist ein Organsystem."
+          - text: Nein. Es ist ein Gewebe, denn es besteht aus Zellen.
             correct: false
-            info: "Wichtig sein macht kein Organsystem. Ein Organsystem besteht aus mehreren Organen, zum Beispiel Herz und Blutgefäße."
-        explanation: "Ein Organ besteht aus mehreren Geweben, die zusammen eine Aufgabe erfüllen."
-      - type: number
-        id: zellen-im-muskel
-        text: "Ein dünner Muskelstrang ist 2 mm dick. Eine Muskelzelle ist 0,1 mm breit. Wie viele Zellen liegen nebeneinander quer durch den Strang? Tippe die Zahl."
-        answer: 20
-        tolerance: 0
-        mistakes:
-          - {
-              answer: 0.05,
-              message: "Du hast 0,1 durch 2 geteilt. Teile die Dicke des Strangs durch die Breite einer Zelle.",
-            }
-          - { answer: 200, message: "Das Komma ist verrutscht. 2 geteilt durch 0,1 ist weniger." }
-        hint: "Wie oft passen 0,1 mm in 2 mm?"
-        explanation: "2 : 0,1 = 20. Viele solche Zellen nebeneinander und hintereinander bilden das Muskelgewebe."
+            info: "Alles besteht aus Zellen. Ein Gewebe besteht aus gleichen Zellen, das Atmungssystem aus verschiedenen Organen."
+        explanation: "Mehrere Organe, die gemeinsam eine Aufgabe erfüllen, bilden ein Organsystem."
   - type: section
     id: rueckblick
     title: Rückblick auf das Kapitel

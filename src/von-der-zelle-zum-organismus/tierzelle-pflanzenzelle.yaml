@@ -10,7 +10,7 @@ blocks:
       - type: figure
         image: images/zwiebel-40x-foto.jpg
         alt: "Mikrofoto von Zwiebelhaut: lange, eckige Zellen mit dunklen Zellwänden liegen dicht nebeneinander. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
-        caption: "Zwiebelhaut, stark vergrößert (Objektiv 40×). Die Zellwände sind dunkle Linien."
+        caption: "Zwiebelhaut, stark vergrößert. Die Zellwände sind dunkle Linien."
         source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
         licence: "CC-BY-2.0, loganrickert, verkleinert"
       - type: figure
@@ -29,7 +29,7 @@ blocks:
         text: |
           Oben siehst du Zellen einer Pflanze, der Zwiebel, wie in deinem Präparat. Darunter siehst du Zellen aus der
           Mundschleimhaut eines Menschen, also tierische Zellen. Auch der Mensch gehört zu den Tieren. Was sieht gleich
-          aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte in den Zellen, die Zellkerne.
+          aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte in den Zellen.
   - type: section
     id: vergleich
     title: Tierzelle und Pflanzenzelle im Vergleich
@@ -38,7 +38,7 @@ blocks:
         image: images/zelle-3d-poster-tier.jpg
         model: models/tierzelle.glb
         alt: "Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern."
-        caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen sind weitere Zellteile."
+        caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen."
         legend: true
         labels:
           - { marker: "1", x: 50.3, y: 18.3, node: Zellmembran, text: Zellmembran }
@@ -166,25 +166,25 @@ blocks:
             info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden. Im Dunkeln der Erde gibt es sie nicht."
           - text: Die Zellen haben jetzt eine Zellwand bekommen.
             correct: false
-            info: "Pflanzenzellen haben immer eine Zellwand, auch im Dunkeln. Die grüne Farbe kommt von den Chloroplasten."
+            info: "Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten."
           - text: Die Kartoffel ist keine richtige Pflanze mehr, sondern ein Tier geworden.
             correct: false
-            info: "Eine Pflanze wird nicht zum Tier. Die Knolle ist ein Teil der Pflanze, der im Licht grün werden kann."
-        explanation: "Chloroplasten bilden sich nur dort, wo Licht hinkommt. Darum haben Zwiebelhaut und Kartoffelknolle im Dunkeln keine."
+            info: "Eine Pflanze wird nicht zum Tier."
+        explanation: "Chloroplasten bilden sich nur dort, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen."
       - type: single-choice
         id: zelle-bestimmen
-        text: "Unter dem Mikroskop siehst du eine Zelle mit fester Wand, einer großen Vakuole und vielen grünen Körperchen. Woher stammt sie?"
+        text: "Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?"
         options:
-          - text: Aus einem grünen Blatt einer Pflanze
+          - text: Es ist eine Pflanzenzelle, zum Beispiel aus der Zwiebelhaut. Ohne Licht gibt es keine Chloroplasten.
             correct: true
-            info: "Zellwand, große Vakuole und Chloroplasten gibt es nur in Pflanzenzellen, die Licht bekommen, wie in einem Blatt."
-          - text: Aus der Mundschleimhaut eines Menschen
+            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle."
+          - text: Lena hat recht. Ohne grüne Körperchen ist es immer eine Tierzelle.
             correct: false
-            info: "Tierzellen haben keine Zellwand und keine Chloroplasten."
-          - text: Aus der Haut einer Zwiebel im Boden
+            info: "Tierzellen haben keine Zellwand. Diese Zelle hat eine, also ist es eine Pflanzenzelle."
+          - text: Es ist eine Pilzzelle, weil sie keine Chloroplasten hat.
             correct: false
-            info: "Die Zwiebelhaut ist eine Pflanzenzelle, aber ohne Chloroplasten, denn sie bekommt kein Licht."
-        explanation: "Mit Zellwand, großer Vakuole und Chloroplasten ist es eine grüne Pflanzenzelle."
+            info: "Pilze haben auch eine Zellwand, aber keine große Vakuole wie hier. Pflanzenzelle ist die bessere Antwort."
+        explanation: "Zellwand und große Vakuole entscheiden, nicht die Farbe."
       - type: number
         id: zellen-pro-mm
         text: "Eine Zelle der Mundschleimhaut ist etwa 50 µm groß. Wie viele solche Zellen passen nebeneinander auf 1 mm? Tippe die Zahl."
