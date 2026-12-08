@@ -115,10 +115,10 @@ Pflanze und Tier.
 - Aufgabe: In deinem Präparat siehst du runde Kreise, die nicht zu den Zellen passen: innen hell und außen mit dunklem Rand. Was ist die wahrscheinlichste Ursache?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim Auflegen des Deckglases wurde Luft eingeschlossen. – Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt. Gezeichnet werden sie nicht.
-  - ✗ Das sind Zellen, die sich gerade teilen. – Sich teilende Zellen liegen in der Zellschicht und haben eine Wand. Die Kreise liegen darüber.
-  - ✗ Das sind Öltropfen, die aus der Zwiebel austreten. – Ein Öltropfen wäre gelblich und nicht leer. Die Kreise sind innen hell.
-- Lösung: Beim Auflegen des Deckglases wurde Luft eingeschlossen.
+  - ✓ Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen. – Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt.
+  - ✗ Das sind Zellen, die sich gerade geteilt haben und noch rund sind. – Zellen der Zwiebelhaut sind eckig und liegen in einer Schicht. Die Kreise liegen darüber.
+  - ✗ Das sind Zellkerne, die in der Zwiebelhaut besonders groß geworden sind. – Zellkerne sind dunkel gefüllt und liegen in den Zellen. Die Kreise sind innen hell.
+- Lösung: Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen.
 - Erklärung: Helle Kreise mit dunklem Rand sind Luftblasen.
 - Link: [../?via=tutor#kreise-deuten](../?via=tutor#kreise-deuten)
 
@@ -127,10 +127,10 @@ Pflanze und Tier.
 - Aufgabe: Im Sichtfeld sitzt ein dunkler Fleck. Er bleibt an derselben Stelle, wenn du den Objektträger verschiebst. Er dreht sich mit, wenn du das Okular drehst. Wo sitzt er?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Okular, zum Beispiel als Staubkorn. – Was sich mit dem Okular dreht, sitzt im Okular. Du kannst es mit einem Tuch reinigen.
-  - ✗ Im Präparat, zum Beispiel als Zellkern. – Ein Fleck im Präparat würde mit dem Objektträger wandern.
+  - ✗ Im Präparat, zum Beispiel als besonders dunkler Zellkern. – Ein Fleck im Präparat würde mit dem Objektträger wandern.
+  - ✓ Im Okular, zum Beispiel als Staubkorn auf der Linse. – Was sich mit dem Okular dreht, sitzt im Okular.
   - ✗ Auf dem Deckglas, zum Beispiel als Fingerabdruck. – Ein Fleck auf dem Deckglas würde wie das Präparat wandern.
-- Lösung: Im Okular, zum Beispiel als Staubkorn.
+- Lösung: Im Okular, zum Beispiel als Staubkorn auf der Linse.
 - Erklärung: Der Fleck verrät seinen Ort: Er bewegt sich mit dem Teil, an dem er sitzt.
 - Link: [../?via=tutor#fleck-ort](../?via=tutor#fleck-ort)
 
@@ -147,10 +147,10 @@ Pflanze und Tier.
 - Aufgabe: Diese Zeichnung folgt nicht allen Regeln für biologische Zeichnungen. Welche Fehler siehst du? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Zellen sind schraffiert. – Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll.
-  - ✓ Zwei Beschriftungslinien kreuzen sich. – Beschriftungslinien sind gerade und kreuzen sich nicht.
   - ✗ Die Zeichnung ist nicht bunt ausgemalt. – Biologische Zeichnungen werden nicht ausgemalt.
+  - ✓ Die Zellen sind schraffiert. – Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll.
   - ✗ Es sind nicht alle Zellen des Bildes gezeichnet. – Man zeichnet nur wenige, typische Zellen.
+  - ✓ Zwei Beschriftungslinien kreuzen sich. – Beschriftungslinien sind gerade und kreuzen sich nicht.
 - Lösung: Die Zellen sind schraffiert.; Zwei Beschriftungslinien kreuzen sich.
 - Erklärung: Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien.
 - Link: [../?via=tutor#zeichenfehler](../?via=tutor#zeichenfehler)

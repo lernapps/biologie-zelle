@@ -138,8 +138,8 @@ Zwiebelhaut her und zeichnest, was du siehst.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ich stelle mit dem Feintrieb nach und öffne die Blende etwas. – Bei jedem Objektiv liegt die scharfe Stelle woanders, und das stärkere Objektiv lässt weniger Licht ankommen.
-  - ✗ Ich lege das Präparat neu auf, es ist verrutscht. – Das Präparat liegt noch richtig. Bei 40× zeigt das Sichtfeld nur einen anderen, kleineren Ausschnitt.
-  - ✗ Ich nehme wieder das 10×-Objektiv, das 40× ist kaputt. – Das 40×-Objektiv funktioniert. Es braucht nur neue Einstellungen.
+  - ✗ Ich lege das Präparat neu auf, denn es ist bestimmt verrutscht. – Das Präparat liegt noch richtig. Bei 40× siehst du einen anderen, kleineren Ausschnitt.
+  - ✗ Ich nehme wieder das 10×-Objektiv, denn das 40× funktioniert nicht. – Das 40×-Objektiv funktioniert. Es braucht nur neue Einstellungen.
 - Lösung: Ich stelle mit dem Feintrieb nach und öffne die Blende etwas.
 - Erklärung: Nach dem Wechsel stellst du Schärfe und Licht neu ein.
 - Link: [../?via=tutor#zu-dunkel](../?via=tutor#zu-dunkel)
@@ -149,10 +149,10 @@ Zwiebelhaut her und zeichnest, was du siehst.
 - Aufgabe: Du hast Objektiv 40× eingeschwenkt und siehst nur ein helles, unscharfes Feld. Was machst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf ist. – Das ist gefährlich: Das Objektiv kann das Glas berühren.
-  - ✓ Ich schwenke das kleinste Objektiv ein, finde das Präparat und stelle dort neu scharf. – Mit dem kleinsten Objektiv findest du das Präparat wieder.
-  - ✗ Ich stelle nur mit dem Feintrieb nach und warte. – Bei 40× siehst du nur einen winzigen Ausschnitt und findest das Präparat so kaum.
-- Lösung: Ich schwenke das kleinste Objektiv ein, finde das Präparat und stelle dort neu scharf.
+  - ✗ Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf wird. – Das ist gefährlich: Das Objektiv kann das Glas berühren.
+  - ✗ Ich öffne die Blende ganz, damit ich mehr vom Präparat sehe. – Mehr Licht vergrößert den Ausschnitt nicht.
+  - ✓ Ich schwenke das kleinste Objektiv ein und suche das Präparat dort. – Mit dem kleinsten Objektiv siehst du den größten Ausschnitt und findest das Präparat wieder.
+- Lösung: Ich schwenke das kleinste Objektiv ein und suche das Präparat dort.
 - Erklärung: Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an.
 - Link: [../?via=tutor#nichts-erkennbar](../?via=tutor#nichts-erkennbar)
 
@@ -161,9 +161,9 @@ Zwiebelhaut her und zeichnest, was du siehst.
 - Aufgabe: Ben schreibt ins Protokoll: „Bei 400-fach sehe ich weniger Zellen als bei 40-fach. Mein Mikroskop ist schlecht.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das ist normal, denn das Sichtfeld wird kleiner, und es passen weniger Zellen hinein. – Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt.
-  - ✗ Ben hat recht, ein gutes Mikroskop zeigt immer mehr Zellen. – Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer.
-  - ✗ Ben muss die Blende zudrehen, dann sieht er wieder alle Zellen. – Die Blende ändert nur das Licht, nicht den Ausschnitt.
-- Lösung: Das ist normal, denn das Sichtfeld wird kleiner, und es passen weniger Zellen hinein.
+  - ✗ Ben hat recht, denn ein gutes Mikroskop zeigt meistens mehr Zellen. – Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer.
+  - ✓ Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen. – Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt.
+  - ✗ Ben muss die Blende zudrehen, dann sieht er wieder mehr Zellen. – Die Blende ändert nur das Licht, nicht den Ausschnitt.
+- Lösung: Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen.
 - Erklärung: Das Sichtfeld wird mit der Vergrößerung kleiner.
 - Link: [../?via=tutor#ben-protokoll](../?via=tutor#ben-protokoll)

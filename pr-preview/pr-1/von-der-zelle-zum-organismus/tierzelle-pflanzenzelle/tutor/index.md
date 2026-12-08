@@ -57,7 +57,11 @@ aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte 
 
 Bild: Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern. Bildunterschrift: Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen. Beschriftungen: 1 Zellmembran, 2 Zellplasma, 3 Zellkern
 
+Bild: Zeichnung einer Tierzelle: ein Oval mit gelbem Zellplasma, einem großen violetten Zellkern, dünner Zellmembran außen und einigen grauen Körperchen. Bildunterschrift: Zeichnung einer Tierzelle: Zellmembran, Zellplasma und Zellkern, aber keine Zellwand.
+
 Bild: Modell einer aufgeschnittenen Pflanzenzelle. Außen liegt die dicke braune Zellwand, darin die dünne orange Zellmembran und das gelbliche Zellplasma. In der Mitte liegt eine große hellblaue Vakuole, rechts unten ein violetter Zellkern, dazu mehrere grüne Chloroplasten. Marken: 1 Zellwand, 2 Zellmembran, 3 Zellplasma, 4 Vakuole, 5 Zellkern, 6 Chloroplast. Bildunterschrift: Modell einer Pflanzenzelle. Lade das Modell, dann kannst du es drehen. Beschriftungen: 1 Zellwand, 2 Zellmembran, 3 Zellplasma, 4 Vakuole, 5 Zellkern, 6 Chloroplast
+
+Bild: Zeichnung einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, großer blauer Vakuole in der Mitte, violettem Zellkern und grünen Chloroplasten. Bildunterschrift: Zeichnung einer Pflanzenzelle: zusätzlich Zellwand, große Vakuole und Chloroplasten.
 
 - **Zellmembran**: Die dünne Haut um das Zellplasma. Sie lässt nur bestimmte Stoffe durch.
 
@@ -120,10 +124,10 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Aufgabe: Tom schaut das Zwiebelfoto an. Er sagt: „In den Zellen ohne dunklen Fleck fehlt der Zellkern. Die Zellen sind tot.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Kern liegt dort vor oder hinter der scharfen Ebene, denn jede lebende Zelle hat einen. – Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild.
-  - ✗ Tom hat recht, denn Zellen ohne sichtbaren Fleck sind tot. – Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle.
-  - ✗ Die Zellen ohne Fleck sind Tierzellen, die haben keinen Kern. – Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen.
-- Lösung: Der Kern liegt dort vor oder hinter der scharfen Ebene, denn jede lebende Zelle hat einen.
+  - ✗ Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben. – Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle.
+  - ✗ Diese Zellen sind Tierzellen, deshalb haben sie gar keinen Kern. – Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen.
+  - ✓ Der Kern liegt dort in einer anderen Ebene und ist nicht scharf zu sehen. – Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild.
+- Lösung: Der Kern liegt dort in einer anderen Ebene und ist nicht scharf zu sehen.
 - Erklärung: Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen.
 - Link: [../?via=tutor#tom-kern](../?via=tutor#tom-kern)
 
@@ -132,10 +136,10 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Aufgabe: Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der Schale?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Licht bilden sich dort Chloroplasten, die Schale wird grün. – Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden.
-  - ✗ Die Kartoffel nimmt grünen Farbstoff aus der Luft auf. – Die Farbe entsteht in den Zellen selbst, nicht aus der Luft.
-  - ✗ Die Zellen haben eine Zellwand bekommen und sind darum grün. – Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten.
-- Lösung: Im Licht bilden sich dort Chloroplasten, die Schale wird grün.
+  - ✓ Im Licht bilden sich dort Chloroplasten, und die Schale wird grün. – Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden.
+  - ✗ Die Kartoffel nimmt grünen Farbstoff aus der Luft in die Schale auf. – Die Farbe entsteht in den Zellen selbst, nicht aus der Luft.
+  - ✗ Die Zellen haben im Licht eine Zellwand bekommen und sind darum grün. – Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten.
+- Lösung: Im Licht bilden sich dort Chloroplasten, und die Schale wird grün.
 - Erklärung: Chloroplasten bilden sich, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen.
 - Link: [../?via=tutor#kartoffel-gruen](../?via=tutor#kartoffel-gruen)
 
@@ -144,10 +148,10 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Aufgabe: Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es ist eine Pflanzenzelle aus einem Teil ohne Licht, zum Beispiel aus der Zwiebel. – Zellwand und große Vakuole zeigen eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten.
-  - ✗ Lena hat recht, denn ohne grüne Körperchen ist es eine Tierzelle. – Tierzellen haben keine Zellwand. Diese Zelle hat eine.
-  - ✗ Man kann es nicht sagen, denn die Farbe ist das einzige Merkmal. – Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr.
-- Lösung: Es ist eine Pflanzenzelle aus einem Teil ohne Licht, zum Beispiel aus der Zwiebel.
+  - ✗ Lena hat recht, denn eine Zelle ohne grüne Körperchen ist eine Tierzelle. – Tierzellen haben keine Zellwand. Diese Zelle hat eine.
+  - ✗ Das lässt sich nicht sagen, denn die Farbe ist hier das wichtigste Merkmal. – Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr.
+  - ✓ Es ist eine Pflanzenzelle aus einem dunklen Teil, zum Beispiel aus der Zwiebel. – Zellwand und große Vakuole zeigen eine Pflanzenzelle.
+- Lösung: Es ist eine Pflanzenzelle aus einem dunklen Teil, zum Beispiel aus der Zwiebel.
 - Erklärung: Zellwand und große Vakuole entscheiden, nicht die Farbe.
 - Link: [../?via=tutor#zelle-bestimmen](../?via=tutor#zelle-bestimmen)
 

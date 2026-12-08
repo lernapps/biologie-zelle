@@ -117,10 +117,10 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 - Aufgabe: Eine Möhre ist die Wurzel der Möhrenpflanze. Sie besteht aus Speichergewebe, Leitungsbahnen und einer Haut. Auf welcher Ebene steht die Möhre?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Organ, denn mehrere Gewebe arbeiten zusammen. – Eine Wurzel hat mehrere Gewebe mit gemeinsamer Aufgabe. Das ist ein Organ.
-  - ✗ Gewebe, denn sie besteht aus vielen Zellen. – Alles besteht aus vielen Zellen. Ein Gewebe besteht nur aus gleichartigen Zellen.
-  - ✗ Organismus, denn sie lebt und wächst. – Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze.
-- Lösung: Organ, denn mehrere Gewebe arbeiten zusammen.
+  - ✗ Gewebe, denn die Möhre besteht aus vielen gleichen Zellen. – Alles besteht aus vielen Zellen. Ein Gewebe besteht nur aus gleichartigen Zellen.
+  - ✓ Organ, denn mehrere Gewebe arbeiten in der Möhre zusammen. – Eine Wurzel hat mehrere Gewebe mit gemeinsamer Aufgabe. Das ist ein Organ.
+  - ✗ Organismus, denn die Möhre lebt und wächst in der Erde. – Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze.
+- Lösung: Organ, denn mehrere Gewebe arbeiten in der Möhre zusammen.
 - Erklärung: Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ.
 - Link: [../?via=tutor#moehre](../?via=tutor#moehre)
 
@@ -129,9 +129,9 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 - Aufgabe: Raupen fressen alle Blätter einer Sonnenblume ab. Was ist die Folge für die Pflanze?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Organ fehlt. Die Pflanze bildet weniger Zucker und wächst schlecht. – Blätter machen mit Licht Traubenzucker. Ohne sie fehlt die Nahrung für die ganze Pflanze.
-  - ✗ Nur die Blattzellen sind betroffen. Der Rest merkt nichts. – Die Ebenen hängen zusammen. Fehlt ein Organ, leidet der ganze Organismus.
-  - ✗ Die Wurzel übernimmt sofort die Arbeit der Blätter. – Die Wurzel nimmt Wasser auf, sie bildet keinen Zucker mit Licht.
-- Lösung: Ein Organ fehlt. Die Pflanze bildet weniger Zucker und wächst schlecht.
+  - ✓ Ein Organ fehlt, darum bildet die Pflanze weniger Zucker. – Blätter machen mit Licht Traubenzucker. Ohne sie fehlt die Nahrung für die ganze Pflanze.
+  - ✗ Nur die Blattzellen sind betroffen, die Pflanze merkt das kaum. – Die Ebenen hängen zusammen. Fehlt ein Organ, leidet der ganze Organismus.
+  - ✗ Die Wurzel übernimmt den Zucker, und die Pflanze wächst weiter. – Die Wurzel nimmt Wasser auf, sie bildet keinen Zucker mit Licht.
+- Lösung: Ein Organ fehlt, darum bildet die Pflanze weniger Zucker.
 - Erklärung: Die Ebenen arbeiten zusammen. Fehlt ein Organ, hat der ganze Organismus ein Problem.
 - Link: [../?via=tutor#raupen-folge](../?via=tutor#raupen-folge)

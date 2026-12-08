@@ -101,12 +101,12 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 - Aufgabe: Was davon sind Lebewesen? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Champignon aus dem Supermarkt – Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen.
-  - ✓ Die Hefe im Brotteig – Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich.
-  - ✓ Der trockene Samen einer Bohne – Er ruht, aber er keimt und wächst zur Pflanze.
   - ✗ Ein Salzkristall, der in der Lösung wächst – Der Kristall wächst, hat aber keine Zellen und keinen Stoffwechsel.
+  - ✓ Der Champignon aus dem Supermarkt – Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen.
+  - ✗ Ein Roboterstaubsauger, der Hindernissen ausweicht – Er bewegt sich und reagiert auf Reize, besteht aber nicht aus Zellen.
+  - ✓ Die Hefe im Brotteig – Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich.
   - ✗ Ein Eiszapfen, der jeden Tag länger wird – Er besteht nicht aus Zellen.
-  - ✗ Ein Lagerfeuer, das sich ausbreitet – Das Feuer besteht nicht aus Zellen.
+  - ✓ Der trockene Samen einer Bohne – Er ruht, aber er keimt und wächst zur Pflanze.
 - Lösung: Der Champignon aus dem Supermarkt; Die Hefe im Brotteig; Der trockene Samen einer Bohne
 - Erklärung: Lebewesen zeigen alle sechs Kennzeichen.
 - Link: [../?via=tutor#lebewesen-auswahl](../?via=tutor#lebewesen-auswahl)
@@ -124,22 +124,22 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 - Aufgabe: In der Tabelle steht, was Forscher an drei Dingen über ihr ganzes Leben beobachtet haben. Wie viele der drei Dinge sind Lebewesen? Tippe die Zahl.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2
-- Erklärung: Hase und Bohne zeigen alle sechs Kennzeichen. Dem Feuer fehlen drei.
+- Erklärung: Hase und Bohne zeigen alle sechs Kennzeichen. Dem Feuer fehlen vier. Verbrennen ist kein Stoffwechsel.
 - Tipp der App: Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens.
 - Typische Fehler und was die App sagt:
   - 1: Die Bohne ruht lange, zeigt aber im Leben alle Kennzeichen. Zähle auch sie.
-  - 3: Beim Feuer fehlen drei Kennzeichen. Es ist kein Lebewesen.
+  - 3: Dem Feuer fehlen vier Kennzeichen. Es ist kein Lebewesen.
 - Link: [../?via=tutor#lebewesen-zaehlen](../?via=tutor#lebewesen-zaehlen)
 
 ### Aufgabe fremdes-ding
 
-- Aufgabe: Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop sieht er nur eine gleichmäßige Masse ohne Kammern. Lebt es?
+- Aufgabe: Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop findet er keine einzige Zelle. Lebt es?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, denn der Aufbau aus Zellen fehlt. – Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen.
-  - ✗ Ja, denn fünf von sechs Kennzeichen reichen. – Die Regel heißt: alle sechs.
-  - ✗ Ja, denn es nimmt Stoffe auf wie ein Tier. – Auch ein Feuer nimmt Stoffe auf.
-- Lösung: Nein, denn der Aufbau aus Zellen fehlt.
+  - ✗ Ja, denn fünf von sechs Kennzeichen sind schon genug. – Die Regel heißt: alle sechs.
+  - ✓ Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen. – Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen.
+  - ✗ Ja, denn es nimmt Stoffe auf, wie es auch Tiere tun. – Stoffe aufzunehmen reicht nicht. Auch eine Maschine kann Strom aufnehmen.
+- Lösung: Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen.
 - Erklärung: Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen.
 - Link: [../?via=tutor#fremdes-ding](../?via=tutor#fremdes-ding)
 
@@ -148,10 +148,10 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 - Aufgabe: Hefeteig in einer warmen Schüssel hebt sich und bildet Blasen. Dieselbe Menge im Kühlschrank bleibt flach. Was folgt daraus? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Teig dehnt sich aus, weil Wärme ihn aufbläst. – Das Gas stammt aus der Hefe.
   - ✓ Die Hefe hat Stoffwechsel und bildet im Warmen Gas. – Hefe baut Zucker um und gibt Gas ab.
+  - ✗ Die Hefe ist im Kühlschrank abgestorben. – Kälte macht Hefe nur langsam.
   - ✓ Kälte verlangsamt den Stoffwechsel der Hefe. – Im Kühlschrank arbeitet die Hefe nur langsam.
-  - ✗ Der Teig dehnt sich nur aus, weil Wärme ihn aufbläst. – Das Gas stammt aus der Hefe.
-  - ✗ Die Hefe ist im Kühlschrank gestorben. – Kälte macht Hefe nur langsam.
 - Lösung: Die Hefe hat Stoffwechsel und bildet im Warmen Gas.; Kälte verlangsamt den Stoffwechsel der Hefe.
 - Erklärung: Die Blasen zeigen den Stoffwechsel der Hefe.
 - Link: [../?via=tutor#hefe-teig](../?via=tutor#hefe-teig)
@@ -161,8 +161,8 @@ Auf der nächsten Seite lernst du das Mikroskop kennen.
 - Aufgabe: Ein Bohnenkeimling steht in einem dunklen Karton. Nur links ist ein schmaler Lichtspalt. Was wirst du nach drei Tagen sehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Keimling wächst gerade hoch, denn Pflanzen reagieren nicht auf Licht. – Pflanzen reagieren auf Licht. Das ist Reizbarkeit.
-  - ✗ Der Keimling bleibt klein, denn ohne volles Licht wächst keine Pflanze. – Keimlinge wachsen auch mit wenig Licht.
+  - ✗ Der Keimling wächst gerade hoch, denn Pflanzen spüren das Licht nicht. – Pflanzen reagieren auf Licht. Das ist Reizbarkeit.
+  - ✗ Der Keimling bleibt klein, denn ohne volles Licht wächst keine Pflanze. – Keimlinge wachsen auch bei wenig Licht.
   - ✓ Der Keimling biegt sich zum Spalt, denn er reagiert auf Licht und wächst. – Pflanzen reagieren langsam, zum Beispiel durch Wachsen zum Licht.
 - Lösung: Der Keimling biegt sich zum Spalt, denn er reagiert auf Licht und wächst.
 - Erklärung: Die Biegung zum Licht zeigt Reizbarkeit und Wachstum.
