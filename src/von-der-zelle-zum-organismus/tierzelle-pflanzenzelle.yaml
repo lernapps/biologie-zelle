@@ -35,29 +35,31 @@ blocks:
     title: Tierzelle und Pflanzenzelle im Vergleich
     blocks:
       - type: labelled-figure
-        image: images/zelle-tier.svg
-        alt: "Schema einer Tierzelle: eine ovale Zelle mit gelbem Zellplasma, einem großen violetten Zellkern und einer Zellmembran als dünne Außenlinie. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern."
-        caption: Schema einer Tierzelle.
+        image: images/zelle-3d-poster-tier.jpg
+        model: models/tierzelle.glb
+        alt: "Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern."
+        caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen sind weitere Zellteile."
         legend: true
         labels:
-          - { marker: "1", x: 15, y: 50, text: Zellmembran }
-          - { marker: "2", x: 26.3, y: 55, text: Zellplasma }
-          - { marker: "3", x: 56.3, y: 48.3, text: Zellkern }
-        source: eigene Zeichnung
+          - { marker: "1", x: 50.3, y: 18.3, node: Zellmembran, text: Zellmembran }
+          - { marker: "2", x: 45.8, y: 29.7, node: Zellplasma, text: Zellplasma }
+          - { marker: "3", x: 55.3, y: 51.7, node: Zellkern, text: Zellkern }
+        source: "eigenes 3D-Modell (src/models/tierzelle.glb), Poster vorgerendert"
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: labelled-figure
-        image: images/zelle-pflanze.svg
-        alt: "Schema einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, dünner Zellmembran innen, gelbem Zellplasma am Rand, großer hellblauer Vakuole in der Mitte, kleinem violettem Zellkern und fünf grünen Chloroplasten. Marken: 1 Zellwand, 2 Zellmembran, 3 Zellplasma, 4 Vakuole, 5 Zellkern, 6 Chloroplast."
-        caption: Schema einer Pflanzenzelle.
+        image: images/zelle-3d-poster-pflanze.jpg
+        model: models/pflanzenzelle.glb
+        alt: "Modell einer aufgeschnittenen Pflanzenzelle. Außen liegt die dicke braune Zellwand, darin die dünne orange Zellmembran und das gelbliche Zellplasma. In der Mitte liegt eine große hellblaue Vakuole, rechts unten ein violetter Zellkern, dazu mehrere grüne Chloroplasten. Marken: 1 Zellwand, 2 Zellmembran, 3 Zellplasma, 4 Vakuole, 5 Zellkern, 6 Chloroplast."
+        caption: "Modell einer Pflanzenzelle. Lade das Modell, dann kannst du es drehen."
         legend: true
         labels:
-          - { marker: "1", x: 50, y: 14.3, text: Zellwand }
-          - { marker: "2", x: 16.5, y: 63.3, text: Zellmembran }
-          - { marker: "3", x: 57.5, y: 77.3, text: Zellplasma }
-          - { marker: "4", x: 50, y: 50, text: Vakuole }
-          - { marker: "5", x: 76.5, y: 72.7, text: Zellkern }
-          - { marker: "6", x: 31.3, y: 22.7, text: Chloroplast }
-        source: eigene Zeichnung
+          - { marker: "1", x: 80.5, y: 40, node: Zellwand, text: Zellwand }
+          - { marker: "2", x: 77.6, y: 62, node: Zellmembran, text: Zellmembran }
+          - { marker: "3", x: 23.8, y: 31.7, node: Zellplasma, text: Zellplasma }
+          - { marker: "4", x: 45.3, y: 47.7, node: Vakuole, text: Vakuole }
+          - { marker: "5", x: 67.3, y: 62.3, node: Zellkern, text: Zellkern }
+          - { marker: "6", x: 30.8, y: 74.3, node: Chloroplast_1, text: Chloroplast }
+        source: "eigenes 3D-Modell (src/models/pflanzenzelle.glb), Poster vorgerendert"
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Zellmembran
@@ -106,12 +108,6 @@ blocks:
       - type: definition
         term: Fotosynthese
         explanation: So nennt man das Zuckerbilden mit Licht. Pflanzen bilden aus Wasser und Kohlenstoffdioxid Traubenzucker und Sauerstoff.
-      - type: figure
-        image: images/zelle-3d-ansichten.jpg
-        alt: "Eine Pflanzenzelle als aufgeschnittene Schachtel, aus vier Richtungen gesehen. Außen liegt die dicke braune Zellwand. Innen sieht man eine große blassblaue Vakuole, einen violetten Zellkern und mehrere kleine grüne Chloroplasten. Die Ansicht links oben schaut von vorn in die Zelle, die Ansicht links unten von oben."
-        caption: "Eine Pflanzenzelle im Raum, aus vier Richtungen. Vorn ist die Zelle aufgeschnitten, damit du hineinsiehst."
-        source: "eigenes 3D-Modell (assets/3d/pflanzenzelle.glb), vorgerendert"
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
           Die Zwiebel wächst unter der Erde und speichert Nahrung. Ihre Haut bekommt kein Licht, darum hat sie keine

@@ -70,8 +70,7 @@ Typische Fehlvorstellungen in den Rückmeldungen: „Pflanzen leben nicht" (bewe
 
 Eigene Zeichnungen (Fable-Agent, SVG, CC BY-SA 4.0, Urheber Oliver Jägle, kein Text im SVG, unten rechts ca. 35 Einheiten frei,
 Beschriftung über `labelled-figure` mit Marken): `src/images/` `kerze`, `mikroskop-schema`, `zoom-leiste-{cm,mm,um}`,
-`zwiebel-{4x,10x,40x}` (nur Vorlage, derzeit nicht eingebaut), `zeichnung-gut`, `zeichnung-fehler`, `zelle-tier`,
-`zelle-pflanze`, `pflanze-{2-gewebe,3-blatt,4-spross,5-pflanze}`. Körperumriss `koerper-umriss`, `koerper-verdauung-mit-umriss`:
+`zwiebel-{4x,10x,40x}` (nur Vorlage, derzeit nicht eingebaut), `zeichnung-gut`, `zeichnung-fehler`, `zelle-pflanze` (2D, für `matching` und `ebenen`), `pflanze-{2-gewebe,3-blatt,4-spross,5-pflanze}`. Körperumriss `koerper-umriss`, `koerper-verdauung-mit-umriss`:
 kopiert aus lernapps/biologie-koerper (Herkunft im Dateikopf), nicht ändern.
 Fotos (Wikimedia Commons, Quelle mit Link und Urheber in `source`): `zwiebel-40x-foto.jpg` (loganrickert, CC BY 2.0),
 `mundschleimhaut.jpg` (Mulletsrokk, CC BY-SA 3.0); beide verkleinert, mindestens 1200 px breit, unter 300 kB. Fotos ohne
@@ -80,7 +79,7 @@ Zoom-Größenleiste: wiederkehrendes Bild, Stufen cm | mm | µm | nm, feste Farb
 nm #1A7F54 (blass, gestrichelt, kommt in K3); Strichmarken cm=3 große, mm=6 mittlere, µm=10 feine, nm=Punkte; Zeiger über der
 aktiven Stufe. Komponente `MikroskopZoom` (`src/components/`, zeichnet die Zwiebelhaut selbst, ohne Bilddateien,
 Logik und Test in `MikroskopZoom.ts` und `.test.ts`; Objektive 4×, 10×, 40×, Okular 10×, Sichtfeld 18 mm / Objektiv).
-3D: `assets/3d/pflanzenzelle.glb` (CC BY-SA 4.0) mit Ansichten in `src/images/zelle-3d-ansichten.jpg`.
+3D (Option `model` von `labelled-figure`, Marker mit `node`): `src/models/{pflanzenzelle,tierzelle}.glb` mit `.yaml` (Nachweis), Poster `src/images/zelle-3d-poster-{pflanze,tier}.jpg`; `three@0.187.0` als devDependency. Knoten Pflanze: Zellwand, Zellmembran, Zellplasma, Vakuole, Zellkern, Chloroplast_1 bis _6; Tier: Zellmembran, Zellplasma, Zellkern, Mitochondrien. Die Übung zum Benennen bleibt `matching` auf der 2D-Zeichnung.
 Keine Organ-Fotos von Tieren. Hohe Bilder (Körperumriss) möglichst klein halten.
 
 ## Sources
