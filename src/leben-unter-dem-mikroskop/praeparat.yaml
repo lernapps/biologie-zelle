@@ -8,11 +8,11 @@ blocks:
     title: Was siehst du hier?
     blocks:
       - type: figure
-        image: images/zwiebel-40x.svg
-        alt: "Zeichnung von Zwiebelhaut bei 40-facher Vergrößerung: längliche, rechteckige Zellen liegen wie Backsteine nebeneinander. Die Zellwände sind dunkle Linien."
-        caption: "Zwiebelhaut unter dem Mikroskop, 40-fach vergrößert. Die Zellen sind etwa 0,3 mm lang, das sind 300 µm."
-        source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        image: images/zwiebel-40x-foto.jpg
+        alt: "Mikrofoto von Zwiebelhaut, stark vergrößert: lange, eckige Zellen liegen dicht nebeneinander. Die Zellwände sind dunkle Linien. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
+        caption: "Zwiebelhaut unter dem Mikroskop, stark vergrößert. Die Zellwände sind dunkle Linien, die Zellkerne dunkle Flecken."
+        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
+        licence: CC-BY-2.0
       - type: text
         text: |
           Das ist ein **Frischpräparat**: ein Stück Zwiebelhaut, das du frisch auf einen **Objektträger** legst. Es ist so dünn,

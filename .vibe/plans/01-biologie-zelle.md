@@ -254,7 +254,7 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Zoom-Leiste und Farbe #B85400 angenommen, nur auf Seiten mit Größenbezug. Fachprüfer vor Veröffentlichen. Mikroskop-Foto erneut versuchen (User-Agent, Special:FilePath?width=1200); bei Erfolg Foto im Einstieg. Plattform-Funde meldet der Orchestrator. Nichts umbauen.
 - [x] Seite K1 'mikroskop': Mikroskop-Foto/Schema mit labelled-figure + matching, Komponente MikroskopZoom (Objektiv, scharf stellen) mit Test und nojs; Fable-Agent rendert Bildfolge
 - [x] Seite K1 'praeparat': Zwiebelhaut-Foto, Schritte ordnen (ordering, ordering+ vermerkt), Zeichenregeln mit Fehlerbild, Versuchsanleitung mit Sicherheitshinweis
-- [ ] Kapitel 1 abschließen: chapter.yaml, Rückblick, Bildnachweise (src/images mit Quelle, Urheber, Lizenz), Medienübersicht
+- [x] Kapitel 1 abschließen: chapter.yaml, Rückblick, Bildnachweise (src/images mit Quelle, Urheber, Lizenz), Medienübersicht
 - [ ] Seite K2 'tierzelle-pflanzenzelle': Zwiebelhaut und Mundschleimhaut nebeneinander, Vergleichsschema (data/zelltypen.yaml), Zell-Schema labelled-figure (Fable), Übungen mit Fehlvorstellungen
 - [ ] Seite K2 'ebenen': Treppe an der Pflanze (Fotos) und am Menschen (Zeichnung, Umriss aus #410 wenn da), ordering+, Fehler Gewebe/Organ; 3D-Zelle als GLB in assets/3d/ mit vorgerenderten Ansichten und Meldung an Orchestrator
 - [ ] Kapitel 2 abschließen: chapter.yaml, Rückblick, Nachweise; Zoom-Leiste und Vergleichsschema in beiden Kapiteln gleich; Alltext und Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten scheitern)

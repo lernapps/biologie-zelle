@@ -1,0 +1,179 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwiebelhaut und Mundschleimhaut
+description: "Tierzelle und Pflanzenzelle an Zellmembran, Zellplasma, Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden."
+competencies: [tierzelle-pflanzenzelle]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Präparate nebeneinander
+    blocks:
+      - type: figure
+        image: images/zwiebel-40x-foto.jpg
+        alt: "Mikrofoto von Zwiebelhaut: lange, eckige Zellen mit dunklen Zellwänden liegen dicht nebeneinander. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
+        caption: "Zwiebelhaut, stark vergrößert. Die Zellen sind eckig, die Zellwände sind dunkle Linien."
+        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
+        licence: CC-BY-2.0
+      - type: figure
+        image: images/mundschleimhaut.jpg
+        alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt: der Zellkern."
+        caption: "Zellen aus der Mundschleimhaut, angefärbt. Die Zellen sind weich und unregelmäßig rund."
+        source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
+        licence: CC-BY-SA-3.0
+      - type: text
+        text: |
+          Oben siehst du Zellen einer Pflanze, der Zwiebel. Darunter siehst du Zellen der Mundschleimhaut, also Zellen
+          eines Tiers. Was sieht gleich aus, was anders? Schau auf die Form, auf die Ränder und auf die Punkte in den
+          Zellen.
+  - type: section
+    id: vergleich
+    title: Tierzelle und Pflanzenzelle im Vergleich
+    blocks:
+      - type: labelled-figure
+        image: images/zelle-tier.svg
+        alt: "Schema einer Tierzelle: eine ovale Zelle mit gelbem Zellplasma, einem großen violetten Zellkern und einer Zellmembran als dünne Außenlinie. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern."
+        caption: Schema einer Tierzelle.
+        legend: true
+        labels:
+          - { marker: "1", x: 15, y: 50, text: Zellmembran }
+          - { marker: "2", x: 26.3, y: 55, text: Zellplasma }
+          - { marker: "3", x: 56.3, y: 48.3, text: Zellkern }
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: labelled-figure
+        image: images/zelle-pflanze.svg
+        alt: "Schema einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, dünner Zellmembran innen, gelbem Zellplasma am Rand, großer hellblauer Vakuole in der Mitte, kleinem violettem Zellkern und fünf grünen Chloroplasten. Marken: 1 Zellwand, 2 Zellmembran, 3 Zellplasma, 4 Vakuole, 5 Zellkern, 6 Chloroplast."
+        caption: Schema einer Pflanzenzelle.
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 14.3, text: Zellwand }
+          - { marker: "2", x: 16.5, y: 63.3, text: Zellmembran }
+          - { marker: "3", x: 57.5, y: 77.3, text: Zellplasma }
+          - { marker: "4", x: 50, y: 50, text: Vakuole }
+          - { marker: "5", x: 76.5, y: 72.7, text: Zellkern }
+          - { marker: "6", x: 31.3, y: 22.7, text: Chloroplast }
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Zellmembran
+        explanation: Die dünne Haut um das Zellplasma. Sie lässt nur bestimmte Stoffe durch.
+      - type: definition
+        term: Zellplasma
+        explanation: Die zähe Flüssigkeit in der Zelle. In ihr liegen Zellkern und andere Teile.
+      - type: definition
+        term: Zellkern
+        explanation: Das runde Steuerzentrum der Zelle. Er enthält die Pläne für das Lebewesen.
+      - type: definition
+        term: Zellwand
+        explanation: Eine feste Hülle um die Zellmembran. Nur Pflanzenzellen haben sie. Sie gibt der Zelle ihre Form.
+      - type: table
+        caption: Welche Teile haben Tierzelle und Pflanzenzelle?
+        header: [Teil, Tierzelle, Pflanzenzelle]
+        rows:
+          - - "Zellmembran"
+            - "ja"
+            - "ja"
+          - - "Zellplasma"
+            - "ja"
+            - "ja"
+          - - "Zellkern"
+            - "ja"
+            - "ja"
+          - - "Zellwand"
+            - "nein"
+            - "ja"
+          - - "große Vakuole"
+            - "nein"
+            - "ja"
+          - - "Chloroplasten"
+            - "nein"
+            - "ja, in grünen Teilen"
+  - type: section
+    id: pflanzenteile
+    title: Nur in Pflanzenzellen
+    blocks:
+      - type: definition
+        term: Vakuole
+        explanation: Ein Raum in der Zelle, gefüllt mit Zellsaft. In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
+      - type: definition
+        term: Chloroplast
+        explanation: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
+      - type: text
+        text: |
+          Die Zwiebel wächst unter der Erde. Ihre Haut bekommt kein Licht. Darum hat sie keine Chloroplasten, obwohl sie
+          eine Pflanze ist. Die Mundschleimhaut hat wie jede Tierzelle keine Zellwand. Darum sind ihre Zellen weich und
+          unregelmäßig rund, die Zwiebelzellen dagegen eckig und fest.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: pflanzenzelle-benennen
+        text: Ordne jedem Teil der Pflanzenzelle seinen Namen zu.
+        pairsFrom: material
+        material:
+          - type: labelled-figure
+            image: images/zelle-pflanze.svg
+            alt: "Schema einer Pflanzenzelle mit sechs Marken: 1 dicke braune Außenschicht, 2 dünne Linie innen an der braunen Schicht, 3 gelbe Schicht am Rand, 4 große hellblaue Fläche in der Mitte, 5 violetter Kreis in der Ecke, 6 grünes Oval."
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 14.3, text: Zellwand }
+              - { marker: "2", x: 16.5, y: 63.3, text: Zellmembran }
+              - { marker: "3", x: 57.5, y: 77.3, text: Zellplasma }
+              - { marker: "4", x: 50, y: 50, text: Vakuole }
+              - { marker: "5", x: 76.5, y: 72.7, text: Zellkern }
+              - { marker: "6", x: 31.3, y: 22.7, text: Chloroplast }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+        explanation: "Die Zellwand liegt ganz außen. Die große Vakuole füllt die Mitte, und der Zellkern liegt am Rand."
+      - type: multiple-choice
+        id: tierzelle-teile
+        text: Welche Teile hat eine Tierzelle? Wähle alle richtigen aus.
+        options:
+          - text: Zellmembran
+            correct: true
+            info: "Jede Zelle hat eine Zellmembran als Haut."
+          - text: Zellplasma
+            correct: true
+            info: "Es füllt jede Zelle aus."
+          - text: Zellkern
+            correct: true
+            info: "Auch Tierzellen haben einen Zellkern. Auf dem Foto der Mundschleimhaut siehst du ihn als dunklen Punkt."
+          - text: Zellwand
+            correct: false
+            info: "Die Zellwand gibt es nur bei Pflanzen. Darum sind Tierzellen weich."
+          - text: Chloroplasten
+            correct: false
+            info: "Chloroplasten machen Zucker mit Licht. Das können nur Pflanzen."
+          - text: große Vakuole
+            correct: false
+            info: "Eine große Vakuole mit Zellsaft haben Pflanzenzellen."
+        explanation: "Tierzelle und Pflanzenzelle haben beide Zellmembran, Zellplasma und Zellkern. Zellwand, große Vakuole und Chloroplasten gibt es nur bei Pflanzen."
+      - type: true-false
+        id: tierzelle-kern
+        text: "Tierzellen haben keinen Zellkern."
+        answer: false
+        explanation: "Auch Tierzellen haben einen Zellkern. Auf dem Foto der Mundschleimhaut ist er in jeder Zelle zu sehen."
+      - type: single-choice
+        id: zwiebel-ohne-gruen
+        text: Zwiebelzellen sind Pflanzenzellen. Warum findest du in ihnen trotzdem keine Chloroplasten?
+        options:
+          - text: Die Zwiebelhaut wächst im Dunkeln und braucht kein Licht zum Zuckerbilden.
+            correct: true
+            info: "Chloroplasten findest du nur in Teilen, die Licht bekommen, zum Beispiel in grünen Blättern."
+          - text: Alle Pflanzenzellen haben keine Chloroplasten.
+            correct: false
+            info: "Viele Pflanzenzellen haben Chloroplasten, zum Beispiel die Zellen in Blättern."
+          - text: Die Chloroplasten sind zu klein für das Mikroskop.
+            correct: false
+            info: "Chloroplasten sind so groß, dass man sie in grünen Pflanzenzellen im Mikroskop gut sieht."
+        explanation: "Chloroplasten gibt es nur in den grünen Teilen einer Pflanze. Dort machen sie mit Licht Traubenzucker."
+      - type: number
+        id: zellen-pro-mm
+        text: "Eine Zelle der Mundschleimhaut ist etwa 50 µm groß. Wie viele solche Zellen passen nebeneinander auf 1 mm? Tippe die Zahl."
+        answer: 20
+        tolerance: 0
+        mistakes:
+          - { answer: 1000, message: "Du hast 1 mm in µm umgerechnet, aber nicht durch die Zellgröße geteilt." }
+          - { answer: 50, message: "Das ist die Größe einer Zelle in µm, nicht die Anzahl." }
+        hint: "1 mm sind 1000 µm. Wie oft passen 50 µm hinein?"
+        explanation: "1 mm = 1000 µm. 1000 : 50 = 20. Es passen also 20 Zellen nebeneinander."
