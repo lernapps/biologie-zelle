@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Leben unter dem Mikroskop
+summary: Du lernst das Mikroskop kennen und stellst es richtig ein.
+pages: [mikroskop]

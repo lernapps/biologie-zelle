@@ -1,10 +1,9 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/zellen
+title: "Die Zelle: Zoom ins Lebendige"
+intro: |
+  Alle Lebewesen bestehen aus Zellen. Aber man sieht sie nicht mit bloßem Auge. Mit dem Mikroskop zoomst du ins Lebendige:
+  vom Zentimeter über den Millimeter bis zum Mikrometer. Eine Größenleiste zeigt dir immer, wo du gerade bist.
 languages: [de]
-chapters: [thema]
+chapters: [leben-unter-dem-mikroskop]

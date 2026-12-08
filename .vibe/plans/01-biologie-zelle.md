@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: biologie-zelle, first version
@@ -39,6 +39,7 @@ Organsystem und Organismus. Ein Zoom mit Größenleiste zeigt immer, wo man gera
   Entwicklung, Fortpflanzung, Aufbau aus Zellen. „Reizbarkeit" mit Erklärung („reagiert auf Reize wie Licht oder
   Berührung"). Regel: Ein Lebewesen zeigt alle Kennzeichen, wenigstens in einem Abschnitt seines Lebens.
 - Zoom-Leiste nur auf Seiten mit Größenbezug: mikroskop, praeparat, tierzelle-pflanzenzelle, ebenen; nicht auf kennzeichen.
+- Kein `scope` in app.yaml: kein `open-task`, kein eigenes Material der Lehrkraft; optional laut structure.md.
 - Musterseite ist `mikroskop` (nicht `kennzeichen`): sie trägt Zoom-Leiste und MikroskopZoom. Name, Farben, Stufen der Leiste
   mit der Musterseite melden.
 
@@ -235,16 +236,16 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite K1 'kennzeichen' (Ist eine Kerze lebendig?): Fable-Agent zeichnet Zoom-Größenleiste (cm-mm-µm) und Kerze; Seite mit Einstieg (Dinge zuordnen), Kennzeichen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; Glossar; Lernenden-Prüfung
+- [x] (skipped: Orchestrator hat die Musterseite auf 'mikroskop' geändert; die Seite kennzeichen kommt als normale Seite danach) Musterseite K1 'kennzeichen' (Ist eine Kerze lebendig?): Fable-Agent zeichnet Zoom-Größenleiste (cm-mm-µm) und Kerze; Seite mit Einstieg (Dinge zuordnen), Kennzeichen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; Glossar; Lernenden-Prüfung
 - [ ] Musterseite K1 'mikroskop' (ersetzt 'kennzeichen' als Muster, Entscheidung Orchestrator): Fable-Agent zeichnet Zoom-Größenleiste (cm|mm|µm) und Mikroskop-Schema; Foto Mikroskop mit labelled-figure + matching; Komponente MikroskopZoom mit Test und nojs; Pflichtübung mit Rückmeldung je Fehler; Glossar; Lernenden-Prüfung; Name, Farben, Stufen der Leiste melden
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
@@ -257,7 +258,8 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 - [ ] Seite K2 'ebenen': Treppe an der Pflanze (Fotos) und am Menschen (Zeichnung, Umriss aus #410 wenn da), ordering+, Fehler Gewebe/Organ; 3D-Zelle als GLB in assets/3d/ mit vorgerenderten Ansichten und Meldung an Orchestrator
 - [ ] Kapitel 2 abschließen: chapter.yaml, Rückblick, Nachweise; Zoom-Leiste und Vergleichsschema in beiden Kapiteln gleich; Alltext und Eigenschaftsprüfung aller Übungen per Skript (falsche Antworten scheitern)
 - [ ] Zwei Prüfer starten (Lernende 11 Jahre, Fachprüfer Biologie) über Musterseite und ganze App; Funde und Änderungen im PR; LICENSE, LICENSE-CONTENT.md, README auf Oliver Jägle (MIT / CC BY-SA 4.0)
-<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
+- [ ] Seite K1 'kennzeichen' (Ist eine Kerze lebendig?): Kerzen-Zeichnung, sechs Kennzeichen (festgelegte Liste), Dinge zuordnen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; keine Zoom-Leiste
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
