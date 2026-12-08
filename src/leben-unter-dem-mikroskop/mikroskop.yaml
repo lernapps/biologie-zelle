@@ -129,7 +129,7 @@ blocks:
         id: teile-benennen
         text: Ordne jedem Teil des Mikroskops seinen Namen zu.
         pairsFrom: material
-        distractors: [Tubus, Kondensor]
+        distractors: [Kondensor, Lupe]
         material:
           - type: labelled-figure
             image: images/mikroskop-schema.svg
@@ -174,30 +174,29 @@ blocks:
             correct: false
             info: "Das 40×-Objektiv funktioniert. Es braucht nur neue Einstellungen."
         explanation: "Nach dem Wechsel stellst du Schärfe und Licht neu ein."
-      - type: single-choice
-        id: nichts-erkennbar
-        text: "Du hast Objektiv 40× eingeschwenkt und siehst nur ein helles, unscharfes Feld. Was machst du?"
-        options:
-          - text: "Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf wird."
-            correct: false
-            info: "Das ist gefährlich: Das Objektiv kann das Glas berühren."
-          - text: "Ich öffne die Blende ganz, damit ich mehr vom Präparat sehe."
-            correct: false
-            info: "Mehr Licht vergrößert den Ausschnitt nicht."
-          - text: "Ich schwenke das kleinste Objektiv ein und suche das Präparat dort."
-            correct: true
-            info: "Mit dem kleinsten Objektiv siehst du den größten Ausschnitt und findest das Präparat wieder."
-        explanation: "Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an."
+      - type: number
+        id: objektiv-erkennen
+        text: "Auf einem Foto vom Mikroskopbild passt eine Zwiebelzelle von 0,3 mm Länge genau 6-mal in die Breite des Sichtfelds. Welches Objektiv war eingeschwenkt? Tippe nur die Zahl vor dem ×."
+        answer: 10
+        tolerance: 0
+        mistakes:
+          - { answer: 4, message: "Bei 4× ist das Sichtfeld 4,5 mm breit. Dort passen 15 solche Zellen hinein." }
+          - {
+              answer: 40,
+              message: "Bei 40× ist das Sichtfeld nur 0,45 mm breit. Dort passen 1,5 solche Zellen hinein.",
+            }
+        hint: "Rechne 6 mal 0,3 mm. Welches Sichtfeld hat diese Breite?"
+        explanation: "6 · 0,3 mm = 1,8 mm. So breit ist das Sichtfeld bei Objektiv 10×."
       - type: single-choice
         id: ben-protokoll
         text: "Ben schreibt ins Protokoll: „Bei 400-fach sehe ich weniger Zellen als bei 40-fach. Mein Mikroskop ist schlecht.“ Was stimmt?"
         options:
-          - text: "Ben hat recht, denn ein gutes Mikroskop zeigt meistens mehr Zellen."
-            correct: false
-            info: "Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer."
           - text: "Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen."
             correct: true
             info: "Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt."
+          - text: "Ben hat recht, denn ein gutes Mikroskop zeigt meistens mehr Zellen."
+            correct: false
+            info: "Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer."
           - text: "Ben muss die Blende zudrehen, dann sieht er wieder mehr Zellen."
             correct: false
             info: "Die Blende ändert nur das Licht, nicht den Ausschnitt."

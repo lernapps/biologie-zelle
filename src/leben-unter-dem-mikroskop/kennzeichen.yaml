@@ -87,9 +87,9 @@ blocks:
           - text: "Die Hefe im Brotteig"
             correct: true
             info: "Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich."
-          - text: "Ein Eiszapfen, der jeden Tag länger wird"
+          - text: "Ein Stück Holz vom gefällten Baum"
             correct: false
-            info: "Er besteht nicht aus Zellen."
+            info: "Holz besteht aus Resten toter Zellen und wächst nicht mehr."
           - text: "Der trockene Samen einer Bohne"
             correct: true
             info: "Er ruht, aber er keimt und wächst zur Pflanze."
@@ -101,7 +101,7 @@ blocks:
         pairs:
           - left: "Die Blätter einer Mimose klappen zusammen, wenn man sie anstupst."
             right: "Reizbarkeit"
-          - left: "Ein Fisch nimmt Sauerstoff aus dem Wasser auf und gibt Kohlenstoffdioxid ab."
+          - left: "Ein Fisch frisst Algen und baut daraus seinen eigenen Körper auf."
             right: "Stoffwechsel"
           - left: "Ein Eichhörnchen bringt im Frühjahr Junge zur Welt."
             right: "Fortpflanzung"
@@ -110,13 +110,13 @@ blocks:
         explanation: "Größe und Farbe gehören nicht zu den sechs Kennzeichen."
       - type: number
         id: lebewesen-zaehlen
-        text: "In der Tabelle steht, was Forscher an drei Dingen über ihr ganzes Leben beobachtet haben. Wie viele der drei Dinge sind Lebewesen? Tippe die Zahl."
+        text: "In der Tabelle steht, was Forscher an drei unbekannten Dingen beobachtet haben. Wie viele der drei Dinge sind Lebewesen? Tippe die Zahl."
         material:
           - type: table
             caption: Beobachtungen an drei Dingen über ihr ganzes Leben
-            header: [Kennzeichen, Hase, Feuer, Bohne]
+            header: [Kennzeichen, Ding A, Ding B, Ding C]
             rows:
-              - ["Bewegung", "ja", "ja", "ja, beim Keimen"]
+              - ["Bewegung", "ja", "ja", "ja, im Wachstum"]
               - ["Reizbarkeit", "ja", "nein", "ja"]
               - ["Stoffwechsel", "ja", "nein", "ja"]
               - ["Wachstum", "ja", "ja", "ja"]
@@ -125,10 +125,10 @@ blocks:
         answer: 2
         tolerance: 0
         mistakes:
-          - { answer: 1, message: "Die Bohne ruht lange, zeigt aber im Leben alle Kennzeichen. Zähle auch sie." }
-          - { answer: 3, message: "Dem Feuer fehlen vier Kennzeichen. Es ist kein Lebewesen." }
+          - { answer: 1, message: "Ding C ruht lange, zeigt aber insgesamt alle Kennzeichen. Zähle es mit." }
+          - { answer: 3, message: "Ding B zeigt nicht alle Kennzeichen. Es ist kein Lebewesen." }
         hint: "Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens."
-        explanation: "Hase und Bohne zeigen alle sechs Kennzeichen. Dem Feuer fehlen vier. Verbrennen ist kein Stoffwechsel."
+        explanation: "Ding A und Ding C zeigen alle sechs Kennzeichen. Ding B fehlen vier."
       - type: single-choice
         id: fremdes-ding
         text: "Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop findet er keine einzige Zelle. Lebt es?"
@@ -136,18 +136,18 @@ blocks:
           - text: "Ja, denn fünf von sechs Kennzeichen sind schon genug."
             correct: false
             info: "Die Regel heißt: alle sechs."
-          - text: "Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen."
-            correct: true
-            info: "Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen."
           - text: "Ja, denn es nimmt Stoffe auf, wie es auch Tiere tun."
             correct: false
             info: "Stoffe aufzunehmen reicht nicht. Auch eine Maschine kann Strom aufnehmen."
+          - text: "Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen."
+            correct: true
+            info: "Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen."
         explanation: "Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen."
       - type: multiple-choice
         id: hefe-teig
         text: "Hefeteig in einer warmen Schüssel hebt sich und bildet Blasen. Dieselbe Menge im Kühlschrank bleibt flach. Was folgt daraus? Wähle alle richtigen aus."
         options:
-          - text: "Der Teig dehnt sich aus, weil Wärme ihn aufbläst."
+          - text: "Der Teig hebt sich, weil warme Luft ihn allein aufbläst."
             correct: false
             info: "Das Gas stammt aus der Hefe."
           - text: "Die Hefe hat Stoffwechsel und bildet im Warmen Gas."
@@ -155,7 +155,7 @@ blocks:
             info: "Hefe baut Zucker um und gibt Gas ab."
           - text: "Die Hefe ist im Kühlschrank abgestorben."
             correct: false
-            info: "Kälte macht Hefe nur langsam."
+            info: "Kälte macht die Hefe langsam, aber nicht tot."
           - text: "Kälte verlangsamt den Stoffwechsel der Hefe."
             correct: true
             info: "Im Kühlschrank arbeitet die Hefe nur langsam."

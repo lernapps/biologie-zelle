@@ -103,19 +103,19 @@ blocks:
         explanation: "Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungsapparat als Organsystem, alle Organsysteme den ganzen Regenwurm."
       - type: matching
         id: beispiele-ebenen
-        text: "Löwenzahn kam auf dieser Seite nicht vor. Welcher Ebene gehört jeder Teil an?"
+        text: Welcher Ebene gehört jedes Beispiel an?
         pairs:
-          - left: "Eine einzelne Zelle aus der Blattoberfläche"
+          - left: "Ein Wurzelhaar der Kresse"
             right: "Zelle"
-          - left: "Die Blattoberfläche aus vielen gleichen Zellen"
+          - left: "Das Blut"
             right: "Gewebe"
-          - left: "Ein Blatt des Löwenzahns"
+          - left: "Die Haut"
             right: "Organ"
-          - left: "Stängel, Blätter und Blüte zusammen"
+          - left: "Das Nervensystem"
             right: "Organsystem"
-          - left: "Der ganze Löwenzahn mit Wurzel"
+          - left: "Eine Kressepflanze"
             right: "Organismus"
-        explanation: "Je mehr Teile zusammenarbeiten, desto höher die Ebene."
+        explanation: "Ein Wurzelhaar ist eine einzige Zelle. Blut ist ein flüssiges Gewebe, die Haut ein Organ."
       - type: single-choice
         id: moehre
         text: "Eine Möhre ist die Wurzel der Möhrenpflanze. Sie besteht aus Speichergewebe, Leitungsbahnen und einer Haut. Auf welcher Ebene steht die Möhre?"
@@ -131,19 +131,19 @@ blocks:
             info: "Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze."
         explanation: "Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ."
       - type: single-choice
-        id: raupen-folge
-        text: "Raupen fressen alle Blätter einer Sonnenblume ab. Was ist die Folge für die Pflanze?"
+        id: buche-herbst
+        text: "Eine Buche wirft im Herbst alle Blätter ab und lebt weiter. Blätter bilden aber Zucker. Wie passt das zusammen?"
         options:
-          - text: "Ein Organ fehlt, darum bildet die Pflanze weniger Zucker."
+          - text: Im Winter lebt die Buche von Vorräten und bildet im Frühjahr neue Blätter.
             correct: true
-            info: "Blätter machen mit Licht Traubenzucker. Ohne sie fehlt die Nahrung für die ganze Pflanze."
-          - text: "Nur die Blattzellen sind betroffen, die Pflanze merkt das kaum."
+            info: "Die Buche speichert Zucker und Stärke in Stamm und Wurzeln und verbraucht sie im Winter."
+          - text: Es passt nicht, denn Blätter bilden gar keinen Zucker.
             correct: false
-            info: "Die Ebenen hängen zusammen. Fehlt ein Organ, leidet der ganze Organismus."
-          - text: "Die Wurzel übernimmt den Zucker, und die Pflanze wächst weiter."
+            info: "Blätter bilden mit Licht Traubenzucker. Das ist ihre wichtigste Aufgabe."
+          - text: Es passt nicht, denn Bäume brauchen zum Leben keine Blätter.
             correct: false
-            info: "Die Wurzel nimmt Wasser auf, sie bildet keinen Zucker mit Licht."
-        explanation: "Die Ebenen arbeiten zusammen. Fehlt ein Organ, hat der ganze Organismus ein Problem."
+            info: "Ohne neue Blätter im Frühjahr würde der Baum verhungern."
+        explanation: "Blätter sind die Zuckerquelle. Im Winter hilft der Vorrat."
   - type: section
     id: rueckblick
     title: Rückblick auf das Kapitel

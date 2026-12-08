@@ -133,7 +133,7 @@ blocks:
         id: pflanzenzelle-benennen
         text: Ordne jedem Teil der Pflanzenzelle seinen Namen zu.
         pairsFrom: material
-        distractors: [Zellsaft, Mitochondrium]
+        distractors: [Zellhaut, Kernhülle]
         material:
           - type: labelled-figure
             image: images/zelle-pflanze.svg
@@ -160,15 +160,15 @@ blocks:
             source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
             licence: "CC-BY-2.0, loganrickert, verkleinert"
         options:
-          - text: "Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben."
-            correct: false
-            info: "Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle."
           - text: "Diese Zellen sind Tierzellen, deshalb haben sie gar keinen Kern."
             correct: false
             info: "Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen."
-          - text: "Der Kern liegt dort in einer anderen Ebene und ist nicht scharf zu sehen."
+          - text: "Der Kern liegt dort wahrscheinlich in einer anderen Ebene und ist nicht scharf zu sehen."
             correct: true
             info: "Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild."
+          - text: "Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben."
+            correct: false
+            info: "Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle."
         explanation: "Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen."
       - type: single-choice
         id: kartoffel-gruen
@@ -194,9 +194,9 @@ blocks:
           - text: "Das lässt sich nicht sagen, denn die Farbe ist hier das wichtigste Merkmal."
             correct: false
             info: "Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr."
-          - text: "Es ist eine Pflanzenzelle aus einem dunklen Teil, zum Beispiel aus der Zwiebel."
+          - text: "Es ist keine Tierzelle, sondern wohl eine Pflanzenzelle aus einem dunklen Teil, etwa der Zwiebel."
             correct: true
-            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle."
+            info: "Zellwand und große Vakuole sprechen für eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten."
         explanation: "Zellwand und große Vakuole entscheiden, nicht die Farbe."
       - type: number
         id: zellen-pro-mm

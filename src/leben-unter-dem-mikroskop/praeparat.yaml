@@ -100,12 +100,12 @@ blocks:
             source: eigene Zeichnung
             licence: "CC-BY-SA-4.0, Oliver Jägle"
         options:
-          - text: "Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen."
-            correct: true
-            info: "Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt."
           - text: "Das sind Zellen, die sich gerade geteilt haben und noch rund sind."
             correct: false
             info: "Zellen der Zwiebelhaut sind eckig und liegen in einer Schicht. Die Kreise liegen darüber."
+          - text: "Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen."
+            correct: true
+            info: "Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt."
           - text: "Das sind Zellkerne, die in der Zwiebelhaut besonders groß geworden sind."
             correct: false
             info: "Zellkerne sind dunkel gefüllt und liegen in den Zellen. Die Kreise sind innen hell."
@@ -127,14 +127,14 @@ blocks:
       - type: matching
         id: versuch-planen
         text: "Du vermutest: Iod macht die Zellkerne einer Zwiebelhaut sichtbar. Ordne die Teile des Versuchs zu. Eine Möglichkeit rechts gehört zu keinem Teil."
-        distractors: [Dasselbe Häutchen mit doppelt so viel Iod]
+        distractors: [Ein zweites Häutchen mit doppelt so viel Iod]
         pairs:
           - left: "Vermutung"
             right: "Mit Iod sehe ich die Zellkerne besser."
           - left: "Variable"
             right: "Das Iod, das ich zugebe oder weglasse."
           - left: "Kontrolle"
-            right: "Dasselbe Häutchen, nur mit Wasser."
+            right: "Ein zweites Häutchen, nur mit Wasser."
           - left: "Ergebnis"
             right: "Mit Iod sind die Kerne gelb-braun, ohne kaum zu sehen."
         explanation: "Eine Kontrolle unterscheidet sich vom Versuch nur in der Variablen."
@@ -149,13 +149,13 @@ blocks:
             source: eigene Zeichnung
             licence: "CC-BY-SA-4.0, Oliver Jägle"
         options:
-          - text: "Die Zeichnung ist nicht bunt ausgemalt."
+          - text: "Die Zeichnung müsste bunt ausgemalt sein."
             correct: false
             info: "Biologische Zeichnungen werden nicht ausgemalt."
           - text: "Die Zellen sind schraffiert."
             correct: true
             info: "Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll."
-          - text: "Es sind nicht alle Zellen des Bildes gezeichnet."
+          - text: "Es müssten alle Zellen des Bildes gezeichnet sein."
             correct: false
             info: "Man zeichnet nur wenige, typische Zellen."
           - text: "Zwei Beschriftungslinien kreuzen sich."
