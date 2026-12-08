@@ -33,7 +33,7 @@ blocks:
         rows:
           - - "Bewegung"
             - "Es bewegt sich selbst, auch ganz langsam."
-            - "Eine Schnecke kriecht. Ein Blatt dreht sich zum Licht."
+            - "Eine Schnecke kriecht. Eine Ranke wickelt sich langsam um einen Stab."
           - - "Reizbarkeit"
             - "Es reagiert auf Reize wie Licht oder Berührung."
             - "Ein Hund bellt, wenn es klingelt."
@@ -44,17 +44,17 @@ blocks:
             - "Es wird größer und verändert sich."
             - "Aus einer Kaulquappe wird ein Frosch."
           - - "Fortpflanzung"
-            - "Es bekommt Nachkommen."
+            - "Lebewesen einer Art bekommen Nachkommen."
             - "Eine Henne legt Eier, Küken schlüpfen."
           - - "Aufbau aus Zellen"
             - "Es besteht aus Zellen."
             - "Ein Blatt besteht aus vielen kleinen Zellen."
       - type: definition
         term: Lebewesen
-        explanation: Ein Lebewesen zeigt alle sechs Kennzeichen des Lebendigen, wenigstens in einem Abschnitt seines Lebens.
+        explanation: Ein Lebewesen zeigt alle sechs Kennzeichen des Lebendigen, wenigstens in einem Abschnitt seines Lebens. Bei der Fortpflanzung zählt die Art. Nicht jedes einzelne Tier muss Nachkommen haben.
       - type: definition
         term: Zelle
-        explanation: Der kleinste Baustein eines Lebewesens. Man sieht Zellen nur mit dem Mikroskop.
+        explanation: Der kleinste Baustein eines Lebewesens. Die meisten Zellen sind so klein, dass man sie nur mit dem Mikroskop sieht.
   - type: section
     id: regel
     title: Wann ist etwas ein Lebewesen?
@@ -72,42 +72,42 @@ blocks:
         id: lebewesen-auswahl
         text: Was davon sind Lebewesen? Wähle alle richtigen aus.
         options:
-          - text: Die Katze
+          - text: Der Champignon aus dem Supermarkt
             correct: true
-            info: "Sie zeigt alle sechs Kennzeichen."
+            info: "Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen."
           - text: Die Hefe im Brotteig
             correct: true
-            info: "Hefe ist ein winziges Lebewesen aus einer Zelle. Sie wächst und vermehrt sich."
+            info: "Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich."
           - text: Der Samen einer Bohne
             correct: true
             info: "Er ruht, aber er keimt und wächst zur Pflanze."
+          - text: Ein Salzkristall, der in der Lösung wächst
+            correct: false
+            info: "Der Kristall wächst, aber er hat keinen Stoffwechsel und besteht nicht aus Zellen."
           - text: Die Kerzenflamme
             correct: false
             info: "Die Flamme bewegt sich. Sie besteht aber nicht aus Zellen."
-          - text: Die Wolke am Himmel
-            correct: false
-            info: "Eine Wolke wächst und zieht. Sie hat aber keine Zellen."
           - text: Das Auto
             correct: false
             info: "Das Auto bewegt sich. Es wächst aber nicht und hat keine Zellen."
-        explanation: "Lebewesen zeigen alle sechs Kennzeichen. Kerzenflamme, Wolke und Auto nur einzelne."
+        explanation: "Lebewesen zeigen alle sechs Kennzeichen."
       - type: matching
         id: kennzeichen-zuordnen
-        text: Welches Kennzeichen des Lebendigen zeigt das Beispiel?
+        text: Welches Kennzeichen des Lebendigen zeigt die Beobachtung am deutlichsten?
         pairs:
-          - left: "Ein Hund bellt, als es klingelt."
+          - left: "Eine Mimose klappt ihre Blätter zusammen, wenn man sie berührt."
             right: "Reizbarkeit"
-          - left: "Ein Baum nimmt Wasser auf und bildet Zucker."
+          - left: "Ein Fisch nimmt Sauerstoff aus dem Wasser auf und gibt Kohlenstoffdioxid ab."
             right: "Stoffwechsel"
-          - left: "Aus einer Kaulquappe wird ein Frosch."
+          - left: "Ein Welpe wiegt nach vier Wochen doppelt so viel wie bei der Geburt."
             right: "Wachstum und Entwicklung"
-          - left: "Eine Henne legt Eier, Küken schlüpfen."
+          - left: "Ein Eichhörnchen bringt im Frühjahr Junge zur Welt."
             right: "Fortpflanzung"
-          - left: "Eine Schnecke kriecht über den Weg."
+          - left: "Ein Regenwurm kriecht durch die Erde."
             right: "Bewegung"
-          - left: "Ein Blatt besteht unter dem Mikroskop aus vielen kleinen Kammern."
+          - left: "Ein Zwiebelhäutchen besteht unter dem Mikroskop aus lauter kleinen Kammern."
             right: "Aufbau aus Zellen"
-        explanation: "Ein Lebewesen zeigt alle sechs Kennzeichen zusammen."
+        explanation: "Jede Beobachtung zeigt ein Kennzeichen deutlich. Ein Lebewesen zeigt alle sechs zusammen."
       - type: single-choice
         id: fremdes-ding
         text: "Ein Ding bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop sieht man keine Zellen. Ist es ein Lebewesen?"
@@ -123,40 +123,44 @@ blocks:
             info: "Auch ein Feuer nimmt Stoffe auf."
         explanation: "Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen."
       - type: single-choice
-        id: wolke-pruefen
-        text: Eine Wolke wird größer und zieht über den Himmel. Ist sie ein Lebewesen?
+        id: feuer-pruefen
+        text: Ein Lagerfeuer wird größer, bewegt sich und braucht Sauerstoff. Ist es ein Lebewesen?
         options:
-          - text: Nein. Sie hat keinen Stoffwechsel und besteht nicht aus Zellen.
+          - text: Nein. Es baut keine Stoffe um und besteht nicht aus Zellen. Es verbrennt nur.
             correct: true
-            info: "Eine Wolke besteht aus Wassertropfen. Sie baut keine Stoffe um und hat keine Zellen."
-          - text: Ja. Sie wächst und bewegt sich.
+            info: "Beim Verbrennen wird Holz zerstört. Ein Lebewesen baut Stoffe in eigene Stoffe um und besteht aus Zellen."
+          - text: Ja. Es wächst, bewegt sich und braucht Sauerstoff wie wir.
             correct: false
-            info: "Wachsen und Bewegen reichen nicht. Ein Lebewesen zeigt alle sechs Kennzeichen."
-          - text: Nein. Sie hat keine Beine.
+            info: "Wachsen, Bewegen und Sauerstoff reichen nicht. Ein Lebewesen zeigt alle sechs Kennzeichen."
+          - text: Nein. Es hat keine Beine.
             correct: false
-            info: "Beine braucht ein Lebewesen nicht. Pflanzen und Hefe haben keine und sind trotzdem lebendig."
-        explanation: "Entscheidend sind alle Kennzeichen zusammen."
+            info: "Pflanzen und Hefe haben keine Beine und leben trotzdem."
+        explanation: "Entscheidend sind alle Kennzeichen zusammen. Dem Feuer fehlen mehrere."
+      - type: single-choice
+        id: sonnenblume
+        text: "Eine Sonnenblume wendet ihre Blüte dem Licht zu, aber sie läuft nicht weg. Welches Kennzeichen zeigt das?"
+        options:
+          - text: Reizbarkeit. Sie reagiert auf den Reiz Licht und wächst in diese Richtung.
+            correct: true
+            info: "Pflanzen reagieren langsam, zum Beispiel durch Wachsen zum Licht."
+          - text: Keines. Pflanzen zeigen keine Kennzeichen des Lebendigen.
+            correct: false
+            info: "Pflanzen zeigen alle sechs Kennzeichen, nur oft langsam."
+          - text: Fortpflanzung. Die Blüte macht neue Sonnenblumen.
+            correct: false
+            info: "Hier geht es um das Drehen zum Licht, nicht um die Blüte."
+        explanation: "Das Drehen zum Licht ist eine Antwort auf einen Reiz."
       - type: single-choice
         id: kerze-fall
-        text: Die Kerze verbraucht Sauerstoff, gibt Wärme ab und wird beim Brennen kleiner. Warum ist sie trotzdem kein Lebewesen?
+        text: Die Kerze verbraucht Sauerstoff, gibt Wärme ab und wird kleiner. Warum ist sie trotzdem kein Lebewesen?
         options:
-          - text: Sie besteht nicht aus Zellen und bekommt keine Nachkommen.
+          - text: Sie verbrennt nur. Sie baut keine Stoffe um, besteht nicht aus Zellen und hat keine Nachkommen.
             correct: true
-            info: "Wachs und Flamme bestehen nicht aus Zellen. Aus einer Kerze entstehen keine neuen Kerzen."
+            info: "Wachs und Flamme bestehen nicht aus Zellen."
           - text: Sie wird beim Brennen kleiner statt größer.
             correct: false
-            info: "Auch ein erwachsenes Lebewesen wächst nicht mehr und ist trotzdem lebendig."
+            info: "Auch ein erwachsenes Lebewesen wächst nicht mehr. Es ist aber früher gewachsen."
           - text: Sie leuchtet nur, wenn man sie anzündet.
             correct: false
-            info: "Leuchten gehört nicht zu den Kennzeichen. Viele Lebewesen leuchten nie."
-        explanation: "Zu einem Lebewesen gehören alle Kennzeichen, auch Zellen und Fortpflanzung."
-      - type: number
-        id: wolke-fehlt
-        text: "Eine Wolke wächst und bewegt sich. Das sind zwei der sechs Kennzeichen. Wie viele Kennzeichen fehlen ihr noch? Tippe die Zahl."
-        answer: 4
-        tolerance: 0
-        mistakes:
-          - { answer: 2, message: "Das sind die Kennzeichen, die sie hat. Gefragt ist, wie viele fehlen." }
-          - { answer: 6, message: "Zwei Kennzeichen hat die Wolke ja. Zähle nur die fehlenden." }
-        hint: "Es gibt sechs Kennzeichen. Ziehe die ab, die die Wolke hat."
-        explanation: "6 − 2 = 4. Der Wolke fehlen Reizbarkeit, Stoffwechsel, Fortpflanzung und der Aufbau aus Zellen. Darum ist sie kein Lebewesen."
+            info: "Leuchten ist kein Kennzeichen des Lebendigen."
+        explanation: "Zu einem Lebewesen gehören alle Kennzeichen, auch Zellen und Stoffwechsel."
