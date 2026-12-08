@@ -103,6 +103,12 @@ blocks:
       - type: definition
         term: Chloroplast
         explanation: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
+      - type: figure
+        image: images/zelle-3d-ansichten.jpg
+        alt: "Eine Pflanzenzelle als aufgeschnittene Schachtel, aus vier Richtungen gesehen. Außen liegt die dicke braune Zellwand. Innen sieht man eine große blassblaue Vakuole, einen violetten Zellkern und mehrere kleine grüne Chloroplasten. Die Ansicht links oben schaut von vorn in die Zelle, die Ansicht links unten von oben."
+        caption: "Eine Pflanzenzelle im Raum, aus vier Richtungen. Vorn ist die Zelle aufgeschnitten, damit du hineinsiehst."
+        source: "eigenes 3D-Modell (assets/3d/pflanzenzelle.glb), vorgerendert"
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Die Zwiebel wächst unter der Erde. Ihre Haut bekommt kein Licht. Darum hat sie keine Chloroplasten, obwohl sie
