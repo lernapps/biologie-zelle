@@ -56,6 +56,46 @@ Organsystem und Organismus. Ein Zoom mit Größenleiste zeigt immer, wo man gera
   Schemata, Zoom, Mikroskop-Modell: Fable-Agent (CC BY-SA 4.0, Urheber Oliver Jägle). 3D: Zelle-Modell als GLB in
   `assets/3d/`, vorgerenderte Ansichten (Regeln Abschnitt 5).
 
+### Recherche (Stand 2026-12-08)
+
+Quellen geöffnet: Lernlandkarte (map/biologie.json, Kompetenz-Texte), Auftrag #403, Regeln #417, Klexikon-API
+(Artikel Zelle, Mikroskop, Zwiebel: Struktur und Sprachniveau; kein Satz übernommen). KMK-Bildungsstandards 2024:
+Seite des IQB gefunden (https://www.iqb.hu-berlin.de/bista/subject/2024_06_13WeBiS_.pdf), den Volltext habe ich
+nicht gelesen: **ungeprüft**. Fakten stammen vorerst aus der Karte; Faktenprüfung macht der Fachprüfer.
+
+Pro Kompetenz: wie Lernende dahin kommen, welche Fehlvorstellung die Rückmeldung fängt:
+- `kennzeichen-des-lebendigen`: sie prüfen Kerze, Feuer, Auto, Samen, Hefe an den Kennzeichen (Stoffwechsel, Reiz,
+  Wachstum, Fortpflanzung, Bewegung, Zellen) und begründen. Fehler: „Was sich bewegt, lebt" (Wolke, Feuer), „Pflanzen leben nicht".
+- `mikroskopieren`: sie benennen Teile am Bild, wechseln im virtuellen Mikroskop das Objektiv und stellen scharf.
+  Fehler: mit dem starken Objektiv beginnen; Vergrößerung = Okular × Objektiv falsch rechnen.
+- `praeparat-und-zeichnung`: sie ordnen die Schritte des Zwiebelhaut-Präparats (ordering+) und prüfen eine Zeichnung an Regeln
+  (Bleistift, Umrisse, Beschriftungslinien, Titel, Vergrößerung). Fehler: Schattieren, Luftblasen als Zellen.
+- `tierzelle-pflanzenzelle`: Zwiebelhaut und Mundschleimhaut nebeneinander, Vergleichsschema füllen (labelled-figure,
+  matching). Fehler: „Tierzellen haben keinen Kern", Zellwand = Zellmembran.
+- `organisationsebenen`: Treppe Zelle → Gewebe → Organ → Organsystem → Organismus an einem Beispiel ordnen (ordering+).
+  Fehler: Gewebe und Organ verwechseln, Organ ohne Gewebe.
+
+Scope: drin sind die 5 Bausteine 5-6; draußen: Zellkern-Zoom (#404), Stoffwechsel (#405), Bakterien/Viren (Inkrement 9-10).
+Größen: cm, mm, µm. Nur Deutsch. Keine Fotos von Menschen als Ganzes; Mundschleimhaut-Mikrofoto ist erlaubt (nur #410-414 verbieten Menschen-Fotos), auf Wunsch des Orchestrators bestätigen.
+
+#### Bilderliste (nur Metadaten von Commons geprüft; die Bilder selbst konnte ich wegen HTTP 429 noch **nicht ansehen**)
+
+| Seite | Bild (Commons-Datei) | Urheber | Lizenz | Passt weil |
+|---|---|---|---|---|
+| Mikroskop (K1) | Optical microscope nikon alphaphot.jpg (1200×1817) | GcG (jawp) | gemeinfrei | Foto eines Schulmikroskops; Teile beschriften (labelled-figure) |
+| Präparat (K1) | Onion Epidermis Cells W.M. 40x - 183.jpg und Geschwister (2560×1920) | loganrickert | CC BY 2.0 | echte Zwiebelhaut, 40×, OpenFlexure; Maßstab prüfen |
+| Präparat (K1) | Zwiebel 100x jod.jpg (640×480, zu klein) | Zituba | gemeinfrei | Zwiebelhaut mit Iod, 100×; nur als Ersatz |
+| Präparat/Vergleich (K1/K2) | Cells from a red onion epidermal peel.tif (998×698, unter 1200 px) | Adrian J. Hunter | CC BY-SA 3.0 | rote Zwiebel, Zellwand, Vakuole sichtbar |
+| Vergleich (K2) | Cheekcells stained.jpg (2048×1536) | Mulletsrokk | CC BY-SA 3.0 | Mundschleimhautzellen, Kern gut sichtbar |
+| Pflanzenzelle (K2) | Epidermal Cells of Plant Leaf..jpg (2048×1887) | Cltschirhart | CC BY-SA 3.0 | Epidermis eines Blatts, Zellwände |
+| Gewebe (K2) | Under the microscope Esophagus.jpg (2100×2219) | Photograper09 | CC BY-SA 4.0 | Gewebe-Foto (Epithel); Lernende sehen: viele Zellen ergeben Gewebe |
+| Organ (K2) | Leber Schaf.jpg (1703×1210) | Uwe Gille | CC BY-SA 3.0 | Organ als Foto; **eher nicht**: tierisches Organ ohne Schlachtbezug nur wenn der Orchestrator zustimmt |
+| Schema (K2) | Animal cell structure en.svg | LadyofHats | gemeinfrei | Vorlage nur zur Orientierung; Schemata zeichnet der Fable-Agent selbst |
+
+Lücken: Wasserpest (Elodea) mit Chloroplasten, beschriftetes Lichtmikroskop-Schema, Gewebe Pflanze (Blattquerschnitt),
+Kerze/Lebewesen-Fotos für Kennzeichen (Tiere, Pflanzen, Hefe). Commons und Wikipedia sperrten die Abfragen (HTTP 429);
+Suche muss ich später wiederholen. Zeichnungen (Zoom-Leiste, Zelle als Schema, Treppe, Mikroskop-Teile) beauftrage ich nach dem Plan beim Fable-Agenten.
+
 ## Explore
 
 <!--
@@ -87,13 +127,13 @@ Organsystem und Organismus. Ein Zoom mit Größenleiste zeigt immer, wo man gera
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
