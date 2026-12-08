@@ -62,8 +62,8 @@ Bild: Ein Lichtmikroskop von der Seite mit zehn Marken. 1 Okular oben, 2 Tubus, 
 ### Die Teile und ihre Aufgaben
 
 - **Okular und Tubus: eine Linse oben, darunter ein Rohr.** Du schaust hinein. Das Okular vergrößert 10-fach. *Warum so?* Eine Glaslinse ist in der Mitte dick und lenkt Licht so, dass Dinge größer aussehen, wie bei einer Lupe. Das Mikroskop hat zwei Linsen hintereinander und vergrößert darum stärker. Das Rohr hält den Abstand fest.
-- **Objektivrevolver mit drei Objektiven: kurz, mittel, lang.** Du schwenkst ein Objektiv ein: 4×, 10× oder 40×. *Warum so?* Ein schwaches Objektiv zeigt viel und hilft beim Finden. Ein starkes zeigt wenig, aber groß. Mit der drehbaren Scheibe wechselst du schnell.
-- **Objekttisch mit Klammern: eine flache Platte.** Hier liegt der Objektträger. *Warum so?* Die Klammern halten das Glas fest. Sonst wackelt das Bild schon bei kleiner Berührung.
+- **Objektivrevolver mit drei Objektiven: kurz, mittel, lang. Je länger das Objektiv, desto stärker.** Du schwenkst ein Objektiv ein: 4×, 10× oder 40×. *Warum so?* Ein schwaches Objektiv zeigt viel und hilft beim Finden. Ein starkes zeigt wenig, aber groß, wie wenn du mit der Nase dicht an ein Blatt gehst: viele Einzelheiten, aber nur ein kleines Stück. Es lässt auch weniger Licht durch und hat eine andere scharfe Stelle: Nach dem Wechsel stellst du neu scharf und öffnest die Blende weiter. Mit der drehbaren Scheibe wechselst du schnell.
+- **Objekttisch mit Klammern: eine flache Platte mit einem Loch in der Mitte.** Hier liegt der Objektträger. *Warum so?* Durch das Loch kommt das Licht von unten zum Präparat. Die Klammern halten das Glas fest. Sonst wackelt das Bild schon bei kleiner Berührung.
 - **Blende: ein Ring mit verstellbarer Öffnung unter dem Tisch.** Sie lässt viel oder wenig Licht durch. *Warum so?* Zellen sind fast durchsichtig. Zu viel Licht lässt sie verschwinden, zu wenig macht das Bild dunkel.
 - **Grobtrieb (großes Rad) und Feintrieb (kleines Rad).** Sie bewegen den Tisch nach oben oder unten, bis das Bild scharf ist. *Warum so?* Das große Rad bewegt in großen Schritten, das geht schnell. Das kleine Rad bewegt in winzigen Schritten und stellt genau scharf.
 - **Lampe im Fuß und Stativ als Säule.** Die Lampe leuchtet von unten durch das Präparat. Das Stativ trägt alles. *Warum so?* Das Licht geht durch das Präparat in dein Auge, darum muss ein Präparat dünn sein. Der schwere Fuß verhindert Wackeln.
@@ -75,11 +75,10 @@ Bild: Ein Lichtmikroskop von der Seite mit zehn Marken. 1 Okular oben, 2 Tubus, 
 ### Stelle selbst scharf
 
 Das Mikroskop vergrößert in zwei Schritten: Okular mal Objektiv. Mit Okular 10× und Objektiv 10× siehst du das
-Bild 10 · 10 = 100-fach vergrößert. Unten liegt ein Zwiebelhaut-Präparat. Du siehst einen runden Ausschnitt: das
-**Sichtfeld**. Die violetten Punkte sind die Zellkerne, die Steuerzentren der Zellen. Im echten Präparat sind
-Zellkerne ungefärbt kaum zu sehen und mit Iod gelb-braun. Beginne mit dem kleinsten Objektiv. Am echten Mikroskop
+Bild 10 · 10 = 100-fach vergrößert. Je stärker, desto kleiner der Ausschnitt: bei 100-fach siehst du 1,8 mm, bei 400-fach nur 0,45 mm. Unten liegt ein Zwiebelhaut-Präparat. Du siehst einen runden Ausschnitt: das
+**Sichtfeld**. Die violetten Punkte sind die Zellkerne, die Steuerzentren der Zellen. Beginne mit dem kleinsten Objektiv. Am echten Mikroskop
 stellst du erst mit dem Grobtrieb grob scharf und dann mit dem Feintrieb fein. Dabei schaust du ins Okular und
-drehst vom Präparat weg, nie darauf zu, sonst kann das Objektiv das Glas berühren. Hier im Modell gibt es nur den Feintrieb. Trage ein Mikroskop immer mit
+drehst den Tisch nach unten, vom Präparat weg, nie nach oben darauf zu, sonst stößt das Objektiv ans Glas. Hier im Modell gibt es nur den Feintrieb. Trage ein Mikroskop immer mit
 zwei Händen. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
 Zellen und auf den schwarzen Balken im Bild.
 

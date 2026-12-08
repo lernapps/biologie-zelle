@@ -49,7 +49,7 @@ Bild: Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter 
 
 Das ist ein **Frischpräparat**: ein Stück Zwiebelhaut, das du frisch auf einen **Objektträger** legst, eine kleine
 Glasplatte. Es ist so dünn, dass Licht hindurchgeht. Dann siehst du die **Zellen**, die kleinsten Bausteine der
-Pflanze. Die dunklen Linien sind ihre Zellwände, die dunklen Flecken die Zellkerne, die Steuerzentren der Zellen.
+Pflanze. Die dunklen Linien sind ihre Zellwände, die dunklen Flecken die Zellkerne, die Steuerzentren der Zellen. Was Zellwand, Zellkern und Zellplasma genau tun, erfährst du auf der nächsten Seite.
 Wie kommst du zu so einem Präparat?
 
 ### So stellst du das Präparat her
@@ -61,9 +61,9 @@ Wie kommst du zu so einem Präparat?
 5. Sauge überschüssiges Wasser am Rand mit Filterpapier ab.
 6. Schaue zuerst mit dem kleinsten Objektiv.
 
-**Warum so?** Das Häutchen ist hauchdünn, damit Licht hindurchgeht. Das Wasser hält die Zellen frisch. Das Deckglas
+**Warum so?** Das Häutchen ist hauchdünn, damit Licht hindurchgeht und nur eine Schicht Zellen im Bild liegt. Zellen brauchen Wasser: Trocknen sie aus, schrumpfen sie und sehen anders aus. Das Deckglas
 drückt das Wasser flach, damit das Bild überall scharf ist, und schützt das Objektiv vor Wasser. Du setzt es
-schräg an, damit die Luft entweichen kann. Sonst bleiben Luftblasen.
+schräg an, damit die Luft entweichen kann. Sonst bleiben Luftblasen. Sie sehen aus wie helle Kreise mit dunklem Rand.
 
 - **Frischpräparat**: Ein Präparat aus frischem, lebendem Material. Es liegt in Wasser auf dem Objektträger und wird nicht haltbar gemacht.
 
@@ -78,7 +78,7 @@ Eine biologische Zeichnung zeigt, was wichtig ist. Dafür gelten Regeln:
 - Zeichne mit einem spitzen Bleistift nur Umrisse, denn Ausmalen und Schraffur verdecken, was man erkennen soll.
 - Zeichne wenige, typische Zellen, denn so bleibt die Zeichnung klar.
 - Beschrifte mit geraden, waagerechten Linien, die sich nicht kreuzen, denn so ist klar, welches Wort zu welchem Teil gehört.
-- Schreibe darunter einen Titel und die Vergrößerung, denn so weiß jeder, was und wie groß es ist, zum Beispiel „Zwiebelhaut, 100-fach“.
+- Schreibe darunter einen Titel und die Vergrößerung, denn so weiß jeder, was und wie groß es ist, zum Beispiel „Zwiebelhaut, 100-fach“. Das Bild ist dann 100-mal so groß wie in Wirklichkeit. Eine Länge in der Zeichnung teilst du darum durch 100, dann hast du die echte Länge.
 
 ### Mach es selbst
 
@@ -89,11 +89,11 @@ Du brauchst eine Zwiebel, Pinzette, Objektträger, Deckglas, Wasser, Iod-Kaliumi
 Lehrkraft und mit Schutzbrille. Sie darf nicht an Haut, Augen oder in den Mund und macht Flecken. Gläser
 können brechen. Trage das Mikroskop mit zwei Händen. Wasche danach die Hände.
 
-Das Iod kommt so ans Präparat: Ein Tropfen am Deckglasrand, am anderen Rand saugt das Filterpapier ihn durch.
+Iod färbt den Zellkern gelb-braun. Er ist sonst fast durchsichtig und kaum zu sehen, darum färbt man ihn an. Das Iod kommt so ans Präparat: Ein Tropfen am Deckglasrand, am anderen Rand saugt das Filterpapier ihn durch, so musst du das Deckglas nicht abheben.
 Wer allergisch auf Iod ist, arbeitet mit Wasser.
 
 Plane den Versuch selbst. Schreibe auf: **Vermutung** (Was erwartest du?), **Variable** (Was änderst du?),
-**Kontrolle** (Womit vergleichst du?) und nach dem Versuch das **Ergebnis**.
+**Kontrolle** (Womit vergleichst du?) und nach dem Versuch das **Ergebnis**. Ändere nur eine Sache, sonst weißt du nicht, was gewirkt hat. Beispiel: Du vermutest, dass Salz Zellen schrumpfen lässt. Variable: mit oder ohne Salz im Wasser. Kontrolle: ein Präparat nur mit Wasser.
 
 ### Übung
 
@@ -142,14 +142,14 @@ Pflanze und Tier.
 
 ### Aufgabe ohne-deckglas
 
-- Aufgabe: Mia lässt das Deckglas weg und schwenkt das Objektiv 40× ein. Was kann passieren?
+- Aufgabe: Mia legt statt des hauchdünnen Häutchens ein dickes Stück Zwiebel unter das Mikroskop. Das Bild ist dunkel, und die Zellen liegen übereinander. Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Objektiv kann das Wasser berühren, und das Bild ist an den Rändern unscharf. – Das Deckglas schützt das Objektiv vor Wasser und macht die Fläche flach, so wird das Bild überall scharf.
-  - ✗ Nichts, denn das Deckglas macht die Zellen nur größer. – Vergrößern können nur die Linsen. Das Deckglas hält das Wasser flach und schützt.
-  - ✗ Das Licht geht nicht mehr durch, das Bild bleibt schwarz. – Wasser und Häutchen lassen Licht durch. Das Bild ist nur schlechter.
-- Lösung: Das Objektiv kann das Wasser berühren, und das Bild ist an den Rändern unscharf.
-- Erklärung: Ein Deckglas hält das Wasser flach und schützt das Objektiv.
+  - ✓ Das Licht kommt von unten und muss durch das Stück hindurch. Durch ein dickes Stück geht kaum Licht, und mehrere Schichten liegen im Bild übereinander. – Ein Präparat muss dünn sein, sonst kommt kein Licht durch und die Schichten verdecken sich.
+  - ✗ Das dicke Stück vergrößert die Zellen zu stark, darum wird das Bild dunkel. – Vergrößern können nur die Linsen. Das Bild ist dunkel, weil zu wenig Licht durchkommt.
+  - ✗ Die Blende ist zu weit offen, die Zellen verschwinden im Licht. – Mit zu viel Licht ist das Bild hell, nicht dunkel. Hier ist das Stück zu dick.
+- Lösung: Das Licht kommt von unten und muss durch das Stück hindurch. Durch ein dickes Stück geht kaum Licht, und mehrere Schichten liegen im Bild übereinander.
+- Erklärung: Die Lampe leuchtet von unten, darum muss ein Präparat dünn sein.
 - Link: [../?via=tutor#ohne-deckglas](../?via=tutor#ohne-deckglas)
 
 ### Aufgabe versuch-planen

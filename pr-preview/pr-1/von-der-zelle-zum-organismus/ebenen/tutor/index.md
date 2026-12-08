@@ -56,30 +56,30 @@ Bild: Schema einer Pflanzenzelle mit brauner Zellwand, großer blauer Vakuole, v
 Bild: Viele gleiche grüne Pflanzenzellen liegen dicht nebeneinander in Reihen. Bildunterschrift: Ebene 2: Viele gleiche Zellen mit derselben Aufgabe bilden ein Gewebe.
 
 Warum bilden Zellen Gewebe? Viele gleiche Zellen schaffen eine Aufgabe besser als eine einzelne, wie viele
-Hände beim Tragen. Muskelzellen sind zum Beispiel lang und können sich zusammenziehen. Viele davon nebeneinander
-ziehen stark. Hautzellen liegen dicht und schützen. Blattzellen haben viele Chloroplasten und bilden Zucker.
-Jeder Bau passt zur Aufgabe.
+Hände beim Tragen. Muskelzellen sind zum Beispiel lang, können sich zusammenziehen und sind fest miteinander verbunden. Viele davon nebeneinander
+ziehen stark. Das Herz ist so ein Muskel: Es pumpt das Blut durch den Körper. Hautzellen liegen dicht an dicht, denn sonst kämen Schmutz und Keime durch Lücken. Blattzellen haben viele Chloroplasten und bilden Zucker.
+Jeder Bau passt zur Aufgabe. Auch eine Wurzel ist ein Organ: Sie hält die Pflanze fest und nimmt Wasser aus dem Boden auf.
 
 - **Ebene**: Eine Stufe im Aufbau eines Lebewesens, von der Zelle bis zum ganzen Lebewesen.
 
-- **Gewebe**: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel Blattgewebe oder die Haut eines Blatts.
+- **Gewebe**: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel das Blattgewebe oder das Deckgewebe eines Blatts.
 
 Bild: Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern. Bildunterschrift: Ebene 3: Ein Blatt besteht aus mehreren Geweben. Es ist ein Organ.
 
-- **Organ**: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten Haut, Blattgrün-Gewebe und Leitungsbahnen zusammen.
+- **Organ**: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten drei Gewebe zusammen: Die Haut schützt vor Austrocknen. Im Blattgrün-Gewebe liegen die Chloroplasten, hier entsteht der Zucker. Die Leitungsbahnen, die Adern des Blatts, bringen Wasser hin und Zucker weg. Das Blatt ist flach und dünn, damit viel Licht auftrifft.
 
-Bild: Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze. Bildunterschrift: Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es ist ein Organsystem.
+Bild: Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze. Bildunterschrift: Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es trägt die Blätter ins Licht. Es ist ein Organsystem.
 
 - **Organsystem**: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung. Der Mund zerkleinert, der Magen mischt, der Darm nimmt Nährstoffe auf. Keines schafft das allein.
 
-Bild: Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber. Bildunterschrift: Ebene 5: Wurzelsystem und Sprosssystem arbeiten zusammen. Die ganze Pflanze ist ein Organismus.
+Bild: Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber. Bildunterschrift: Ebene 5: Das Wurzelsystem hält die Pflanze fest und nimmt Wasser auf, das Sprosssystem bringt Blätter ins Licht. Beide arbeiten zusammen. Die ganze Pflanze ist ein Organismus.
 
 - **Organismus**: Ein ganzes Lebewesen, in dem alle Teile zusammenarbeiten.
 
 ### Dieselben Ebenen beim Menschen
 
 Beim Menschen ist es genauso. Muskelzellen bilden Muskelgewebe. Der Magen ist ein Organ aus mehreren Geweben.
-Magen, Speiseröhre, Darm, Leber und andere Organe bilden zusammen das Verdauungssystem. Alle Organsysteme
+Die Speiseröhre ist ein Schlauch, der den Bissen zum Magen bringt. Der Magen mischt die Nahrung. Der Darm liegt in vielen Schlingen, damit er lang genug ist, um Nährstoffe aufzunehmen. Mit der Leber und anderen Organen bilden sie das Verdauungssystem. Alle Organsysteme
 zusammen ergeben den ganzen Menschen.
 
 Bild: Umriss eines Menschen von vorn. Darin liegen die Verdauungsorgane: Speiseröhre von oben bis zum Magen, rechts im Bild der Magen, darunter der Darm in Schlingen. Marken: 1 Speiseröhre, 2 Magen, 3 Darm. Bildunterschrift: Das Verdauungssystem im Körper. Der Magen ist ein Organ. Beschriftungen: 1 Speiseröhre, 2 Magen, 3 Darm
@@ -105,16 +105,16 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 
 - Aufgabe: Ein Regenwurm kam auf dieser Seite nicht vor. Ordne seine Teile von der kleinsten zur größten Ebene.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Eine Zelle der Regenwurm-Haut, 2. Das Hautgewebe des Regenwurms, 3. Der Darm des Regenwurms, 4. Der Verdauungsapparat des Regenwurms aus Mund, Darm und After, 5. Der ganze Regenwurm
-- Erklärung: Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungsapparat als Organsystem, alle Organsysteme den ganzen Regenwurm.
+- Lösung: 1. Eine Zelle der Regenwurm-Haut, 2. Das Deckgewebe des Regenwurms, 3. Der Darm des Regenwurms, 4. Der Verdauungssystem des Regenwurms aus Mund, Darm und After, 5. Der ganze Regenwurm
+- Erklärung: Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungssystem als Organsystem, alle Organsysteme den ganzen Regenwurm.
 - Link: [../?via=tutor#ebenen-ordnen](../?via=tutor#ebenen-ordnen)
 
 ### Aufgabe beispiele-ebenen
 
 - Aufgabe: Welcher Ebene gehört jedes Beispiel an?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ein Wurzelhaar der Kresse – Zelle; Das Blut – Gewebe; Die Haut – Organ; Das Nervensystem – Organsystem; Eine Kressepflanze – Organismus
-- Erklärung: Ein Wurzelhaar ist eine einzige Zelle. Blut ist ein flüssiges Gewebe, die Haut ein Organ.
+- Lösung: Ein Wurzelhaar der Kresse – Zelle; Das Muskelgewebe im Herzen – Gewebe; Die Haut – Organ; Das Verdauungssystem – Organsystem; Eine Kressepflanze – Organismus
+- Erklärung: Ein Wurzelhaar ist eine einzige Zelle. Das Muskelgewebe besteht aus gleichen Zellen, die Haut aus mehreren Geweben.
 - Link: [../?via=tutor#beispiele-ebenen](../?via=tutor#beispiele-ebenen)
 
 ### Aufgabe moehre
@@ -136,7 +136,7 @@ Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Viele solche Zellen als Gewebe ziehen gemeinsam stark und pumpen das Blut durch den Körper. – Gleicher Bau, gleiche Aufgabe: Zusammen sind die Zellen stark genug.
   - ✗ Jede Zelle pumpt für sich allein, die Verbindung zu den anderen ist unwichtig. – Erst die feste Verbindung lässt viele Zellen gemeinsam ziehen.
-  - ✗ Die langen Zellen speichern Zucker, das Herz ist darum ein Vorratsgewebe. – Lang und zusammenziehbar passt zur Bewegung, nicht zum Speichern.
+  - ✗ Die Zellen liegen locker und weit auseinander, das Herz ist darum ein Speicher. – Fest verbunden und zusammenziehbar passt zum gemeinsamen Pumpen, nicht zum Speichern.
 - Lösung: Viele solche Zellen als Gewebe ziehen gemeinsam stark und pumpen das Blut durch den Körper.
 - Erklärung: Der Bau der Zellen passt zur Aufgabe des Gewebes und des Organs.
 - Link: [../?via=tutor#herzmuskel](../?via=tutor#herzmuskel)

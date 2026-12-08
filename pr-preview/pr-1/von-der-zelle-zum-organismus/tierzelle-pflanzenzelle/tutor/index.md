@@ -51,11 +51,11 @@ Bild: Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter 
 
 Oben siehst du Zellen einer Pflanze, der Zwiebel, wie in deinem Präparat. Darunter siehst du Zellen aus der
 Mundschleimhaut eines Menschen, also tierische Zellen. Auch der Mensch gehört zu den Tieren. Was sieht gleich
-aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte in den Zellen.
+aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte in den Zellen. Zwiebelzellen sind eckig und liegen dicht wie Ziegel, denn sie haben eine feste Zellwand. Mundschleimhautzellen sind flach und rund, denn ihnen fehlt die Zellwand. Sie schützen die Mundhöhle.
 
 ### Tierzelle und Pflanzenzelle im Vergleich
 
-Bild: Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern. Bildunterschrift: Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen. Beschriftungen: 1 Zellmembran, 2 Zellplasma, 3 Zellkern
+Bild: Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern. Bildunterschrift: Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Sie holen aus Zucker Energie für die Zelle, wie ein Kraftwerk, das Strom liefert. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen. Beschriftungen: 1 Zellmembran, 2 Zellplasma, 3 Zellkern
 
 Bild: Zeichnung einer Tierzelle: ein Oval mit gelbem Zellplasma, einem großen violetten Zellkern, dünner Zellmembran außen und einigen grauen Körperchen. Bildunterschrift: Zeichnung einer Tierzelle: Zellmembran, Zellplasma und Zellkern, aber keine Zellwand.
 
@@ -67,9 +67,9 @@ Bild: Zeichnung einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, g
 
 - **Zellplasma**: Die zähe Flüssigkeit in der Zelle. In ihr liegen Zellkern und andere Teile.
 
-- **Zellkern**: Das Steuerzentrum der Zelle. Er enthält die Erbinformation, also die Bauanleitung für das Lebewesen.
+- **Zellkern**: Das Steuerzentrum der Zelle. Er enthält die Bauanleitung für das Lebewesen (die Erbinformation).
 
-- **Zellwand**: Eine feste Hülle um die Zellmembran. Pflanzenzellen haben sie, Tierzellen nicht. Auch Pilze und Bakterien haben eine Zellwand. Sie gibt der Zelle ihre Form.
+- **Zellwand**: Eine feste Hülle um die Zellmembran. Pflanzenzellen haben sie, Tierzellen nicht. Sie gibt der Zelle ihre Form.
 
 Welche Teile haben Tierzelle und Pflanzenzelle?:
 - Teil | Tierzelle | Pflanzenzelle
@@ -80,18 +80,18 @@ Welche Teile haben Tierzelle und Pflanzenzelle?:
 - große Vakuole | nein | ja
 - Chloroplasten | nein | ja, in grünen Teilen
 
-### Nur in Pflanzenzellen
+### Die Teile der Zelle und ihre Aufgaben
 
 - **Zellmembran: eine hauchdünne Haut um die Zelle.** Sie lässt Nährstoffe hinein und Abfall hinaus. *Warum so?* Die Zelle braucht Nachschub, aber nicht alles darf hinein. Eine dünne Haut mit kleinen Durchlässen wählt aus.
 - **Zellplasma: eine zähe, wässrige Masse.** Hier laufen viele Vorgänge der Zelle ab. Die Teile liegen darin. *Warum so?* Wasser erlaubt, dass Stoffe sich treffen. Die Teile bleiben an ihrem Platz, weil die Masse zäh ist.
-- **Zellkern: eine Kugel mit eigener Hülle.** Er steuert die Zelle und trägt die Erbinformation. *Warum so?* Die Zelle braucht eine Bauanleitung. Die Hülle schützt sie wie eine Mappe im Schrank.
+- **Zellkern: eine Kugel mit eigener Hülle.** Er steuert die Zelle: In ihm liegt die Bauanleitung, nach der die Zelle ihre Teile baut. *Warum so?* Die Zelle braucht eine Zentrale, die weiß, was zu bauen ist. Die Hülle schützt sie wie eine Mappe im Schrank (der Vergleich passt nur zur Hülle).
 - **Zellwand: eine feste Schicht außen, nur bei Pflanzen.** Sie stützt die Zelle und gibt ihr die Form. *Warum so?* Pflanzen haben kein Skelett. Die festen Wände vieler Zellen halten Stängel und Blätter aufrecht.
-- **Vakuole: ein großer Raum voller Wasser.** Sie speichert Wasser und drückt die Zelle prall gegen die Zellwand. *Warum so?* Der Wasserdruck macht die Zelle steif, wie bei einem prall gefüllten Ballon. Fehlt Wasser, welkt die Pflanze.
-- **Chloroplast: ein grünes Körperchen, nur in grünen Teilen.** Er fängt Licht ein und bildet Traubenzucker. *Warum so?* Der grüne Farbstoff fängt Licht auf. Darum liegen Chloroplasten in Blättern, die im Licht stehen, aber nicht in Wurzeln im Dunkeln.
+- **Vakuole: ein großer Raum voller Wasser.** Sie speichert Wasser und drückt die Zelle prall gegen die Zellwand. *Warum so?* Der Wasserdruck macht die Zelle steif, wie bei einem prall gefüllten Ballon. Anders als der Ballon dehnt sich die Zelle nicht weiter, denn die feste Zellwand hält sie in Form. Fehlt Wasser, welkt die Pflanze.
+- **Chloroplast: ein grünes Körperchen, nur in grünen Teilen.** Er fängt Licht ein und bildet Traubenzucker. *Warum so?* Der grüne Farbstoff fängt Licht auf. Chloroplasten braucht nur, wer Licht bekommt. Darum sitzen sie in Blättern und nicht in Wurzeln im Dunkeln. Bekäme die Zwiebelhaut Licht, würden sich Chloroplasten bilden, wie bei einer Kartoffel am Fenster.
 
-- **Vakuole**: Ein Raum in der Zelle, gefüllt mit Zellsaft. In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
+- **Vakuole**: Ein Raum in der Zelle, gefüllt mit Wasser und gelösten Stoffen (Zellsaft). In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
 
-- **Chloroplast**: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht aus Wasser und Kohlenstoffdioxid Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
+- **Chloroplast**: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht aus Wasser und Kohlenstoffdioxid (einem Gas in der Luft) Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
 
 - **Fotosynthese**: So nennt man das Zuckerbilden mit Licht. Pflanzen bilden aus Wasser und Kohlenstoffdioxid Traubenzucker und Sauerstoff.
 
@@ -132,9 +132,9 @@ werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Diese Zellen sind Tierzellen, deshalb haben sie gar keinen Kern. – Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen.
-  - ✓ Der Kern liegt dort wahrscheinlich in einer anderen Ebene und ist nicht scharf zu sehen. – Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild.
+  - ✓ Der Kern liegt dort wahrscheinlich in einer anderen Schicht des Präparats und ist nicht scharf zu sehen. – Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild.
   - ✗ Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben. – Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle.
-- Lösung: Der Kern liegt dort wahrscheinlich in einer anderen Ebene und ist nicht scharf zu sehen.
+- Lösung: Der Kern liegt dort wahrscheinlich in einer anderen Schicht des Präparats und ist nicht scharf zu sehen.
 - Erklärung: Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen.
 - Link: [../?via=tutor#tom-kern](../?via=tutor#tom-kern)
 
