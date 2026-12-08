@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -35,6 +35,12 @@ Organsystem und Organismus. Ein Zoom mit Größenleiste zeigt immer, wo man gera
   Kann: Texte, Bilder, Tabellen, 6 Fragetypen, Komponenten, Glossar. Kann nicht: Zeitgeber, Spiel, eigene Farben.
   `interactive` passt nicht, weil die Seiten erklären.
 - Die Welle baut nur Stufe 5-6 (Regeln Abschnitt 1).
+- Kennzeichen des Lebendigen (Orchestrator, gilt für das ganze Epic): Bewegung, Reizbarkeit, Stoffwechsel, Wachstum und
+  Entwicklung, Fortpflanzung, Aufbau aus Zellen. „Reizbarkeit" mit Erklärung („reagiert auf Reize wie Licht oder
+  Berührung"). Regel: Ein Lebewesen zeigt alle Kennzeichen, wenigstens in einem Abschnitt seines Lebens.
+- Zoom-Leiste nur auf Seiten mit Größenbezug: mikroskop, praeparat, tierzelle-pflanzenzelle, ebenen; nicht auf kennzeichen.
+- Musterseite ist `mikroskop` (nicht `kennzeichen`): sie trägt Zoom-Leiste und MikroskopZoom. Name, Farben, Stufen der Leiste
+  mit der Musterseite melden.
 
 ## Notes
 
@@ -176,8 +182,9 @@ Suche muss ich später wiederholen. Zeichnungen (Zoom-Leiste, Zelle als Schema, 
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zum Plan. Kennzeichen: Bewegung, Reizbarkeit, Stoffwechsel, Wachstum und Entwicklung, Fortpflanzung, Aufbau aus Zellen. Zoom-Leiste nur auf mikroskop, praeparat, tierzelle-pflanzenzelle, ebenen. Musterseite mikroskop statt kennzeichen; Name, Farben, Stufen der Leiste mit der Musterseite melden.
 
 ### Content method
 
@@ -226,7 +233,7 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -238,7 +245,8 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite K1 'kennzeichen' (Ist eine Kerze lebendig?): Fable-Agent zeichnet Zoom-Größenleiste (cm-mm-µm) und Kerze; Seite mit Einstieg (Dinge zuordnen), Kennzeichen, Pflichtübung mit Rückmeldung je Fehler; data/dinge.yaml; Glossar; Lernenden-Prüfung
-<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
+- [ ] Musterseite K1 'mikroskop' (ersetzt 'kennzeichen' als Muster, Entscheidung Orchestrator): Fable-Agent zeichnet Zoom-Größenleiste (cm|mm|µm) und Mikroskop-Schema; Foto Mikroskop mit labelled-figure + matching; Komponente MikroskopZoom mit Test und nojs; Pflichtübung mit Rückmeldung je Fehler; Glossar; Lernenden-Prüfung; Name, Farben, Stufen der Leiste melden
+<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
