@@ -52,28 +52,14 @@ blocks:
     id: teile
     title: Die Teile und ihre Aufgaben
     blocks:
-      - type: table
-        caption: Teile des Mikroskops, ihre Aufgaben und warum sie so gebaut sind
-        header: [Teil und Bau, Aufgabe, Warum so gebaut?]
-        rows:
-          - - "Okular und Tubus: eine Linse oben, darunter ein Rohr"
-            - "Du schaust hinein. Das Okular vergrößert 10-fach."
-            - "Eine Glaslinse ist in der Mitte dick und lenkt Licht so, dass Dinge größer aussehen, wie bei einer Lupe. Das Mikroskop hat zwei Linsen hintereinander und vergrößert darum stärker. Das Rohr hält den Abstand fest."
-          - - "Objektivrevolver mit drei Objektiven: kurz, mittel, lang"
-            - "Du schwenkst ein Objektiv ein: 4×, 10× oder 40×."
-            - "Ein schwaches Objektiv zeigt viel und hilft beim Finden. Ein starkes zeigt wenig, aber groß. Mit der drehbaren Scheibe wechselst du schnell."
-          - - "Objekttisch mit Klammern: eine flache Platte"
-            - "Hier liegt der Objektträger."
-            - "Die Klammern halten das Glas fest. Sonst wackelt das Bild schon bei kleiner Berührung."
-          - - "Blende: ein Ring mit verstellbarer Öffnung unter dem Tisch"
-            - "Sie lässt viel oder wenig Licht durch."
-            - "Zellen sind fast durchsichtig. Zu viel Licht lässt sie verschwinden, zu wenig macht das Bild dunkel."
-          - - "Grobtrieb (großes Rad) und Feintrieb (kleines Rad)"
-            - "Sie bewegen den Tisch nach oben oder unten, bis das Bild scharf ist."
-            - "Das große Rad bewegt in großen Schritten, das geht schnell. Das kleine Rad bewegt in winzigen Schritten und stellt genau scharf."
-          - - "Lampe im Fuß und Stativ als Säule"
-            - "Die Lampe leuchtet von unten durch das Präparat. Das Stativ trägt alles."
-            - "Das Licht geht durch das Präparat in dein Auge, darum muss ein Präparat dünn sein. Der schwere Fuß verhindert Wackeln."
+      - type: text
+        text: |
+          - **Okular und Tubus: eine Linse oben, darunter ein Rohr.** Du schaust hinein. Das Okular vergrößert 10-fach. *Warum so?* Eine Glaslinse ist in der Mitte dick und lenkt Licht so, dass Dinge größer aussehen, wie bei einer Lupe. Das Mikroskop hat zwei Linsen hintereinander und vergrößert darum stärker. Das Rohr hält den Abstand fest.
+          - **Objektivrevolver mit drei Objektiven: kurz, mittel, lang.** Du schwenkst ein Objektiv ein: 4×, 10× oder 40×. *Warum so?* Ein schwaches Objektiv zeigt viel und hilft beim Finden. Ein starkes zeigt wenig, aber groß. Mit der drehbaren Scheibe wechselst du schnell.
+          - **Objekttisch mit Klammern: eine flache Platte.** Hier liegt der Objektträger. *Warum so?* Die Klammern halten das Glas fest. Sonst wackelt das Bild schon bei kleiner Berührung.
+          - **Blende: ein Ring mit verstellbarer Öffnung unter dem Tisch.** Sie lässt viel oder wenig Licht durch. *Warum so?* Zellen sind fast durchsichtig. Zu viel Licht lässt sie verschwinden, zu wenig macht das Bild dunkel.
+          - **Grobtrieb (großes Rad) und Feintrieb (kleines Rad).** Sie bewegen den Tisch nach oben oder unten, bis das Bild scharf ist. *Warum so?* Das große Rad bewegt in großen Schritten, das geht schnell. Das kleine Rad bewegt in winzigen Schritten und stellt genau scharf.
+          - **Lampe im Fuß und Stativ als Säule.** Die Lampe leuchtet von unten durch das Präparat. Das Stativ trägt alles. *Warum so?* Das Licht geht durch das Präparat in dein Auge, darum muss ein Präparat dünn sein. Der schwere Fuß verhindert Wackeln.
       - type: definition
         term: Objektträger
         explanation: Eine kleine, flache Glasplatte. Das Präparat liegt darauf.

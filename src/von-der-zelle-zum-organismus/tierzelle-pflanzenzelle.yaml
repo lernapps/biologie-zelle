@@ -111,28 +111,14 @@ blocks:
     id: pflanzenteile
     title: Nur in Pflanzenzellen
     blocks:
-      - type: table
-        caption: Teile der Zelle, ihre Aufgaben und warum sie so gebaut sind
-        header: [Teil und Bau, Aufgabe, Warum so gebaut?]
-        rows:
-          - - "Zellmembran: eine hauchdünne Haut um die Zelle"
-            - "Sie lässt Nährstoffe hinein und Abfall hinaus."
-            - "Die Zelle braucht Nachschub, aber nicht alles darf hinein. Eine dünne Haut mit kleinen Durchlässen wählt aus."
-          - - "Zellplasma: eine zähe, wässrige Masse"
-            - "Hier laufen viele Vorgänge der Zelle ab. Die Teile liegen darin."
-            - "Wasser erlaubt, dass Stoffe sich treffen. Die Teile bleiben an ihrem Platz, weil die Masse zäh ist."
-          - - "Zellkern: eine Kugel mit eigener Hülle"
-            - "Er steuert die Zelle und trägt die Erbinformation."
-            - "Die Zelle braucht eine Bauanleitung. Die Hülle schützt sie wie eine Mappe im Schrank."
-          - - "Zellwand: eine feste Schicht außen, nur bei Pflanzen"
-            - "Sie stützt die Zelle und gibt ihr die Form."
-            - "Pflanzen haben kein Skelett. Die festen Wände vieler Zellen halten Stängel und Blätter aufrecht."
-          - - "Vakuole: ein großer Raum voller Wasser"
-            - "Sie speichert Wasser und drückt die Zelle prall gegen die Zellwand."
-            - "Der Wasserdruck macht die Zelle steif, wie bei einem prall gefüllten Ballon. Fehlt Wasser, welkt die Pflanze."
-          - - "Chloroplast: ein grünes Körperchen, nur in grünen Teilen"
-            - "Er fängt Licht ein und bildet Traubenzucker."
-            - "Der grüne Farbstoff fängt Licht auf. Darum liegen Chloroplasten in Blättern, die im Licht stehen, aber nicht in Wurzeln im Dunkeln."
+      - type: text
+        text: |
+          - **Zellmembran: eine hauchdünne Haut um die Zelle.** Sie lässt Nährstoffe hinein und Abfall hinaus. *Warum so?* Die Zelle braucht Nachschub, aber nicht alles darf hinein. Eine dünne Haut mit kleinen Durchlässen wählt aus.
+          - **Zellplasma: eine zähe, wässrige Masse.** Hier laufen viele Vorgänge der Zelle ab. Die Teile liegen darin. *Warum so?* Wasser erlaubt, dass Stoffe sich treffen. Die Teile bleiben an ihrem Platz, weil die Masse zäh ist.
+          - **Zellkern: eine Kugel mit eigener Hülle.** Er steuert die Zelle und trägt die Erbinformation. *Warum so?* Die Zelle braucht eine Bauanleitung. Die Hülle schützt sie wie eine Mappe im Schrank.
+          - **Zellwand: eine feste Schicht außen, nur bei Pflanzen.** Sie stützt die Zelle und gibt ihr die Form. *Warum so?* Pflanzen haben kein Skelett. Die festen Wände vieler Zellen halten Stängel und Blätter aufrecht.
+          - **Vakuole: ein großer Raum voller Wasser.** Sie speichert Wasser und drückt die Zelle prall gegen die Zellwand. *Warum so?* Der Wasserdruck macht die Zelle steif, wie bei einem prall gefüllten Ballon. Fehlt Wasser, welkt die Pflanze.
+          - **Chloroplast: ein grünes Körperchen, nur in grünen Teilen.** Er fängt Licht ein und bildet Traubenzucker. *Warum so?* Der grüne Farbstoff fängt Licht auf. Darum liegen Chloroplasten in Blättern, die im Licht stehen, aber nicht in Wurzeln im Dunkeln.
       - type: definition
         term: Vakuole
         explanation: Ein Raum in der Zelle, gefüllt mit Zellsaft. In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
