@@ -9,31 +9,33 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein Haar ist etwa 0,1 mm dick. Das ist ungefähr das Kleinste, das du mit bloßen Augen siehst. Lebewesen bestehen
-          aus **Zellen**, den kleinsten Bausteinen. Eine Zelle ist oft nur 0,01 mm bis 0,1 mm groß. Für 0,01 mm sagt man
-          auch 10 µm (Mikrometer). 1 mm sind 1000 µm. Zellen siehst du nur mit einem **Mikroskop**.
+          Ein Haar ist etwa 0,1 mm dick. Dinge, die kleiner sind, erkennst du mit bloßen Augen kaum noch einzeln. Lebewesen
+          bestehen aus **Zellen**, den kleinsten Bausteinen. Viele Zellen sind nur 0,01 mm bis 0,1 mm groß. Für 0,01 mm sagt
+          man auch 10 µm (Mikrometer). 1 mm sind 1000 µm. Solche Zellen siehst du nur mit einem **Mikroskop**.
       - type: figure
         image: images/zoom-leiste-mm.svg
         alt: "Eine Größenleiste mit vier Abschnitten nebeneinander: Zentimeter (orange), Millimeter (blau, hervorgehoben, mit Zeiger darüber), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
-        caption: "Die Größenleiste. Sie zeigt, in welcher Größe du gerade schaust: cm (orange), mm (blau), µm (violett). Der Zeiger steht auf der aktuellen Größe, hier auf mm. Das grüne Kästchen kommt später dazu."
+        caption: "Die Größenleiste. Sie zeigt, in welcher Größe du gerade schaust: cm (orange), mm (blau), µm (violett, ein Tausendstel Millimeter). Der Zeiger steht auf der aktuellen Größe, hier auf mm. Das grüne Kästchen kommt später dazu."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: labelled-figure
         image: images/mikroskop-schema.svg
-        alt: "Ein Lichtmikroskop von der Seite mit acht Marken. 1 Okular oben, 2 Objektiv unter dem Tubus, 3 Objekttisch mit dem Objektträger, 4 Blende unter dem Tisch, 5 Grobtrieb, das große Rad, 6 Feintrieb, das kleine Rad, 7 Stativ als Säule hinten, 8 Lampe unten im Fuß."
+        alt: "Ein Lichtmikroskop von der Seite mit zehn Marken. 1 Okular oben, 2 Tubus, 3 Objektivrevolver mit drei Objektiven, 4 das eingeschwenkte Objektiv, 5 Objekttisch mit dem Objektträger, 6 Blende unter dem Tisch, 7 Grobtrieb, das große Rad, 8 Feintrieb, das kleine Rad, 9 Stativ als Säule hinten, 10 Lampe unten im Fuß."
         caption: Ein Lichtmikroskop von der Seite.
         legend: true
         labels:
           - { marker: "1", x: 42.5, y: 7.5, text: Okular }
-          - { marker: "2", x: 42.5, y: 40.4, text: Objektiv }
-          - { marker: "3", x: 38.8, y: 54.8, text: Objekttisch }
-          - { marker: "4", x: 42.5, y: 62, text: Blende }
-          - { marker: "5", x: 71, y: 64.3, text: Grobtrieb (großes Rad) }
-          - { marker: "6", x: 71, y: 76.4, text: Feintrieb (kleines Rad) }
-          - { marker: "7", x: 71, y: 42.9, text: Stativ }
-          - { marker: "8", x: 42.5, y: 84.1, text: Lampe }
+          - { marker: "2", x: 42.5, y: 21.1, text: Tubus }
+          - { marker: "3", x: 42.5, y: 32.7, text: Objektivrevolver }
+          - { marker: "4", x: 42.5, y: 40.4, text: Objektiv }
+          - { marker: "5", x: 38.8, y: 54.8, text: Objekttisch }
+          - { marker: "6", x: 42.5, y: 62, text: Blende }
+          - { marker: "7", x: 71, y: 64.3, text: Grobtrieb (großes Rad) }
+          - { marker: "8", x: 71, y: 76.4, text: Feintrieb (kleines Rad) }
+          - { marker: "9", x: 71, y: 42.9, text: Stativ }
+          - { marker: "10", x: 42.5, y: 84.1, text: Lampe }
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Mikroskop
         explanation: Ein Gerät, das sehr kleine Dinge stark vergrößert zeigt.
@@ -53,6 +55,10 @@ blocks:
         rows:
           - - "Okular"
             - "Hier schaust du hinein. Es vergrößert 10-fach."
+          - - "Tubus"
+            - "Das Rohr zwischen Okular und Objektiv."
+          - - "Objektivrevolver"
+            - "Die drehbare Scheibe mit den Objektiven. Du schwenkst ein Objektiv ein."
           - - "Objektiv"
             - "Es sitzt über dem Präparat. Es gibt Objektive mit 4×, 10× und 40×."
           - - "Objekttisch"
@@ -81,8 +87,9 @@ blocks:
         text: |
           Das Mikroskop vergrößert in zwei Schritten: Okular mal Objektiv. Mit Okular 10× und Objektiv 10× siehst du das
           Bild 10 · 10 = 100-fach vergrößert. Unten liegt ein Zwiebelhaut-Präparat. Du siehst einen runden Ausschnitt: das
-          **Sichtfeld**. Die violetten Punkte sind die Zellkerne der Zellen. Beginne mit dem kleinsten Objektiv und drehe
-          am Feintrieb, bis das Bild scharf ist. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
+          **Sichtfeld**. Die violetten Punkte sind die Zellkerne, die Steuerzentren der Zellen. Im echten Präparat sind
+          Zellkerne ungefärbt kaum zu sehen und mit Iod gelb-braun. Beginne mit dem kleinsten Objektiv und drehe am
+          Feintrieb, bis das Bild scharf ist. Trage ein Mikroskop immer mit zwei Händen. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
           Zellen und auf den schwarzen Balken im Bild.
       - type: vue-component
         component: MikroskopZoom
@@ -129,7 +136,7 @@ blocks:
               - { marker: "7", x: 71, y: 42.9, text: Stativ }
               - { marker: "8", x: 42.5, y: 84.1, text: Lampe }
             source: eigene Zeichnung
-            licence: CC-BY-SA-4.0
+            licence: "CC-BY-SA-4.0, Oliver Jägle"
         explanation: "Du schaust durch das Okular. Das Objektiv sitzt über dem Präparat. Das große Rad ist der Grobtrieb, das kleine der Feintrieb."
       - type: single-choice
         id: ausschnitt-40x
@@ -137,50 +144,63 @@ blocks:
         options:
           - text: Einen kleineren Ausschnitt, in dem die Zellen größer aussehen
             correct: true
-            info: "Das starke Objektiv vergrößert mehr. Darum passt weniger vom Präparat ins Sichtfeld, und jede Zelle sieht größer aus."
+            info: "Das starke Objektiv vergrößert mehr. Darum passt weniger ins Sichtfeld."
           - text: Einen größeren Ausschnitt mit mehr Zellen
             correct: false
-            info: "Das wäre bei einem schwächeren Objektiv so. Beim Wechsel zu 40× wird das Sichtfeld kleiner, du siehst weniger Zellen."
+            info: "Stärker vergrößern heißt nicht, mehr zu sehen."
           - text: Denselben Ausschnitt, nur heller
             correct: false
-            info: "Die Helligkeit regelt die Blende. Das Objektiv ändert die Vergrößerung und damit, wie viel du siehst."
-        explanation: "Je stärker das Objektiv, desto kleiner der Ausschnitt und desto größer die einzelnen Zellen."
+            info: "Die Helligkeit regeln Blende und Lampe."
+        explanation: "Je stärker das Objektiv, desto kleiner der Ausschnitt."
+      - type: single-choice
+        id: zu-dunkel
+        text: "Das Bild ist scharf, aber so dunkel, dass du kaum Zellen erkennst. Welches Teil stellst du als Erstes nach?"
+        options:
+          - text: Die Blende
+            correct: true
+            info: "Die Blende regelt das Licht durch das Präparat."
+          - text: Den Feintrieb
+            correct: false
+            info: "Das Bild ist schon scharf, nur dunkel."
+          - text: Den Objektivrevolver
+            correct: false
+            info: "Damit wechselst du das Objektiv, nicht die Helligkeit."
+        explanation: "Für die Helligkeit sind Blende und Lampe zuständig."
       - type: single-choice
         id: nichts-erkennbar
         text: "Du hast Objektiv 40× eingeschwenkt und siehst nur ein helles, unscharfes Feld. Was machst du?"
         options:
-          - text: Ich schwenke das kleinste Objektiv ein und stelle dort neu scharf.
+          - text: Ich schwenke das kleinste Objektiv ein, finde das Präparat und stelle dort neu scharf.
             correct: true
-            info: "Mit dem kleinsten Objektiv siehst du den größten Ausschnitt und findest das Präparat wieder. Danach schaltest du Schritt für Schritt zu stärkeren Objektiven."
+            info: "Mit dem kleinsten Objektiv findest du das Präparat wieder."
           - text: Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf ist.
             correct: false
-            info: "Das ist gefährlich: Beim starken Objektiv ist das Präparat ganz nah. Das Objektiv kann das Glas berühren und beschädigen."
-          - text: Ich mache die Lampe aus, damit das Bild dunkler wird.
+            info: "Das ist gefährlich: Das Objektiv kann das Glas berühren."
+          - text: Ich stelle nur mit dem Feintrieb nach und warte.
             correct: false
-            info: "Ohne Licht siehst du gar nichts. Unscharf wird ein Bild durch die falsche Einstellung, nicht durch zu viel Licht."
-        explanation: "Beginne immer mit dem kleinsten Objektiv und stelle dort scharf. Beim starken Objektiv fasst du nur den Feintrieb an."
+            info: "Bei 40× siehst du nur einen winzigen Ausschnitt und findest das Präparat so kaum."
+        explanation: "Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an."
       - type: number
-        id: vergroesserung-rechnen
-        text: "Das Okular vergrößert 10-fach, das Objektiv 40-fach. Um das Wievielfache ist das Bild insgesamt vergrößert? Tippe nur die Zahl."
-        answer: 400
+        id: objektiv-gesucht
+        text: "Das Bild soll 100-fach vergrößert sein. Das Okular vergrößert 10-fach. Welches Objektiv brauchst du? Tippe die Zahl vor dem ×."
+        answer: 10
         tolerance: 0
         mistakes:
-          - { answer: 50, message: "Du hast 10 + 40 gerechnet. Die beiden Vergrößerungen werden malgenommen." }
-          - { answer: 40, message: "Das ist nur das Objektiv. Das Okular vergrößert auch noch." }
-          - { answer: 4000, message: "Das ist eine Null zu viel. Rechne 10 mal 40 noch einmal." }
-        hint: Rechne Okular mal Objektiv.
-        explanation: "10 · 40 = 400. Das Bild ist 400-fach vergrößert."
+          - { answer: 90, message: "Du hast 100 − 10 gerechnet. Die Vergrößerungen werden malgenommen." }
+          - { answer: 1000, message: "Du hast 100 mal 10 gerechnet. Gesucht ist, was mal 10 gleich 100 ist." }
+        hint: "Okular mal Objektiv ergibt die Gesamtvergrößerung. Was mal 10 ist 100?"
+        explanation: "10 · 10 = 100. Du brauchst das Objektiv 10×."
       - type: single-choice
         id: grobtrieb-warum
         text: Warum stellst du bei Objektiv 40× nur mit dem Feintrieb scharf?
         options:
           - text: Das Objektiv ist dem Präparat sehr nah. Der Grobtrieb könnte es berühren.
             correct: true
-            info: "Der Grobtrieb bewegt den Tisch in großen Schritten. Beim starken Objektiv ist der Abstand winzig, und ein großer Schritt kann Objektiv oder Glas beschädigen."
-          - text: Der Grobtrieb macht das Bild dunkler.
+            info: "Der Grobtrieb bewegt in großen Schritten. Beim starken Objektiv ist der Abstand winzig, und das Objektiv kann das Glas berühren."
+          - text: Der Grobtrieb ist bei starken Objektiven kaputt.
             correct: false
-            info: "Das Licht regelt die Blende. Der Grobtrieb ändert nur den Abstand zwischen Objektiv und Präparat."
+            info: "Der Grobtrieb funktioniert immer. Er bewegt aber in zu großen Schritten."
           - text: Der Feintrieb vergrößert stärker als der Grobtrieb.
             correct: false
             info: "Beide Räder ändern nur die Schärfe. Die Vergrößerung kommt von Okular und Objektiv."
-        explanation: "Der Feintrieb bewegt in winzigen Schritten. So stößt das Objektiv nicht an das Präparat."
+        explanation: "Der Feintrieb bewegt in winzigen Schritten."

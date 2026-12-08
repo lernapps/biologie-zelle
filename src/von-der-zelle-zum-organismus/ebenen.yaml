@@ -12,7 +12,7 @@ blocks:
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, hervorgehoben, mit Zeiger darüber), Millimeter (blau), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
         caption: "Die Größenleiste. Beim Herauszoomen wandert der Zeiger von µm über mm bis cm."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
           Eine einzelne Zelle ist winzig. Eine Pflanze ist groß und besteht aus Millionen Zellen. Wie arbeiten die
@@ -27,13 +27,13 @@ blocks:
         alt: "Schema einer Pflanzenzelle mit brauner Zellwand, großer blauer Vakuole, violettem Zellkern und grünen Chloroplasten."
         caption: "Ebene 1: Die Zelle ist der kleinste Baustein."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: figure
         image: images/pflanze-2-gewebe.svg
         alt: "Viele gleiche grüne Pflanzenzellen liegen dicht nebeneinander in Reihen."
         caption: "Ebene 2: Viele gleiche Zellen mit derselben Aufgabe bilden ein Gewebe."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Gewebe
         explanation: Viele Zellen gleicher Art, die dieselbe Aufgabe haben.
@@ -42,7 +42,7 @@ blocks:
         alt: "Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern."
         caption: "Ebene 3: Ein Blatt besteht aus mehreren Geweben. Es ist ein Organ."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organ
         explanation: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen. Das Blatt macht zum Beispiel Zucker aus Licht.
@@ -51,7 +51,7 @@ blocks:
         alt: "Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze."
         caption: "Ebene 4: Stängel, Blätter und Blüten bilden zusammen den Spross. Er ist ein Organsystem."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organsystem
         explanation: Mehrere Organe, die zusammenarbeiten.
@@ -60,7 +60,7 @@ blocks:
         alt: "Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber."
         caption: "Ebene 5: Wurzel und Spross arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organismus
         explanation: Ein ganzes Lebewesen, in dem alle Teile zusammenarbeiten.
@@ -81,8 +81,8 @@ blocks:
           - { marker: "1", x: 50, y: 22, text: Speiseröhre }
           - { marker: "2", x: 59, y: 34.5, text: Magen }
           - { marker: "3", x: 47, y: 45, text: Darm }
-        source: "eigene Zeichnung (Körperumriss aus lernapps/biologie-koerper, CC BY-SA 4.0, Oliver Jägle)"
-        licence: CC-BY-SA-4.0
+        source: "eigene Zeichnung (Körperumriss aus lernapps/biologie-koerper)"
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
   - type: section
     id: uebung
     title: Übung

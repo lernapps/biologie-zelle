@@ -12,13 +12,13 @@ blocks:
         alt: "Mikrofoto von Zwiebelhaut, stark vergrößert: lange, eckige Zellen liegen dicht nebeneinander. Die Zellwände sind dunkle Linien. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
         caption: "Zwiebelhaut unter dem Mikroskop, stark vergrößert. Die Zellwände sind dunkle Linien, die Zellkerne dunkle Flecken."
         source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
-        licence: CC-BY-2.0
+        licence: "CC-BY-2.0, loganrickert, verkleinert"
       - type: figure
         image: images/zoom-leiste-um.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
         caption: "Die Größenleiste. Eine Zwiebelzelle ist etwa 0,3 mm lang, das sind 300 µm. Darum steht der Zeiger auf µm."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
           Das ist ein **Frischpräparat**: ein Stück Zwiebelhaut, das du frisch auf einen **Objektträger** legst. Es ist so dünn,
@@ -50,7 +50,7 @@ blocks:
         alt: "Eine Zeichnung mit fünf Zwiebelzellen in zwei Reihen. Jede Zelle hat einen runden Zellkern. Drei gerade, waagerechte Linien führen nach rechts zu den Zellteilen. Unten sind Striche für Titel und Vergrößerung."
         caption: "So sieht eine Zeichnung nach den Regeln aus."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
           Eine biologische Zeichnung zeigt, was wichtig ist. Dafür gelten Regeln:
@@ -111,7 +111,7 @@ blocks:
             alt: "Eine Zeichnung mit fünf Zwiebelzellen. Die Zellen sind dicht schraffiert, die Zellkerne bleiben als helle Kreise sichtbar. Zwei der drei Beschriftungslinien sind schräg und kreuzen sich. Unten sind Striche für Titel und Vergrößerung."
             caption: Eine Zeichnung mit Fehlern.
             source: eigene Zeichnung
-            licence: CC-BY-SA-4.0
+            licence: "CC-BY-SA-4.0, Oliver Jägle"
         options:
           - text: Die Zellen sind schraffiert.
             correct: true

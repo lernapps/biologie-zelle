@@ -12,19 +12,19 @@ blocks:
         alt: "Mikrofoto von Zwiebelhaut: lange, eckige Zellen mit dunklen Zellwänden liegen dicht nebeneinander. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
         caption: "Zwiebelhaut, stark vergrößert. Die Zellen sind eckig, die Zellwände sind dunkle Linien."
         source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
-        licence: CC-BY-2.0
+        licence: "CC-BY-2.0, loganrickert, verkleinert"
       - type: figure
         image: images/mundschleimhaut.jpg
         alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt: der Zellkern."
         caption: "Zellen aus der Mundschleimhaut, angefärbt. Die Zellen sind weich und unregelmäßig rund."
         source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
-        licence: CC-BY-SA-3.0
+        licence: "CC-BY-SA-3.0, Mulletsrokk, verkleinert"
       - type: figure
         image: images/zoom-leiste-um.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
         caption: "Die Größenleiste. Beide Zellarten sind kleiner als 1 mm, meist 10 µm bis 300 µm. Darum steht der Zeiger auf µm."
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
           Oben siehst du Zellen einer Pflanze, der Zwiebel. Darunter siehst du Zellen der Mundschleimhaut, also Zellen
@@ -44,7 +44,7 @@ blocks:
           - { marker: "2", x: 26.3, y: 55, text: Zellplasma }
           - { marker: "3", x: 56.3, y: 48.3, text: Zellkern }
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: labelled-figure
         image: images/zelle-pflanze.svg
         alt: "Schema einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, dünner Zellmembran innen, gelbem Zellplasma am Rand, großer hellblauer Vakuole in der Mitte, kleinem violettem Zellkern und fünf grünen Chloroplasten. Marken: 1 Zellwand, 2 Zellmembran, 3 Zellplasma, 4 Vakuole, 5 Zellkern, 6 Chloroplast."
@@ -58,7 +58,7 @@ blocks:
           - { marker: "5", x: 76.5, y: 72.7, text: Zellkern }
           - { marker: "6", x: 31.3, y: 22.7, text: Chloroplast }
         source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Zellmembran
         explanation: Die dünne Haut um das Zellplasma. Sie lässt nur bestimmte Stoffe durch.
@@ -108,7 +108,7 @@ blocks:
         alt: "Eine Pflanzenzelle als aufgeschnittene Schachtel, aus vier Richtungen gesehen. Außen liegt die dicke braune Zellwand. Innen sieht man eine große blassblaue Vakuole, einen violetten Zellkern und mehrere kleine grüne Chloroplasten. Die Ansicht links oben schaut von vorn in die Zelle, die Ansicht links unten von oben."
         caption: "Eine Pflanzenzelle im Raum, aus vier Richtungen. Vorn ist die Zelle aufgeschnitten, damit du hineinsiehst."
         source: "eigenes 3D-Modell (assets/3d/pflanzenzelle.glb), vorgerendert"
-        licence: CC-BY-SA-4.0
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: text
         text: |
           Die Zwiebel wächst unter der Erde. Ihre Haut bekommt kein Licht. Darum hat sie keine Chloroplasten, obwohl sie
@@ -135,7 +135,7 @@ blocks:
               - { marker: "5", x: 76.5, y: 72.7, text: Zellkern }
               - { marker: "6", x: 31.3, y: 22.7, text: Chloroplast }
             source: eigene Zeichnung
-            licence: CC-BY-SA-4.0
+            licence: "CC-BY-SA-4.0, Oliver Jägle"
         explanation: "Die Zellwand liegt ganz außen. Die große Vakuole füllt die Mitte, und der Zellkern liegt am Rand."
       - type: multiple-choice
         id: tierzelle-teile
@@ -169,7 +169,7 @@ blocks:
             alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt."
             caption: Zellen aus der Mundschleimhaut.
             source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
-            licence: CC-BY-SA-3.0
+            licence: "CC-BY-SA-3.0, Mulletsrokk, verkleinert"
         options:
           - text: Der Zellkern
             correct: true
