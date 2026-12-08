@@ -56,14 +56,12 @@ also lebendig? Denke kurz nach und halte deine Vermutung fest. Prüfe sie dann m
 
 - **Reizbarkeit**: Ein Lebewesen reagiert auf Reize wie Licht oder Berührung.
 
-Die sechs Kennzeichen des Lebendigen:
-- Kennzeichen | Das heißt | Wozu braucht es ein Lebewesen?
-- Bewegung | Es bewegt sich selbst, auch langsam. Eine Schnecke kriecht, ein Vogel fliegt. | Es kann Nahrung suchen und Gefahr ausweichen.
-- Reizbarkeit | Es reagiert auf Reize wie Licht oder Berührung. Tiere haben dafür Sinnesorgane, zum Beispiel Augen, Ohren oder Tasthaare. | Es merkt, wo Nahrung oder Gefahr ist, und kann reagieren.
-- Stoffwechsel | Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. Ein Baum nimmt Wasser auf und bildet Zucker. | Es gewinnt daraus Energie und Baustoffe für den eigenen Körper.
-- Wachstum und Entwicklung | Es wird größer und verändert sich. Aus einer Kaulquappe wird ein Frosch. | Aus einem kleinen Anfang wird ein Lebewesen, das alles kann.
-- Fortpflanzung | Lebewesen einer Art bekommen Nachkommen. Eine Henne legt Eier, Küken schlüpfen. | Die Art bleibt bestehen, auch wenn einzelne Lebewesen sterben.
-- Aufbau aus Zellen | Es besteht aus Zellen. Ein Blatt besteht aus vielen kleinen Zellen. | Jede Zelle ist ein Baustein mit eigenen Aufgaben, wie ein Stein in einer Mauer.
+- **Bewegung.** Es bewegt sich selbst, auch langsam. Eine Schnecke kriecht, ein Vogel fliegt. *Wozu?* Es kann Nahrung suchen und Gefahr ausweichen.
+- **Reizbarkeit.** Es reagiert auf Reize wie Licht oder Berührung. Tiere haben dafür Sinnesorgane, zum Beispiel Augen, Ohren oder Tasthaare. *Wozu?* Es merkt, wo Nahrung oder Gefahr ist, und kann reagieren.
+- **Stoffwechsel.** Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. Ein Baum nimmt Wasser auf und bildet Zucker. *Wozu?* Es gewinnt daraus Energie und Baustoffe für den eigenen Körper.
+- **Wachstum und Entwicklung.** Es wird größer und verändert sich. Aus einer Kaulquappe wird ein Frosch. *Wozu?* Aus einem kleinen Anfang wird ein Lebewesen, das alles kann.
+- **Fortpflanzung.** Lebewesen einer Art bekommen Nachkommen. Eine Henne legt Eier, Küken schlüpfen. *Wozu?* Die Art bleibt bestehen, auch wenn einzelne Lebewesen sterben.
+- **Aufbau aus Zellen.** Es besteht aus Zellen. Ein Blatt besteht aus vielen kleinen Zellen. *Wozu?* Jede Zelle ist ein Baustein mit eigenen Aufgaben, wie ein Stein in einer Mauer.
 
 - **Lebewesen**: Ein Lebewesen zeigt alle sechs Kennzeichen des Lebendigen, wenigstens in einem Abschnitt seines Lebens. Bei der Fortpflanzung zählt die Art. Nicht jedes einzelne Tier muss Nachkommen haben.
 
