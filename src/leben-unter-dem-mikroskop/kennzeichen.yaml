@@ -32,12 +32,12 @@ blocks:
         explanation: Ein Lebewesen reagiert auf Reize wie Licht oder Berührung.
       - type: text
         text: |
-          - **Bewegung.** Es bewegt sich selbst, auch langsam. Eine Schnecke kriecht, ein Vogel fliegt. *Wozu?* Es kann Nahrung suchen und Gefahr ausweichen.
-          - **Reizbarkeit.** Es reagiert auf Reize wie Licht oder Berührung. Tiere haben dafür Sinnesorgane, zum Beispiel Augen, Ohren oder Tasthaare. *Wozu?* Es merkt, wo Nahrung oder Gefahr ist, und kann reagieren.
-          - **Stoffwechsel.** Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. Ein Baum nimmt Wasser auf und bildet Zucker. *Wozu?* Es gewinnt daraus Energie und Baustoffe für den eigenen Körper.
-          - **Wachstum und Entwicklung.** Es wird größer und verändert sich. Aus einer Kaulquappe wird ein Frosch. *Wozu?* Aus einem kleinen Anfang wird ein Lebewesen, das alles kann.
+          - **Bewegung.** Es bewegt sich selbst, auch langsam. Eine Schnecke kriecht, ein Vogel fliegt. *Wozu?* Es kann Nahrung suchen und Gefahr ausweichen. Wer still stehen bliebe, würde verhungern oder gefressen.
+          - **Reizbarkeit.** Es reagiert auf Reize wie Licht oder Berührung. Tiere haben dafür Sinnesorgane. Jedes ist für einen Reiz gebaut: Augen für Licht, Ohren für Schall. Tasthaare sind lang und dünn, sie ragen weit über das Fell hinaus und haben an der Wurzel viele Nerven. Darum spürt eine Katze schon eine leichte Berührung, auch im Dunkeln. Pflanzen haben keine Sinnesorgane, reagieren aber auch: Ein Keimling wächst zum Licht. Das geht langsam. *Wozu?* Es merkt, wo Nahrung oder Gefahr ist, und kann reagieren.
+          - **Stoffwechsel.** Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. Ein Baum nimmt Wasser und Luft auf und bildet mit Licht Zucker. Die Hefe im Brotteig baut Zucker um und gibt dabei Gas ab. *Wozu?* Es gewinnt daraus Kraft zum Leben (Energie) und Baustoffe für den eigenen Körper. Nur ein Lebewesen baut aus aufgenommenen Stoffen seinen eigenen Körper, eine Flamme nicht.
+          - **Wachstum und Entwicklung.** Es wird größer und verändert sich. Aus einer Kaulquappe wird ein Frosch. *Wozu?* Es nimmt Stoffe auf und baut daraus neue Teile. Darum wird aus einem kleinen Keim eine große Pflanze.
           - **Fortpflanzung.** Lebewesen einer Art bekommen Nachkommen. Eine Henne legt Eier, Küken schlüpfen. *Wozu?* Die Art bleibt bestehen, auch wenn einzelne Lebewesen sterben.
-          - **Aufbau aus Zellen.** Es besteht aus Zellen. Ein Blatt besteht aus vielen kleinen Zellen. *Wozu?* Jede Zelle ist ein Baustein mit eigenen Aufgaben, wie ein Stein in einer Mauer.
+          - **Aufbau aus Zellen.** Es besteht aus Zellen. Ein Blatt besteht aus vielen kleinen Zellen. *Wozu?* Eine einzelne Zelle kann nur wenig, darum teilen sich viele die Arbeit. Sie sind Bausteine wie Steine in einer Mauer. Der Vergleich passt nur halb: Alle Steine sind gleich, Zellen haben verschiedene Aufgaben.
       - type: definition
         term: Lebewesen
         explanation: Ein Lebewesen zeigt alle sechs Kennzeichen des Lebendigen, wenigstens in einem Abschnitt seines Lebens. Bei der Fortpflanzung zählt die Art. Nicht jedes einzelne Tier muss Nachkommen haben.
@@ -72,7 +72,7 @@ blocks:
             info: "Er bewegt sich und reagiert auf Reize, besteht aber nicht aus Zellen."
           - text: "Die Hefe im Brotteig"
             correct: true
-            info: "Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich."
+            info: "Hefe ist ein winziger Pilz aus einer Zelle. Pilze sind Lebewesen, die Zellen haben. Sie wächst und vermehrt sich."
           - text: "Ein Stück Holz vom gefällten Baum"
             correct: false
             info: "Holz besteht aus Resten toter Zellen und wächst nicht mehr."

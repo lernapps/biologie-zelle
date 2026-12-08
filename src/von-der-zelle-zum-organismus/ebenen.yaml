@@ -37,15 +37,15 @@ blocks:
       - type: text
         text: |
           Warum bilden Zellen Gewebe? Viele gleiche Zellen schaffen eine Aufgabe besser als eine einzelne, wie viele
-          Hände beim Tragen. Muskelzellen sind zum Beispiel lang und können sich zusammenziehen. Viele davon nebeneinander
-          ziehen stark. Hautzellen liegen dicht und schützen. Blattzellen haben viele Chloroplasten und bilden Zucker.
-          Jeder Bau passt zur Aufgabe.
+          Hände beim Tragen. Muskelzellen sind zum Beispiel lang, können sich zusammenziehen und sind fest miteinander verbunden. Viele davon nebeneinander
+          ziehen stark. Das Herz ist so ein Muskel: Es pumpt das Blut durch den Körper. Hautzellen liegen dicht an dicht, denn sonst kämen Schmutz und Keime durch Lücken. Blattzellen haben viele Chloroplasten und bilden Zucker.
+          Jeder Bau passt zur Aufgabe. Auch eine Wurzel ist ein Organ: Sie hält die Pflanze fest und nimmt Wasser aus dem Boden auf.
       - type: definition
         term: Ebene
         explanation: Eine Stufe im Aufbau eines Lebewesens, von der Zelle bis zum ganzen Lebewesen.
       - type: definition
         term: Gewebe
-        explanation: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel Blattgewebe oder die Haut eines Blatts.
+        explanation: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel das Blattgewebe oder das Deckgewebe eines Blatts.
       - type: figure
         image: images/pflanze-3-blatt.svg
         alt: "Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern."
@@ -54,11 +54,11 @@ blocks:
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Organ
-        explanation: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten Haut, Blattgrün-Gewebe und Leitungsbahnen zusammen.
+        explanation: "Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten drei Gewebe zusammen: Die Haut schützt vor Austrocknen. Im Blattgrün-Gewebe liegen die Chloroplasten, hier entsteht der Zucker. Die Leitungsbahnen, die Adern des Blatts, bringen Wasser hin und Zucker weg. Das Blatt ist flach und dünn, damit viel Licht auftrifft."
       - type: figure
         image: images/pflanze-4-spross.svg
         alt: "Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze."
-        caption: "Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es ist ein Organsystem."
+        caption: "Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es trägt die Blätter ins Licht. Es ist ein Organsystem."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
@@ -67,7 +67,7 @@ blocks:
       - type: figure
         image: images/pflanze-5-pflanze.svg
         alt: "Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber."
-        caption: "Ebene 5: Wurzelsystem und Sprosssystem arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
+        caption: "Ebene 5: Das Wurzelsystem hält die Pflanze fest und nimmt Wasser auf, das Sprosssystem bringt Blätter ins Licht. Beide arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
@@ -80,7 +80,7 @@ blocks:
       - type: text
         text: |
           Beim Menschen ist es genauso. Muskelzellen bilden Muskelgewebe. Der Magen ist ein Organ aus mehreren Geweben.
-          Magen, Speiseröhre, Darm, Leber und andere Organe bilden zusammen das Verdauungssystem. Alle Organsysteme
+          Die Speiseröhre ist ein Schlauch, der den Bissen zum Magen bringt. Der Magen mischt die Nahrung. Der Darm liegt in vielen Schlingen, damit er lang genug ist, um Nährstoffe aufzunehmen. Mit der Leber und anderen Organen bilden sie das Verdauungssystem. Alle Organsysteme
           zusammen ergeben den ganzen Menschen.
       - type: labelled-figure
         image: images/koerper-verdauung-mit-umriss.svg
@@ -102,26 +102,26 @@ blocks:
         text: Ein Regenwurm kam auf dieser Seite nicht vor. Ordne seine Teile von der kleinsten zur größten Ebene.
         items:
           - Eine Zelle der Regenwurm-Haut
-          - Das Hautgewebe des Regenwurms
+          - Das Deckgewebe des Regenwurms
           - Der Darm des Regenwurms
-          - Der Verdauungsapparat des Regenwurms aus Mund, Darm und After
+          - Der Verdauungssystem des Regenwurms aus Mund, Darm und After
           - Der ganze Regenwurm
-        explanation: "Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungsapparat als Organsystem, alle Organsysteme den ganzen Regenwurm."
+        explanation: "Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungssystem als Organsystem, alle Organsysteme den ganzen Regenwurm."
       - type: matching
         id: beispiele-ebenen
         text: Welcher Ebene gehört jedes Beispiel an?
         pairs:
           - left: "Ein Wurzelhaar der Kresse"
             right: "Zelle"
-          - left: "Das Blut"
+          - left: "Das Muskelgewebe im Herzen"
             right: "Gewebe"
           - left: "Die Haut"
             right: "Organ"
-          - left: "Das Nervensystem"
+          - left: "Das Verdauungssystem"
             right: "Organsystem"
           - left: "Eine Kressepflanze"
             right: "Organismus"
-        explanation: "Ein Wurzelhaar ist eine einzige Zelle. Blut ist ein flüssiges Gewebe, die Haut ein Organ."
+        explanation: "Ein Wurzelhaar ist eine einzige Zelle. Das Muskelgewebe besteht aus gleichen Zellen, die Haut aus mehreren Geweben."
       - type: single-choice
         id: moehre
         text: "Eine Möhre ist die Wurzel der Möhrenpflanze. Sie besteht aus Speichergewebe, Leitungsbahnen und einer Haut. Auf welcher Ebene steht die Möhre?"
@@ -146,9 +146,9 @@ blocks:
           - text: Jede Zelle pumpt für sich allein, die Verbindung zu den anderen ist unwichtig.
             correct: false
             info: "Erst die feste Verbindung lässt viele Zellen gemeinsam ziehen."
-          - text: Die langen Zellen speichern Zucker, das Herz ist darum ein Vorratsgewebe.
+          - text: Die Zellen liegen locker und weit auseinander, das Herz ist darum ein Speicher.
             correct: false
-            info: "Lang und zusammenziehbar passt zur Bewegung, nicht zum Speichern."
+            info: "Fest verbunden und zusammenziehbar passt zum gemeinsamen Pumpen, nicht zum Speichern."
         explanation: "Der Bau der Zellen passt zur Aufgabe des Gewebes und des Organs."
   - type: section
     id: rueckblick

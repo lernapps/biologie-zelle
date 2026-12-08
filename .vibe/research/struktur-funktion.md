@@ -53,3 +53,13 @@ Stand: Commit nach diesem Dokument. Übungen „neuer Fall" stehen fett.
 | Blatt (Folge) | Organ der Pflanze | Zuckerbildung | Blätter sind die Zuckerquelle (nicht mehr als Übung, nur Text) | Definition Organ | – |
 
 Offene Lücken (ehrlich): Chloroplast und Zellkern haben nur Kurzgründe; Mitochondrien nur genannt; Sprosssystem/Wurzelsystem ohne eigenen Grund (nur Namen); Funktion der Tasthaare wird auf `kennzeichen` nur im Beispiel geübt. Keine Übung fragt einen Zusammenhang, den die Seite vorher nicht erklärt hat (geprüft durch Lesen, nicht durch Prüfer).
+
+## Nach den Prüfern (Lauf Nachtrag 7)
+
+Ergänzt im Text: Bau der Tasthaare und Reizbarkeit bei Pflanzen (kennzeichen), Hefe-Gas, Gründe für Wachstum, Bewegung, Zelle (mit
+„passt nur halb“ bei der Mauer), Loch im Objekttisch, Objektivlänge und Sichtfeld, Iod-Zweck, Wasser, Luftblasen, Rückrechnung,
+Bau von Zwiebel- und Mundschleimhautzelle, Chloroplast-Richtung, Ballon „passt nur halb“, Mitochondrien als Kraftwerk,
+Blatt als Organ, Spross- und Wurzelsystem, Verdauungsorgane. Übung `ohne-deckglas` ist jetzt ein neuer Fall (dickes Stück statt
+Häutchen). Tabellen der Seiten sind Listen, weil die Spalte „Warum“ auf dem Handy abgeschnitten war.
+Noch offen: Mitochondrien nur ein Satz; Pinzette und Filterpapier ohne Grund; `fleck-ort` übt eine Denkmethode, die der Text
+nicht ausdrücklich nennt; Fragetexte der Zahlenübungen rechnen Dezimalzahlen.
