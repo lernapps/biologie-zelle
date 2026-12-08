@@ -35,6 +35,9 @@ blocks:
         source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
+        term: Ebene
+        explanation: Eine Stufe im Aufbau eines Lebewesens, von der Zelle bis zum ganzen Lebewesen.
+      - type: definition
         term: Gewebe
         explanation: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel Blattgewebe oder die Haut eines Blatts.
       - type: figure

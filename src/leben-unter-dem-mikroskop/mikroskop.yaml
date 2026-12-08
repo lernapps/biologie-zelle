@@ -40,6 +40,9 @@ blocks:
         term: Mikroskop
         explanation: Ein Gerät, das sehr kleine Dinge stark vergrößert zeigt.
       - type: definition
+        term: Mikrometer
+        explanation: Eine sehr kleine Länge. 1 µm ist ein Tausendstel Millimeter.
+      - type: definition
         term: Okular
         explanation: Die Linse, in die du hineinschaust. Sie vergrößert das Bild noch einmal.
       - type: definition
@@ -91,6 +94,9 @@ blocks:
           Zellkerne ungefärbt kaum zu sehen und mit Iod gelb-braun. Beginne mit dem kleinsten Objektiv und drehe am
           Feintrieb, bis das Bild scharf ist. Trage ein Mikroskop immer mit zwei Händen. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
           Zellen und auf den schwarzen Balken im Bild.
+      - type: definition
+        term: Sichtfeld
+        explanation: Der runde Ausschnitt, den du im Mikroskop siehst.
       - type: vue-component
         component: MikroskopZoom
         props:
@@ -204,3 +210,14 @@ blocks:
             correct: false
             info: "Beide Räder ändern nur die Schärfe. Die Vergrößerung kommt von Okular und Objektiv."
         explanation: "Der Feintrieb bewegt in winzigen Schritten."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Du kannst jetzt ein Mikroskop einstellen. Auf der nächsten Seite stellst du selbst ein Präparat aus
+              Zwiebelhaut her und zeichnest, was du siehst.

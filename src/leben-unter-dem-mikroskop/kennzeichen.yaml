@@ -22,6 +22,9 @@ blocks:
     title: Die sechs Kennzeichen des Lebendigen
     blocks:
       - type: definition
+        term: Kennzeichen des Lebendigen
+        explanation: Eigenschaften, an denen man ein Lebewesen erkennt. Es sind sechs, zum Beispiel Bewegung und Stoffwechsel.
+      - type: definition
         term: Stoffwechsel
         explanation: Ein Lebewesen nimmt Stoffe auf, baut sie um und gibt andere Stoffe wieder ab.
       - type: definition
@@ -164,3 +167,14 @@ blocks:
             correct: false
             info: "Leuchten ist kein Kennzeichen des Lebendigen."
         explanation: "Zu einem Lebewesen gehören alle Kennzeichen, auch Zellen und Stoffwechsel."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Eines der sechs Kennzeichen heißt Aufbau aus Zellen. Zellen sind so klein, dass du sie nicht einzeln siehst.
+              Auf der nächsten Seite lernst du das Mikroskop kennen.

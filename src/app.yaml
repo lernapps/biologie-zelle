@@ -3,7 +3,8 @@ format: 2
 strand: biologie/zellen
 title: "Die Zelle: Zoom ins Lebendige"
 intro: |
-  Alle Lebewesen bestehen aus Zellen. Aber man sieht sie nicht mit bloßem Auge. Mit dem Mikroskop zoomst du ins Lebendige:
-  vom Zentimeter über den Millimeter bis zum Mikrometer. Eine Größenleiste zeigt dir immer, wo du gerade bist.
+  Woran erkennst du, ob etwas lebt? Alle Lebewesen bestehen aus Zellen, die man nur mit dem Mikroskop sieht. Du lernst,
+  Lebewesen zu erkennen, ein Mikroskop zu benutzen und Zellen zu zeichnen. Dann vergleichst du Zellen von Pflanze und Tier
+  und siehst, wie aus vielen Zellen ein ganzes Lebewesen wird.
 languages: [de]
 chapters: [leben-unter-dem-mikroskop, von-der-zelle-zum-organismus]

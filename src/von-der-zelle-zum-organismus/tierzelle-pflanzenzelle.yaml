@@ -195,3 +195,14 @@ blocks:
           - { answer: 50, message: "Das ist die Größe einer Zelle in µm, nicht die Anzahl." }
         hint: "1 mm sind 1000 µm. Wie oft passen 50 µm hinein?"
         explanation: "1 mm = 1000 µm. 1000 : 50 = 20. Es passen also 20 Zellen nebeneinander."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Du kennst jetzt den Bau einer Tierzelle und einer Pflanzenzelle. Auf der nächsten Seite zoomst du heraus: Wie
+              werden aus vielen Zellen ein Organ und ein ganzes Lebewesen?
