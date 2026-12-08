@@ -41,9 +41,9 @@ blocks:
         caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen."
         legend: true
         labels:
-          - { marker: "1", x: 50.3, y: 18.3, node: Zellmembran, text: Zellmembran }
-          - { marker: "2", x: 45.8, y: 29.7, node: Zellplasma, text: Zellplasma }
-          - { marker: "3", x: 55.3, y: 51.7, node: Zellkern, text: Zellkern }
+          - { marker: "1", x: 44.4, y: 18.5, node: Zellmembran, text: Zellmembran }
+          - { marker: "2", x: 46.4, y: 29.8, node: Zellplasma, text: Zellplasma }
+          - { marker: "3", x: 50.6, y: 51.2, node: Zellkern, text: Zellkern }
         source: "eigenes 3D-Modell (src/models/tierzelle.glb), Poster vorgerendert"
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: labelled-figure
@@ -53,12 +53,12 @@ blocks:
         caption: "Modell einer Pflanzenzelle. Lade das Modell, dann kannst du es drehen."
         legend: true
         labels:
-          - { marker: "1", x: 80.5, y: 40, node: Zellwand, text: Zellwand }
-          - { marker: "2", x: 77.6, y: 62, node: Zellmembran, text: Zellmembran }
-          - { marker: "3", x: 23.8, y: 31.7, node: Zellplasma, text: Zellplasma }
-          - { marker: "4", x: 45.3, y: 47.7, node: Vakuole, text: Vakuole }
-          - { marker: "5", x: 67.3, y: 62.3, node: Zellkern, text: Zellkern }
-          - { marker: "6", x: 30.8, y: 74.3, node: Chloroplast_1, text: Chloroplast }
+          - { marker: "1", x: 80.9, y: 30.5, node: Zellwand, text: Zellwand }
+          - { marker: "2", x: 78.4, y: 20.8, node: Zellmembran, text: Zellmembran }
+          - { marker: "3", x: 23.1, y: 34.8, node: Zellplasma, text: Zellplasma }
+          - { marker: "4", x: 45.9, y: 46.2, node: Vakuole, text: Vakuole }
+          - { marker: "5", x: 66.6, y: 68.8, node: Zellkern, text: Zellkern }
+          - { marker: "6", x: 30.9, y: 74.2, node: Chloroplast_1, text: Chloroplast }
         source: "eigenes 3D-Modell (src/models/pflanzenzelle.glb), Poster vorgerendert"
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
