@@ -41,10 +41,16 @@ blocks:
         caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen."
         legend: true
         labels:
-          - { marker: "1", x: 44.4, y: 18.5, node: Zellmembran, text: Zellmembran }
-          - { marker: "2", x: 46.4, y: 29.8, node: Zellplasma, text: Zellplasma }
-          - { marker: "3", x: 50.6, y: 51.2, node: Zellkern, text: Zellkern }
+          - { marker: "1", x: 9.7, y: 52.8, node: Zellmembran, text: Zellmembran }
+          - { marker: "2", x: 28, y: 24, node: Zellplasma, text: Zellplasma }
+          - { marker: "3", x: 54.3, y: 58, node: Zellkern, text: Zellkern }
         source: "eigenes 3D-Modell (src/models/tierzelle.glb), Poster vorgerendert"
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
+      - type: figure
+        image: images/zelle-tier.svg
+        alt: "Zeichnung einer Tierzelle: ein Oval mit gelbem Zellplasma, einem großen violetten Zellkern, dünner Zellmembran außen und einigen grauen Körperchen."
+        caption: "Zeichnung einer Tierzelle: Zellmembran, Zellplasma und Zellkern, aber keine Zellwand."
+        source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: labelled-figure
         image: images/zelle-3d-poster-pflanze.jpg
@@ -53,13 +59,19 @@ blocks:
         caption: "Modell einer Pflanzenzelle. Lade das Modell, dann kannst du es drehen."
         legend: true
         labels:
-          - { marker: "1", x: 80.9, y: 30.5, node: Zellwand, text: Zellwand }
-          - { marker: "2", x: 78.4, y: 20.8, node: Zellmembran, text: Zellmembran }
-          - { marker: "3", x: 23.1, y: 34.8, node: Zellplasma, text: Zellplasma }
-          - { marker: "4", x: 45.9, y: 46.2, node: Vakuole, text: Vakuole }
-          - { marker: "5", x: 66.6, y: 68.8, node: Zellkern, text: Zellkern }
-          - { marker: "6", x: 30.9, y: 74.2, node: Chloroplast_1, text: Chloroplast }
+          - { marker: "1", x: 92.8, y: 72.3, node: Zellwand, text: Zellwand }
+          - { marker: "2", x: 93.4, y: 31, node: Zellmembran, text: Zellmembran }
+          - { marker: "3", x: 18.5, y: 66, node: Zellplasma, text: Zellplasma }
+          - { marker: "4", x: 44.3, y: 44.4, node: Vakuole, text: Vakuole }
+          - { marker: "5", x: 75.7, y: 64, node: Zellkern, text: Zellkern }
+          - { marker: "6", x: 15.4, y: 45, node: Chloroplast_5, text: Chloroplast }
         source: "eigenes 3D-Modell (src/models/pflanzenzelle.glb), Poster vorgerendert"
+        licence: "CC-BY-SA-4.0, Oliver Jägle"
+      - type: figure
+        image: images/zelle-pflanze.svg
+        alt: "Zeichnung einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, großer blauer Vakuole in der Mitte, violettem Zellkern und grünen Chloroplasten."
+        caption: "Zeichnung einer Pflanzenzelle: zusätzlich Zellwand, große Vakuole und Chloroplasten."
+        source: eigene Zeichnung
         licence: "CC-BY-SA-4.0, Oliver Jägle"
       - type: definition
         term: Zellmembran
@@ -148,27 +160,27 @@ blocks:
             source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
             licence: "CC-BY-2.0, loganrickert, verkleinert"
         options:
-          - text: Der Kern liegt dort vor oder hinter der scharfen Ebene, denn jede lebende Zelle hat einen.
-            correct: true
-            info: "Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild."
-          - text: Tom hat recht, denn Zellen ohne sichtbaren Fleck sind tot.
+          - text: "Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben."
             correct: false
             info: "Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle."
-          - text: Die Zellen ohne Fleck sind Tierzellen, die haben keinen Kern.
+          - text: "Diese Zellen sind Tierzellen, deshalb haben sie gar keinen Kern."
             correct: false
             info: "Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen."
+          - text: "Der Kern liegt dort in einer anderen Ebene und ist nicht scharf zu sehen."
+            correct: true
+            info: "Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild."
         explanation: "Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen."
       - type: single-choice
         id: kartoffel-gruen
         text: "Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der Schale?"
         options:
-          - text: Im Licht bilden sich dort Chloroplasten, die Schale wird grün.
+          - text: "Im Licht bilden sich dort Chloroplasten, und die Schale wird grün."
             correct: true
             info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden."
-          - text: Die Kartoffel nimmt grünen Farbstoff aus der Luft auf.
+          - text: "Die Kartoffel nimmt grünen Farbstoff aus der Luft in die Schale auf."
             correct: false
             info: "Die Farbe entsteht in den Zellen selbst, nicht aus der Luft."
-          - text: Die Zellen haben eine Zellwand bekommen und sind darum grün.
+          - text: "Die Zellen haben im Licht eine Zellwand bekommen und sind darum grün."
             correct: false
             info: "Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten."
         explanation: "Chloroplasten bilden sich, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen."
@@ -176,15 +188,15 @@ blocks:
         id: zelle-bestimmen
         text: "Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?"
         options:
-          - text: Es ist eine Pflanzenzelle aus einem Teil ohne Licht, zum Beispiel aus der Zwiebel.
-            correct: true
-            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten."
-          - text: Lena hat recht, denn ohne grüne Körperchen ist es eine Tierzelle.
+          - text: "Lena hat recht, denn eine Zelle ohne grüne Körperchen ist eine Tierzelle."
             correct: false
             info: "Tierzellen haben keine Zellwand. Diese Zelle hat eine."
-          - text: Man kann es nicht sagen, denn die Farbe ist das einzige Merkmal.
+          - text: "Das lässt sich nicht sagen, denn die Farbe ist hier das wichtigste Merkmal."
             correct: false
             info: "Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr."
+          - text: "Es ist eine Pflanzenzelle aus einem dunklen Teil, zum Beispiel aus der Zwiebel."
+            correct: true
+            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle."
         explanation: "Zellwand und große Vakuole entscheiden, nicht die Farbe."
       - type: number
         id: zellen-pro-mm

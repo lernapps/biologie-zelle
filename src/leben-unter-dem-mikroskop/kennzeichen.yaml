@@ -75,24 +75,24 @@ blocks:
         id: lebewesen-auswahl
         text: Was davon sind Lebewesen? Wähle alle richtigen aus.
         options:
-          - text: Der Champignon aus dem Supermarkt
-            correct: true
-            info: "Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen."
-          - text: Die Hefe im Brotteig
-            correct: true
-            info: "Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich."
-          - text: Der trockene Samen einer Bohne
-            correct: true
-            info: "Er ruht, aber er keimt und wächst zur Pflanze."
-          - text: Ein Salzkristall, der in der Lösung wächst
+          - text: "Ein Salzkristall, der in der Lösung wächst"
             correct: false
             info: "Der Kristall wächst, hat aber keine Zellen und keinen Stoffwechsel."
-          - text: Ein Eiszapfen, der jeden Tag länger wird
+          - text: "Der Champignon aus dem Supermarkt"
+            correct: true
+            info: "Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen."
+          - text: "Ein Roboterstaubsauger, der Hindernissen ausweicht"
+            correct: false
+            info: "Er bewegt sich und reagiert auf Reize, besteht aber nicht aus Zellen."
+          - text: "Die Hefe im Brotteig"
+            correct: true
+            info: "Hefe ist ein winziger Pilz aus einer Zelle. Sie wächst und vermehrt sich."
+          - text: "Ein Eiszapfen, der jeden Tag länger wird"
             correct: false
             info: "Er besteht nicht aus Zellen."
-          - text: Ein Lagerfeuer, das sich ausbreitet
-            correct: false
-            info: "Das Feuer besteht nicht aus Zellen."
+          - text: "Der trockene Samen einer Bohne"
+            correct: true
+            info: "Er ruht, aber er keimt und wächst zur Pflanze."
         explanation: "Lebewesen zeigen alle sechs Kennzeichen."
       - type: matching
         id: kennzeichen-zuordnen
@@ -118,7 +118,7 @@ blocks:
             rows:
               - ["Bewegung", "ja", "ja", "ja, beim Keimen"]
               - ["Reizbarkeit", "ja", "nein", "ja"]
-              - ["Stoffwechsel", "ja", "ja", "ja"]
+              - ["Stoffwechsel", "ja", "nein", "ja"]
               - ["Wachstum", "ja", "ja", "ja"]
               - ["Fortpflanzung", "ja", "nein", "ja"]
               - ["Aufbau aus Zellen", "ja", "nein", "ja"]
@@ -126,51 +126,51 @@ blocks:
         tolerance: 0
         mistakes:
           - { answer: 1, message: "Die Bohne ruht lange, zeigt aber im Leben alle Kennzeichen. Zähle auch sie." }
-          - { answer: 3, message: "Beim Feuer fehlen drei Kennzeichen. Es ist kein Lebewesen." }
+          - { answer: 3, message: "Dem Feuer fehlen vier Kennzeichen. Es ist kein Lebewesen." }
         hint: "Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens."
-        explanation: "Hase und Bohne zeigen alle sechs Kennzeichen. Dem Feuer fehlen drei."
+        explanation: "Hase und Bohne zeigen alle sechs Kennzeichen. Dem Feuer fehlen vier. Verbrennen ist kein Stoffwechsel."
       - type: single-choice
         id: fremdes-ding
-        text: "Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop sieht er nur eine gleichmäßige Masse ohne Kammern. Lebt es?"
+        text: "Ein Forscher findet ein Ding. Es bewegt sich, wächst, reagiert auf Licht, nimmt Stoffe auf und bekommt Nachkommen. Unter dem Mikroskop findet er keine einzige Zelle. Lebt es?"
         options:
-          - text: Nein, denn der Aufbau aus Zellen fehlt.
-            correct: true
-            info: "Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen."
-          - text: Ja, denn fünf von sechs Kennzeichen reichen.
+          - text: "Ja, denn fünf von sechs Kennzeichen sind schon genug."
             correct: false
             info: "Die Regel heißt: alle sechs."
-          - text: Ja, denn es nimmt Stoffe auf wie ein Tier.
+          - text: "Nein, denn dem Ding fehlt das Kennzeichen Aufbau aus Zellen."
+            correct: true
+            info: "Ein Lebewesen zeigt alle sechs Kennzeichen. Fehlt eines, gilt es nicht als Lebewesen."
+          - text: "Ja, denn es nimmt Stoffe auf, wie es auch Tiere tun."
             correct: false
-            info: "Auch ein Feuer nimmt Stoffe auf."
+            info: "Stoffe aufzunehmen reicht nicht. Auch eine Maschine kann Strom aufnehmen."
         explanation: "Es müssen alle sechs Kennzeichen vorkommen. Hier fehlen die Zellen."
       - type: multiple-choice
         id: hefe-teig
         text: "Hefeteig in einer warmen Schüssel hebt sich und bildet Blasen. Dieselbe Menge im Kühlschrank bleibt flach. Was folgt daraus? Wähle alle richtigen aus."
         options:
-          - text: Die Hefe hat Stoffwechsel und bildet im Warmen Gas.
-            correct: true
-            info: "Hefe baut Zucker um und gibt Gas ab."
-          - text: Kälte verlangsamt den Stoffwechsel der Hefe.
-            correct: true
-            info: "Im Kühlschrank arbeitet die Hefe nur langsam."
-          - text: Der Teig dehnt sich nur aus, weil Wärme ihn aufbläst.
+          - text: "Der Teig dehnt sich aus, weil Wärme ihn aufbläst."
             correct: false
             info: "Das Gas stammt aus der Hefe."
-          - text: Die Hefe ist im Kühlschrank gestorben.
+          - text: "Die Hefe hat Stoffwechsel und bildet im Warmen Gas."
+            correct: true
+            info: "Hefe baut Zucker um und gibt Gas ab."
+          - text: "Die Hefe ist im Kühlschrank abgestorben."
             correct: false
             info: "Kälte macht Hefe nur langsam."
+          - text: "Kälte verlangsamt den Stoffwechsel der Hefe."
+            correct: true
+            info: "Im Kühlschrank arbeitet die Hefe nur langsam."
         explanation: "Die Blasen zeigen den Stoffwechsel der Hefe."
       - type: single-choice
         id: keimling
         text: "Ein Bohnenkeimling steht in einem dunklen Karton. Nur links ist ein schmaler Lichtspalt. Was wirst du nach drei Tagen sehen?"
         options:
-          - text: Der Keimling wächst gerade hoch, denn Pflanzen reagieren nicht auf Licht.
+          - text: "Der Keimling wächst gerade hoch, denn Pflanzen spüren das Licht nicht."
             correct: false
             info: "Pflanzen reagieren auf Licht. Das ist Reizbarkeit."
-          - text: Der Keimling bleibt klein, denn ohne volles Licht wächst keine Pflanze.
+          - text: "Der Keimling bleibt klein, denn ohne volles Licht wächst keine Pflanze."
             correct: false
-            info: "Keimlinge wachsen auch mit wenig Licht."
-          - text: Der Keimling biegt sich zum Spalt, denn er reagiert auf Licht und wächst.
+            info: "Keimlinge wachsen auch bei wenig Licht."
+          - text: "Der Keimling biegt sich zum Spalt, denn er reagiert auf Licht und wächst."
             correct: true
             info: "Pflanzen reagieren langsam, zum Beispiel durch Wachsen zum Licht."
         explanation: "Die Biegung zum Licht zeigt Reizbarkeit und Wachstum."

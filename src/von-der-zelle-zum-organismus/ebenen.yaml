@@ -120,13 +120,13 @@ blocks:
         id: moehre
         text: "Eine Möhre ist die Wurzel der Möhrenpflanze. Sie besteht aus Speichergewebe, Leitungsbahnen und einer Haut. Auf welcher Ebene steht die Möhre?"
         options:
-          - text: Organ, denn mehrere Gewebe arbeiten zusammen.
-            correct: true
-            info: "Eine Wurzel hat mehrere Gewebe mit gemeinsamer Aufgabe. Das ist ein Organ."
-          - text: Gewebe, denn sie besteht aus vielen Zellen.
+          - text: "Gewebe, denn die Möhre besteht aus vielen gleichen Zellen."
             correct: false
             info: "Alles besteht aus vielen Zellen. Ein Gewebe besteht nur aus gleichartigen Zellen."
-          - text: Organismus, denn sie lebt und wächst.
+          - text: "Organ, denn mehrere Gewebe arbeiten in der Möhre zusammen."
+            correct: true
+            info: "Eine Wurzel hat mehrere Gewebe mit gemeinsamer Aufgabe. Das ist ein Organ."
+          - text: "Organismus, denn die Möhre lebt und wächst in der Erde."
             correct: false
             info: "Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze."
         explanation: "Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ."
@@ -134,13 +134,13 @@ blocks:
         id: raupen-folge
         text: "Raupen fressen alle Blätter einer Sonnenblume ab. Was ist die Folge für die Pflanze?"
         options:
-          - text: Ein Organ fehlt. Die Pflanze bildet weniger Zucker und wächst schlecht.
+          - text: "Ein Organ fehlt, darum bildet die Pflanze weniger Zucker."
             correct: true
             info: "Blätter machen mit Licht Traubenzucker. Ohne sie fehlt die Nahrung für die ganze Pflanze."
-          - text: Nur die Blattzellen sind betroffen. Der Rest merkt nichts.
+          - text: "Nur die Blattzellen sind betroffen, die Pflanze merkt das kaum."
             correct: false
             info: "Die Ebenen hängen zusammen. Fehlt ein Organ, leidet der ganze Organismus."
-          - text: Die Wurzel übernimmt sofort die Arbeit der Blätter.
+          - text: "Die Wurzel übernimmt den Zucker, und die Pflanze wächst weiter."
             correct: false
             info: "Die Wurzel nimmt Wasser auf, sie bildet keinen Zucker mit Licht."
         explanation: "Die Ebenen arbeiten zusammen. Fehlt ein Organ, hat der ganze Organismus ein Problem."

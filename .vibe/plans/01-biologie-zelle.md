@@ -120,6 +120,15 @@ Suche muss ich später wiederholen. Zeichnungen (Zoom-Leiste, Zelle als Schema, 
   dazwischen?" → Atmungssystem-Fall; „Okular×Objektiv rechnen" (doppelt) → Zellen im Sichtfeld, echte Länge aus Zeichnung.
   Antwortpositionen gemischt. Lauf 2 (Fachprüfer): 27 Übungen, 74 % mehr als Wiedergabe, 37 % davon nicht trivial; danach weitere
   triviale ersetzt (Roboterhund, Keimling, Selin-Dunkelbild, Kontrolle, Mia-zu-dick, Zeichenfehler mit Regeln).
+- Drei weitere Fachprüfer-Läufe nur über die Übungen (Lauf 3 und 4 nach `subject.md`): rund 10 von 25 Übungen trivial oder schwach; richtige
+  Option fast immer an Platz 1 und die längste; Signalwörter (immer, nur, kaputt) in falschen Optionen; drei fachlich angreifbare Stellen
+  (Feuer „Stoffwechsel ja", nichts-erkennbar widersprach dem Seitentext, „gleichmäßige Masse ohne Kammern"). Geändert: Auswahlfragen mit gleich
+  langen, neutralen Optionen und gemischter Position (je 4× Platz 1, 2, 3), Übungen zu Fall, Foto deuten, Fehler im Protokoll, Tabellendaten,
+  Versuchsplan (Vermutung, Variable, Kontrolle, Ergebnis), Fleck-Ort im Okular. Lauf 5 nicht gelaufen: Stand nach Lauf 4 plus diese Änderungen
+  ist ungeprüft.
+- 3D (Nachtrag 6 Ergänzung): Poster = Rendering der ersten Viewer-Ansicht (aus dem Betrachter aufgenommen, 4:3), Marker per Sichtprüfung bei 360 und
+  1280 px, Knopf „3D-Modell laden" verdeckt bei 360 px keinen Marker; beide Modelle mit durchsichtiger Hülle in vier Drehungen im App-Betrachter
+  geprüft (Innenteile von allen Seiten erkennbar, Farben durch die Hülle gedämpft); Zeichnungen stehen als eigene Abbildung daneben.
 - Nicht durch mich lösbar (Plattform, gemeldet): Knopf „Lösung" nach dem ersten Fehlversuch, „Richtige Antwort" doppelt, Matching-Hinweis
   ohne Ort, Medienübersicht ohne Quelle/Link, Mehrfachauswahl verrät nach dem ersten Fehler die Lösung, Quellenband verdeckt Bildrand.
 - Ungeprüft: Lauf auf echten Schul-Tablets; Fotos haben keinen Maßstab (Quelle nennt keinen); Mitochondrien nur in der Tierzelle.

@@ -164,13 +164,13 @@ blocks:
         id: zu-dunkel
         text: "Bei 10× ist dein Bild scharf. Du schwenkst auf 40× und lässt alles andere stehen. Das Bild ist unscharf und dunkler. Was machst du?"
         options:
-          - text: Ich stelle mit dem Feintrieb nach und öffne die Blende etwas.
+          - text: "Ich stelle mit dem Feintrieb nach und öffne die Blende etwas."
             correct: true
             info: "Bei jedem Objektiv liegt die scharfe Stelle woanders, und das stärkere Objektiv lässt weniger Licht ankommen."
-          - text: Ich lege das Präparat neu auf, es ist verrutscht.
+          - text: "Ich lege das Präparat neu auf, denn es ist bestimmt verrutscht."
             correct: false
-            info: "Das Präparat liegt noch richtig. Bei 40× zeigt das Sichtfeld nur einen anderen, kleineren Ausschnitt."
-          - text: Ich nehme wieder das 10×-Objektiv, das 40× ist kaputt.
+            info: "Das Präparat liegt noch richtig. Bei 40× siehst du einen anderen, kleineren Ausschnitt."
+          - text: "Ich nehme wieder das 10×-Objektiv, denn das 40× funktioniert nicht."
             correct: false
             info: "Das 40×-Objektiv funktioniert. Es braucht nur neue Einstellungen."
         explanation: "Nach dem Wechsel stellst du Schärfe und Licht neu ein."
@@ -178,27 +178,27 @@ blocks:
         id: nichts-erkennbar
         text: "Du hast Objektiv 40× eingeschwenkt und siehst nur ein helles, unscharfes Feld. Was machst du?"
         options:
-          - text: Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf ist.
+          - text: "Ich drehe mit dem Grobtrieb weiter, bis das Bild scharf wird."
             correct: false
             info: "Das ist gefährlich: Das Objektiv kann das Glas berühren."
-          - text: Ich schwenke das kleinste Objektiv ein, finde das Präparat und stelle dort neu scharf.
-            correct: true
-            info: "Mit dem kleinsten Objektiv findest du das Präparat wieder."
-          - text: Ich stelle nur mit dem Feintrieb nach und warte.
+          - text: "Ich öffne die Blende ganz, damit ich mehr vom Präparat sehe."
             correct: false
-            info: "Bei 40× siehst du nur einen winzigen Ausschnitt und findest das Präparat so kaum."
+            info: "Mehr Licht vergrößert den Ausschnitt nicht."
+          - text: "Ich schwenke das kleinste Objektiv ein und suche das Präparat dort."
+            correct: true
+            info: "Mit dem kleinsten Objektiv siehst du den größten Ausschnitt und findest das Präparat wieder."
         explanation: "Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an."
       - type: single-choice
         id: ben-protokoll
         text: "Ben schreibt ins Protokoll: „Bei 400-fach sehe ich weniger Zellen als bei 40-fach. Mein Mikroskop ist schlecht.“ Was stimmt?"
         options:
-          - text: Das ist normal, denn das Sichtfeld wird kleiner, und es passen weniger Zellen hinein.
-            correct: true
-            info: "Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt."
-          - text: Ben hat recht, ein gutes Mikroskop zeigt immer mehr Zellen.
+          - text: "Ben hat recht, denn ein gutes Mikroskop zeigt meistens mehr Zellen."
             correct: false
             info: "Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer."
-          - text: Ben muss die Blende zudrehen, dann sieht er wieder alle Zellen.
+          - text: "Das ist normal, denn das Sichtfeld wird kleiner und fasst weniger Zellen."
+            correct: true
+            info: "Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt."
+          - text: "Ben muss die Blende zudrehen, dann sieht er wieder mehr Zellen."
             correct: false
             info: "Die Blende ändert nur das Licht, nicht den Ausschnitt."
         explanation: "Das Sichtfeld wird mit der Vergrößerung kleiner."

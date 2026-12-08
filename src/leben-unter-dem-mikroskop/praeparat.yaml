@@ -100,27 +100,27 @@ blocks:
             source: eigene Zeichnung
             licence: "CC-BY-SA-4.0, Oliver Jägle"
         options:
-          - text: Beim Auflegen des Deckglases wurde Luft eingeschlossen.
+          - text: "Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen."
             correct: true
-            info: "Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt. Gezeichnet werden sie nicht."
-          - text: Das sind Zellen, die sich gerade teilen.
+            info: "Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt."
+          - text: "Das sind Zellen, die sich gerade geteilt haben und noch rund sind."
             correct: false
-            info: "Sich teilende Zellen liegen in der Zellschicht und haben eine Wand. Die Kreise liegen darüber."
-          - text: Das sind Öltropfen, die aus der Zwiebel austreten.
+            info: "Zellen der Zwiebelhaut sind eckig und liegen in einer Schicht. Die Kreise liegen darüber."
+          - text: "Das sind Zellkerne, die in der Zwiebelhaut besonders groß geworden sind."
             correct: false
-            info: "Ein Öltropfen wäre gelblich und nicht leer. Die Kreise sind innen hell."
+            info: "Zellkerne sind dunkel gefüllt und liegen in den Zellen. Die Kreise sind innen hell."
         explanation: "Helle Kreise mit dunklem Rand sind Luftblasen."
       - type: single-choice
         id: fleck-ort
         text: "Im Sichtfeld sitzt ein dunkler Fleck. Er bleibt an derselben Stelle, wenn du den Objektträger verschiebst. Er dreht sich mit, wenn du das Okular drehst. Wo sitzt er?"
         options:
-          - text: Im Okular, zum Beispiel als Staubkorn.
-            correct: true
-            info: "Was sich mit dem Okular dreht, sitzt im Okular. Du kannst es mit einem Tuch reinigen."
-          - text: Im Präparat, zum Beispiel als Zellkern.
+          - text: "Im Präparat, zum Beispiel als besonders dunkler Zellkern."
             correct: false
             info: "Ein Fleck im Präparat würde mit dem Objektträger wandern."
-          - text: Auf dem Deckglas, zum Beispiel als Fingerabdruck.
+          - text: "Im Okular, zum Beispiel als Staubkorn auf der Linse."
+            correct: true
+            info: "Was sich mit dem Okular dreht, sitzt im Okular."
+          - text: "Auf dem Deckglas, zum Beispiel als Fingerabdruck."
             correct: false
             info: "Ein Fleck auf dem Deckglas würde wie das Präparat wandern."
         explanation: "Der Fleck verrät seinen Ort: Er bewegt sich mit dem Teil, an dem er sitzt."
@@ -149,18 +149,18 @@ blocks:
             source: eigene Zeichnung
             licence: "CC-BY-SA-4.0, Oliver Jägle"
         options:
-          - text: Die Zellen sind schraffiert.
-            correct: true
-            info: "Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll."
-          - text: Zwei Beschriftungslinien kreuzen sich.
-            correct: true
-            info: "Beschriftungslinien sind gerade und kreuzen sich nicht."
-          - text: Die Zeichnung ist nicht bunt ausgemalt.
+          - text: "Die Zeichnung ist nicht bunt ausgemalt."
             correct: false
             info: "Biologische Zeichnungen werden nicht ausgemalt."
-          - text: Es sind nicht alle Zellen des Bildes gezeichnet.
+          - text: "Die Zellen sind schraffiert."
+            correct: true
+            info: "Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll."
+          - text: "Es sind nicht alle Zellen des Bildes gezeichnet."
             correct: false
             info: "Man zeichnet nur wenige, typische Zellen."
+          - text: "Zwei Beschriftungslinien kreuzen sich."
+            correct: true
+            info: "Beschriftungslinien sind gerade und kreuzen sich nicht."
         explanation: "Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien."
       - type: number
         id: echte-laenge
