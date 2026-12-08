@@ -55,7 +55,7 @@ aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte 
 
 ### Tierzelle und Pflanzenzelle im Vergleich
 
-Bild: Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern. Bildunterschrift: Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Sie holen aus Zucker Energie für die Zelle, wie ein Kraftwerk, das Strom liefert. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen. Beschriftungen: 1 Zellmembran, 2 Zellplasma, 3 Zellkern
+Bild: Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern. Bildunterschrift: Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Es sind viele kleine Kraftwerke: Hier wird aus Nährstoffen Energie für die Zelle frei. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen. Beschriftungen: 1 Zellmembran, 2 Zellplasma, 3 Zellkern
 
 Bild: Zeichnung einer Tierzelle: ein Oval mit gelbem Zellplasma, einem großen violetten Zellkern, dünner Zellmembran außen und einigen grauen Körperchen. Bildunterschrift: Zeichnung einer Tierzelle: Zellmembran, Zellplasma und Zellkern, aber keine Zellwand.
 

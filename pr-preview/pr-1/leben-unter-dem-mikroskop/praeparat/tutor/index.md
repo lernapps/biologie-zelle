@@ -55,10 +55,10 @@ Wie kommst du zu so einem Präparat?
 ### So stellst du das Präparat her
 
 1. Eine erwachsene Person schneidet die Zwiebel in Viertel. Du löst ein dickes, fleischiges Blatt heraus.
-2. Ziehe mit der Pinzette von der Innenseite ein hauchdünnes Häutchen ab.
+2. Ziehe mit der Pinzette von der Innenseite ein hauchdünnes Häutchen ab. Die Pinzette fasst das Häutchen, ohne es zu zerreißen.
 3. Lege es in einen Tropfen Wasser auf den Objektträger und streiche es glatt.
 4. Setze das Deckglas schräg an und lasse es langsam sinken.
-5. Sauge überschüssiges Wasser am Rand mit Filterpapier ab.
+5. Sauge überschüssiges Wasser am Rand mit Filterpapier ab, damit nichts wegschwimmt und keine Luftblasen bleiben.
 6. Schaue zuerst mit dem kleinsten Objektiv.
 
 **Warum so?** Das Häutchen ist hauchdünn, damit Licht hindurchgeht und nur eine Schicht Zellen im Bild liegt. Zellen brauchen Wasser: Trocknen sie aus, schrumpfen sie und sehen anders aus. Das Deckglas
@@ -79,6 +79,8 @@ Eine biologische Zeichnung zeigt, was wichtig ist. Dafür gelten Regeln:
 - Zeichne wenige, typische Zellen, denn so bleibt die Zeichnung klar.
 - Beschrifte mit geraden, waagerechten Linien, die sich nicht kreuzen, denn so ist klar, welches Wort zu welchem Teil gehört.
 - Schreibe darunter einen Titel und die Vergrößerung, denn so weiß jeder, was und wie groß es ist, zum Beispiel „Zwiebelhaut, 100-fach“. Das Bild ist dann 100-mal so groß wie in Wirklichkeit. Eine Länge in der Zeichnung teilst du darum durch 100, dann hast du die echte Länge.
+
+**Dunkler Fleck im Bild?** Dreh das Okular: Wandert der Fleck mit, sitzt er im Okular. Schiebe den Objektträger: Wandert er mit, sitzt er auf dem Präparat. Wandert er bei keinem von beiden mit, sitzt er im Objektiv.
 
 ### Mach es selbst
 
