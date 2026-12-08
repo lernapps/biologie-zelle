@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zelle, Gewebe, Organ, Organismus
+description: "An Pflanze und Mensch die Ebenen Zelle, Gewebe, Organ, Organsystem und Organismus ordnen."
+competencies: [organisationsebenen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie wird aus Zellen eine Pflanze?
+    blocks:
+      - type: figure
+        image: images/zoom-leiste-cm.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, hervorgehoben, mit Zeiger darüber), Millimeter (blau), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
+        caption: "Die Größenleiste. Beim Herauszoomen wandert der Zeiger von µm über mm bis cm."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Eine einzelne Zelle ist winzig. Eine Pflanze ist groß und besteht aus Millionen Zellen. Wie arbeiten die
+          Zellen zusammen? Wir zoomen heraus. Bei jedem Schritt entsteht etwas Größeres aus dem Kleineren. Jeden Schritt
+          nennt man eine **Ebene**.
+  - type: section
+    id: pflanze
+    title: Die Ebenen an einer Pflanze
+    blocks:
+      - type: figure
+        image: images/zelle-pflanze.svg
+        alt: "Schema einer Pflanzenzelle mit brauner Zellwand, großer blauer Vakuole, violettem Zellkern und grünen Chloroplasten."
+        caption: "Ebene 1: Die Zelle ist der kleinste Baustein."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: figure
+        image: images/pflanze-2-gewebe.svg
+        alt: "Viele gleiche grüne Pflanzenzellen liegen dicht nebeneinander in Reihen."
+        caption: "Ebene 2: Viele gleiche Zellen mit derselben Aufgabe bilden ein Gewebe."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Gewebe
+        explanation: Viele Zellen gleicher Art, die dieselbe Aufgabe haben.
+      - type: figure
+        image: images/pflanze-3-blatt.svg
+        alt: "Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern."
+        caption: "Ebene 3: Ein Blatt besteht aus mehreren Geweben. Es ist ein Organ."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Organ
+        explanation: Mehrere Gewebe, die zusammen eine Aufgabe erfüllen. Das Blatt macht zum Beispiel Zucker aus Licht.
+      - type: figure
+        image: images/pflanze-4-spross.svg
+        alt: "Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze."
+        caption: "Ebene 4: Stängel, Blätter und Blüten bilden zusammen den Spross. Er ist ein Organsystem."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Organsystem
+        explanation: Mehrere Organe, die zusammenarbeiten.
+      - type: figure
+        image: images/pflanze-5-pflanze.svg
+        alt: "Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber."
+        caption: "Ebene 5: Wurzel und Spross arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Organismus
+        explanation: Ein ganzes Lebewesen, in dem alle Teile zusammenarbeiten.
+  - type: section
+    id: mensch
+    title: Dieselben Ebenen beim Menschen
+    blocks:
+      - type: text
+        text: |
+          Beim Menschen ist es genauso. Muskelzellen bilden Muskelgewebe. Der Magen ist ein Organ aus mehreren Geweben.
+          Magen, Speiseröhre und Darm bilden das Verdauungssystem. Alle Organsysteme zusammen ergeben den ganzen Menschen.
+      - type: labelled-figure
+        image: images/koerper-verdauung-mit-umriss.svg
+        alt: "Umriss eines Menschen von vorn. Darin liegen die Verdauungsorgane: Speiseröhre von oben bis zum Magen, rechts im Bild der Magen, darunter der Darm in Schlingen. Marken: 1 Speiseröhre, 2 Magen, 3 Darm."
+        caption: "Das Verdauungssystem im Körper. Der Magen ist ein Organ."
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 22, text: Speiseröhre }
+          - { marker: "2", x: 59, y: 34.5, text: Magen }
+          - { marker: "3", x: 47, y: 45, text: Darm }
+        source: "eigene Zeichnung (Körperumriss aus lernapps/biologie-koerper, CC BY-SA 4.0, Oliver Jägle)"
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: ebenen-ordnen
+        text: Ordne die Ebenen von der kleinsten zur größten.
+        items:
+          - Zelle
+          - Gewebe
+          - Organ
+          - Organsystem
+          - Organismus
+        explanation: "Viele Zellen bilden ein Gewebe, mehrere Gewebe ein Organ, mehrere Organe ein Organsystem, und alle zusammen den Organismus."
+      - type: matching
+        id: beispiele-ebenen
+        text: Welche Ebene beschreibt das Beispiel aus dem Körper des Menschen?
+        pairs:
+          - left: "Eine einzelne Muskelzelle"
+            right: "Zelle"
+          - left: "Das Muskelgewebe"
+            right: "Gewebe"
+          - left: "Der Magen"
+            right: "Organ"
+          - left: "Das Verdauungssystem"
+            right: "Organsystem"
+          - left: "Der ganze Mensch"
+            right: "Organismus"
+        explanation: "Je mehr Teile zusammenarbeiten, desto höher die Ebene."
+      - type: single-choice
+        id: blatt-ebene
+        text: Ein Blatt besteht aus mehreren Geweben und macht Zucker aus Licht. Welche Ebene ist das Blatt?
+        options:
+          - text: Organ
+            correct: true
+            info: "Ein Organ besteht aus mehreren Geweben, die zusammen eine Aufgabe erfüllen."
+          - text: Gewebe
+            correct: false
+            info: "Ein Gewebe besteht nur aus Zellen gleicher Art. Das Blatt hat mehrere Gewebe."
+          - text: Organsystem
+            correct: false
+            info: "Ein Organsystem besteht aus mehreren Organen. Ein Blatt ist nur ein Organ des Sprosses."
+        explanation: "Das Blatt vereint mehrere Gewebe und erfüllt eine Aufgabe. Darum ist es ein Organ."
+      - type: true-false
+        id: organ-zellen
+        text: "Ein Organ besteht aus Zellen, aber nicht aus Geweben."
+        answer: false
+        explanation: "Zellen bilden Gewebe, und mehrere Gewebe bilden ein Organ. Ein Organ besteht also aus Geweben."
+      - type: number
+        id: ebenen-dazwischen
+        text: Wie viele Ebenen liegen zwischen der Zelle und dem Organismus? Tippe die Zahl.
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - {
+              answer: 5,
+              message: "Das sind alle Ebenen mit Zelle und Organismus. Gefragt ist nur, was dazwischen liegt.",
+            }
+          - { answer: 4, message: "Zähle nur die Ebenen zwischen den beiden, ohne Zelle und ohne Organismus." }
+        hint: Zähle die Ebenen auf, ohne die erste und die letzte.
+        explanation: "Dazwischen liegen Gewebe, Organ und Organsystem, also drei Ebenen."
+  - type: section
+    id: rueckblick
+    title: Rückblick auf das Kapitel
+    blocks:
+      - type: note
+        title: Das kannst du jetzt
+        blocks:
+          - type: text
+            text: |
+              Du kannst Tierzelle und Pflanzenzelle vergleichen. Du kannst die Ebenen Zelle, Gewebe, Organ, Organsystem und
+              Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen der Ebene darunter.

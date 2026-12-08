@@ -138,3 +138,14 @@ blocks:
             }
         hint: Rechne Okular mal Objektiv.
         explanation: "10 · 10 = 100. Unter die Zeichnung schreibst du: Zwiebelhaut, 100-fach."
+  - type: section
+    id: rueckblick
+    title: Rückblick auf das Kapitel
+    blocks:
+      - type: note
+        title: Das kannst du jetzt
+        blocks:
+          - type: text
+            text: |
+              Du kannst sagen, was ein Lebewesen ist. Du kennst die Teile des Mikroskops und stellst scharf. Du stellst
+              ein Zwiebelhaut-Präparat her und zeichnest es nach Regeln. Als Nächstes vergleichst du Zellen von Pflanze und Tier.
