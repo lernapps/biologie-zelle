@@ -121,6 +121,7 @@ blocks:
         id: pflanzenzelle-benennen
         text: Ordne jedem Teil der Pflanzenzelle seinen Namen zu.
         pairsFrom: material
+        distractors: [Zellsaft, Mitochondrium]
         material:
           - type: labelled-figure
             image: images/zelle-pflanze.svg
@@ -137,53 +138,53 @@ blocks:
             licence: "CC-BY-SA-4.0, Oliver Jägle"
         explanation: "Die Zellwand liegt ganz außen. Die große Vakuole füllt die Mitte, und der Zellkern liegt am Rand."
       - type: single-choice
-        id: punkte-deuten
-        text: Auf dem Foto der Mundschleimhaut liegt in jeder Zelle ein dunkler Punkt. Was ist das?
+        id: tom-kern
+        text: "Tom schaut das Zwiebelfoto an. Er sagt: „In den Zellen ohne dunklen Fleck fehlt der Zellkern. Die Zellen sind tot.“ Was stimmt?"
         material:
           - type: figure
-            image: images/mundschleimhaut.jpg
-            alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt."
-            caption: Zellen aus der Mundschleimhaut.
-            source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
-            licence: "CC-BY-SA-3.0, Mulletsrokk, verkleinert"
+            image: images/zwiebel-40x-foto.jpg
+            alt: "Mikrofoto von Zwiebelhaut, stark vergrößert: lange, eckige Zellen mit dunklen Zellwänden. Nur in einigen Zellen liegt ein dunkler, runder Fleck."
+            caption: Zwiebelhaut, stark vergrößert.
+            source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
+            licence: "CC-BY-2.0, loganrickert, verkleinert"
         options:
-          - text: Der Zellkern
+          - text: Der Kern liegt dort vor oder hinter der scharfen Ebene, denn jede lebende Zelle hat einen.
             correct: true
-            info: "Jede dieser Zellen hat genau einen Kern. Auch Tierzellen haben also einen Zellkern."
-          - text: Ein Chloroplast
+            info: "Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild."
+          - text: Tom hat recht, denn Zellen ohne sichtbaren Fleck sind tot.
             correct: false
-            info: "Chloroplasten sind grün und kommen nur in Pflanzenzellen vor. Diese Zellen sind rosa und stammen von einem Tier."
-          - text: Eine Luftblase
+            info: "Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle."
+          - text: Die Zellen ohne Fleck sind Tierzellen, die haben keinen Kern.
             correct: false
-            info: "Luftblasen sind Kreise mit dunklem Rand und hellem Innern, außerhalb der Zellen. Die Punkte hier liegen in den Zellen und sind dunkel gefüllt."
-        explanation: "Die dunklen Punkte sind die Zellkerne. Tierzellen haben einen Zellkern, aber keine Zellwand und keine Chloroplasten."
+            info: "Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen."
+        explanation: "Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen."
       - type: single-choice
         id: kartoffel-gruen
-        text: "Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der grünen Schale?"
+        text: "Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der Schale?"
         options:
-          - text: Die Zellen haben jetzt eine Zellwand bekommen.
+          - text: Im Licht bilden sich dort Chloroplasten, die Schale wird grün.
+            correct: true
+            info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden."
+          - text: Die Kartoffel nimmt grünen Farbstoff aus der Luft auf.
+            correct: false
+            info: "Die Farbe entsteht in den Zellen selbst, nicht aus der Luft."
+          - text: Die Zellen haben eine Zellwand bekommen und sind darum grün.
             correct: false
             info: "Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten."
-          - text: Im Licht entstehen dort Chloroplasten, sie machen die Schale grün.
-            correct: true
-            info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden. Im Dunkeln der Erde gibt es sie nicht."
-          - text: Die Kartoffel ist keine richtige Pflanze mehr, sondern ein Tier geworden.
-            correct: false
-            info: "Eine Pflanze wird nicht zum Tier."
-        explanation: "Chloroplasten bilden sich nur dort, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen."
+        explanation: "Chloroplasten bilden sich, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen."
       - type: single-choice
         id: zelle-bestimmen
         text: "Unter dem Mikroskop siehst du eine Zelle mit fester Wand und großer Vakuole, aber ohne grüne Körperchen. Lena sagt: „Das ist eine Tierzelle, weil nichts grün ist.“ Was stimmt?"
         options:
-          - text: Lena hat recht. Ohne grüne Körperchen ist es immer eine Tierzelle.
-            correct: false
-            info: "Tierzellen haben keine Zellwand. Diese Zelle hat eine, also ist es eine Pflanzenzelle."
-          - text: Es ist eine Pilzzelle, weil sie keine Chloroplasten hat.
-            correct: false
-            info: "Pilze haben auch eine Zellwand, aber keine große Vakuole wie hier. Pflanzenzelle ist die bessere Antwort."
-          - text: Es ist eine Pflanzenzelle, zum Beispiel aus der Zwiebelhaut. Ohne Licht gibt es keine Chloroplasten.
+          - text: Es ist eine Pflanzenzelle aus einem Teil ohne Licht, zum Beispiel aus der Zwiebel.
             correct: true
-            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle."
+            info: "Zellwand und große Vakuole zeigen eine Pflanzenzelle. Ohne Licht gibt es keine Chloroplasten."
+          - text: Lena hat recht, denn ohne grüne Körperchen ist es eine Tierzelle.
+            correct: false
+            info: "Tierzellen haben keine Zellwand. Diese Zelle hat eine."
+          - text: Man kann es nicht sagen, denn die Farbe ist das einzige Merkmal.
+            correct: false
+            info: "Die Farbe ist nur ein Merkmal. Wand und Vakuole sagen mehr."
         explanation: "Zellwand und große Vakuole entscheiden, nicht die Farbe."
       - type: number
         id: zellen-pro-mm

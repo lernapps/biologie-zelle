@@ -53,18 +53,21 @@ Nur Deutsch. Keine Sprachausgabe.
 
 ## Exercise patterns
 
-Jede Seite endet mit `uebung`, 4-6 Aufgaben, mindestens eine `number` (Zahl tippen, `mistakes` für typische Fehler) und
-eine Aufgabe, die Gründe verlangt. Jede falsche Option hat ein `info` mit Fehlvorstellung und Grund.
-- Prüfen am Fall: `multiple-choice`/`single-choice`/`true-false`, Beispiel `kennzeichen` → `lebewesen-auswahl`, `wolke-pruefen`.
-- Teile benennen: `labelled-figure` (Legende) in der Erklärung, in der Aufgabe `matching` mit `pairsFrom: material`
-  und `legend: false`, Beispiel `mikroskop` → `teile-benennen`, `tierzelle-pflanzenzelle` → `pflanzenzelle-benennen`.
-- Schritte/Ebenen ordnen: `ordering` (ordering+ noch nicht verfügbar, dann vermerkt), Beispiel `praeparat` → `praeparat-schritte`, `ebenen` → `ebenen-ordnen`.
-- Fehler finden: `multiple-choice` mit Bild als `material`, Beispiel `praeparat` → `zeichenfehler`.
-- Am Modell beobachten: Übung nach der Komponente `MikroskopZoom`, Beispiel `mikroskop` → `ausschnitt-40x`.
-- Vergleichen: `table` Tierzelle/Pflanzenzelle auf `tierzelle-pflanzenzelle`.
-- Rechnen mit Größen: Zellen im Sichtfeld (`zellen-im-sichtfeld`), echte Länge aus Zeichnung (`echte-laenge`), Zellen pro mm (`zellen-pro-mm`).
-Typische Fehlvorstellungen in den Rückmeldungen: „Pflanzen leben nicht" (bewegen sich nicht), „Tierzellen haben keinen Kern",
-„alle Pflanzenzellen haben Chloroplasten", „Wachsen und Bewegen genügt für Leben", „Gewebe = Organ".
+Jede Seite endet mit `uebung`, 4-6 Aufgaben, gemischte Typen (mindestens ein `matching` mit `distractors` oder eine `number`),
+mindestens die Hälfte Anwenden, Erklären oder Deuten (Nachtrag 4). Falsche Optionen sind echte Kinder-Fehlvorstellungen, ähnlich
+lang wie die richtige und im Ton gleich; die Position der richtigen Option wechselt. Jede falsche Option hat ein `info`.
+- Beobachtung deuten / Fehler finden: `single-choice` oder `multiple-choice` mit Foto oder Zeichnung als `material`, z. B.
+  `praeparat` → `kreise-deuten`, `fleck-ort`, `zeichenfehler`; `tierzelle-pflanzenzelle` → `tom-kern`.
+- Vorhersage / Fall: `kennzeichen` → `keimling`, `hefe-teig`, `fremdes-ding`; `tierzelle-pflanzenzelle` → `kartoffel-gruen`, `zelle-bestimmen`;
+  `ebenen` → `moehre`, `raupen-folge`; `mikroskop` → `zu-dunkel`, `nichts-erkennbar`, `ben-protokoll`.
+- Regel auf Daten anwenden: `kennzeichen` → `lebewesen-zaehlen` (`number` mit Tabelle als `material`).
+- Teile benennen: `labelled-figure` (Legende) in der Erklärung, in der Aufgabe `matching` mit `pairsFrom: material`,
+  `legend: false` und `distractors`: `mikroskop` → `teile-benennen`, `tierzelle-pflanzenzelle` → `pflanzenzelle-benennen`.
+- Versuch planen (Vermutung, Variable, Kontrolle, Ergebnis): `praeparat` → `versuch-planen` (`matching`).
+- Ebenen ordnen und zuordnen: `ebenen` → `ebenen-ordnen` (`ordering`, ordering+ vermerkt), `beispiele-ebenen` (`matching`).
+- Rechnen mit Größen: `zellen-im-sichtfeld`, `echte-laenge`, `zellen-pro-mm`.
+Typische Fehlvorstellungen: „Pflanzen reagieren nicht auf Licht", „Tierzellen haben keinen Kern", „grün = Pflanzenzelle",
+„Wachsen und Bewegen genügt für Leben", „Gewebe = Organ", „stärkere Vergrößerung zeigt mehr".
 
 ## Figures
 

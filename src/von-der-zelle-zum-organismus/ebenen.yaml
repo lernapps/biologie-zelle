@@ -117,33 +117,33 @@ blocks:
             right: "Organismus"
         explanation: "Je mehr Teile zusammenarbeiten, desto höher die Ebene."
       - type: single-choice
-        id: blatt-ebene
-        text: "Zwei Kinder streiten. Mia sagt: „Ein Blatt ist ein Gewebe.“ Jona sagt: „Ein Blatt ist ein Organ.“ Wer hat recht?"
+        id: moehre
+        text: "Eine Möhre ist die Wurzel der Möhrenpflanze. Sie besteht aus Speichergewebe, Leitungsbahnen und einer Haut. Auf welcher Ebene steht die Möhre?"
         options:
-          - text: Jona. Das Blatt besteht aus verschiedenen Geweben, die zusammenarbeiten.
+          - text: Organ, denn mehrere Gewebe arbeiten zusammen.
             correct: true
-            info: "Im Blatt arbeiten zum Beispiel die Haut, das grüne Blattgewebe und Leitungsbahnen zusammen. Das macht es zum Organ."
-          - text: Mia. Das Blatt besteht nur aus grünen Zellen.
+            info: "Eine Wurzel hat mehrere Gewebe mit gemeinsamer Aufgabe. Das ist ein Organ."
+          - text: Gewebe, denn sie besteht aus vielen Zellen.
             correct: false
-            info: "Im Blatt gibt es verschiedene Zellarten und Gewebe. Ein Gewebe besteht nur aus Zellen gleicher Art."
-          - text: Keiner. Ein Blatt ist ein Organsystem.
+            info: "Alles besteht aus vielen Zellen. Ein Gewebe besteht nur aus gleichartigen Zellen."
+          - text: Organismus, denn sie lebt und wächst.
             correct: false
-            info: "Ein Organsystem besteht aus mehreren Organen. Ein Blatt ist nur ein Organ des Sprosssystems."
-        explanation: "Das Blatt vereint mehrere Gewebe. Darum ist es ein Organ."
+            info: "Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze."
+        explanation: "Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ."
       - type: single-choice
-        id: atmung-ebene
-        text: "Das Atmungssystem besteht aus Nase, Luftröhre und Lunge. Mia sagt: „Das ist ein Organ.“ Stimmt das?"
+        id: raupen-folge
+        text: "Raupen fressen alle Blätter einer Sonnenblume ab. Was ist die Folge für die Pflanze?"
         options:
-          - text: Ja. Alles, was zusammenarbeitet, ist ein Organ.
-            correct: false
-            info: "Ein Organ besteht aus Geweben. Was aus mehreren Organen besteht, ist ein Organsystem."
-          - text: Nein. Es sind mehrere Organe, die zusammenarbeiten. Das ist ein Organsystem.
+          - text: Ein Organ fehlt. Die Pflanze bildet weniger Zucker und wächst schlecht.
             correct: true
-            info: "Lunge, Luftröhre und Nase sind einzelne Organe. Zusammen bilden sie das Organsystem."
-          - text: Nein. Es ist ein Gewebe, denn es besteht aus Zellen.
+            info: "Blätter machen mit Licht Traubenzucker. Ohne sie fehlt die Nahrung für die ganze Pflanze."
+          - text: Nur die Blattzellen sind betroffen. Der Rest merkt nichts.
             correct: false
-            info: "Alles besteht aus Zellen. Ein Gewebe besteht aus gleichen Zellen, das Atmungssystem aus verschiedenen Organen."
-        explanation: "Mehrere Organe, die gemeinsam eine Aufgabe erfüllen, bilden ein Organsystem."
+            info: "Die Ebenen hängen zusammen. Fehlt ein Organ, leidet der ganze Organismus."
+          - text: Die Wurzel übernimmt sofort die Arbeit der Blätter.
+            correct: false
+            info: "Die Wurzel nimmt Wasser auf, sie bildet keinen Zucker mit Licht."
+        explanation: "Die Ebenen arbeiten zusammen. Fehlt ein Organ, hat der ganze Organismus ein Problem."
   - type: section
     id: rueckblick
     title: Rückblick auf das Kapitel

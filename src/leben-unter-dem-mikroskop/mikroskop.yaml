@@ -129,6 +129,7 @@ blocks:
         id: teile-benennen
         text: Ordne jedem Teil des Mikroskops seinen Namen zu.
         pairsFrom: material
+        distractors: [Tubus, Kondensor]
         material:
           - type: labelled-figure
             image: images/mikroskop-schema.svg
@@ -161,18 +162,18 @@ blocks:
         explanation: "0,45 : 0,3 = 1,5. Je stärker die Vergrößerung, desto kleiner das Sichtfeld und desto weniger Zellen siehst du."
       - type: single-choice
         id: zu-dunkel
-        text: "Selin hat ein scharfes, aber dunkles Bild. Sie dreht am Objektivrevolver, damit es heller wird. Was sagst du ihr?"
+        text: "Bei 10× ist dein Bild scharf. Du schwenkst auf 40× und lässt alles andere stehen. Das Bild ist unscharf und dunkler. Was machst du?"
         options:
-          - text: Das ändert die Helligkeit nicht. Stelle die Blende oder die Lampe nach.
+          - text: Ich stelle mit dem Feintrieb nach und öffne die Blende etwas.
             correct: true
-            info: "Die Blende lässt Licht durch das Präparat, die Lampe macht Licht. Ein anderes Objektiv ändert die Vergrößerung."
-          - text: Gute Idee, ein stärkeres Objektiv macht jedes Bild heller.
+            info: "Bei jedem Objektiv liegt die scharfe Stelle woanders, und das stärkere Objektiv lässt weniger Licht ankommen."
+          - text: Ich lege das Präparat neu auf, es ist verrutscht.
             correct: false
-            info: "Ein stärkeres Objektiv zeigt einen kleineren Ausschnitt und lässt oft sogar weniger Licht ankommen."
-          - text: Dreh lieber am Grobtrieb, dann wird es heller.
+            info: "Das Präparat liegt noch richtig. Bei 40× zeigt das Sichtfeld nur einen anderen, kleineren Ausschnitt."
+          - text: Ich nehme wieder das 10×-Objektiv, das 40× ist kaputt.
             correct: false
-            info: "Der Grobtrieb ändert nur die Schärfe, nicht die Helligkeit."
-        explanation: "Für die Helligkeit sind Blende und Lampe zuständig."
+            info: "Das 40×-Objektiv funktioniert. Es braucht nur neue Einstellungen."
+        explanation: "Nach dem Wechsel stellst du Schärfe und Licht neu ein."
       - type: single-choice
         id: nichts-erkennbar
         text: "Du hast Objektiv 40× eingeschwenkt und siehst nur ein helles, unscharfes Feld. Was machst du?"
@@ -188,19 +189,19 @@ blocks:
             info: "Bei 40× siehst du nur einen winzigen Ausschnitt und findest das Präparat so kaum."
         explanation: "Beginne immer mit dem kleinsten Objektiv. Beim starken Objektiv fasst du nur den Feintrieb an."
       - type: single-choice
-        id: grobtrieb-warum
-        text: Warum stellst du bei Objektiv 40× nur mit dem Feintrieb scharf?
+        id: ben-protokoll
+        text: "Ben schreibt ins Protokoll: „Bei 400-fach sehe ich weniger Zellen als bei 40-fach. Mein Mikroskop ist schlecht.“ Was stimmt?"
         options:
-          - text: Der Grobtrieb ist bei starken Objektiven kaputt.
-            correct: false
-            info: "Der Grobtrieb funktioniert immer. Er bewegt aber in zu großen Schritten."
-          - text: Der Feintrieb vergrößert stärker als der Grobtrieb.
-            correct: false
-            info: "Beide Räder ändern nur die Schärfe. Die Vergrößerung kommt von Okular und Objektiv."
-          - text: Das Objektiv ist dem Präparat sehr nah. Der Grobtrieb könnte es berühren.
+          - text: Das ist normal, denn das Sichtfeld wird kleiner, und es passen weniger Zellen hinein.
             correct: true
-            info: "Der Grobtrieb bewegt in großen Schritten. Beim starken Objektiv ist der Abstand winzig, und das Objektiv kann das Glas berühren."
-        explanation: "Der Feintrieb bewegt in winzigen Schritten."
+            info: "Je stärker die Vergrößerung, desto kleiner der sichtbare Ausschnitt."
+          - text: Ben hat recht, ein gutes Mikroskop zeigt immer mehr Zellen.
+            correct: false
+            info: "Ein gutes Mikroskop zeigt bei starker Vergrößerung weniger Zellen, dafür größer."
+          - text: Ben muss die Blende zudrehen, dann sieht er wieder alle Zellen.
+            correct: false
+            info: "Die Blende ändert nur das Licht, nicht den Ausschnitt."
+        explanation: "Das Sichtfeld wird mit der Vergrößerung kleiner."
   - type: section
     id: ausblick
     title: Wie geht es weiter?
