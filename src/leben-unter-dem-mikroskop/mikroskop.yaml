@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Mikroskop kennenlernen
+description: "Die Teile eines Lichtmikroskops benennen und ein Präparat mit dem kleinsten Objektiv scharf stellen."
+competencies: [mikroskopieren]
+blocks:
+  - type: section
+    id: einstieg
+    title: Schau genau hin
+    blocks:
+      - type: text
+        text: |
+          Ein Haar ist etwa 0,1 mm dick. Dinge, die kleiner sind, erkennst du mit bloßen Augen kaum noch einzeln. Lebewesen
+          bestehen aus **Zellen**, den kleinsten Bausteinen. Viele Zellen sind nur 0,01 mm bis 0,1 mm groß. Für 0,01 mm sagt
+          man auch 10 µm (Mikrometer). 1 mm sind 1000 µm. Solche Zellen siehst du nur mit einem **Mikroskop**.
+      - type: figure
+        image: images/zoom-leiste-mm.svg
+        alt: "Eine Größenleiste mit vier Abschnitten nebeneinander: Zentimeter (orange), Millimeter (blau, hervorgehoben, mit Zeiger darüber), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
+        caption: "Die Größenleiste. Sie zeigt, in welcher Größe du gerade schaust: cm (orange), mm (blau), µm (violett, ein Tausendstel Millimeter). Der Zeiger steht auf der aktuellen Größe, hier auf mm. Das grüne Kästchen brauchst du erst später."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: labelled-figure
+        image: images/mikroskop-schema.svg
+        alt: "Ein Lichtmikroskop von der Seite mit zehn Marken. 1 Okular oben, 2 Tubus, 3 Objektivrevolver mit drei Objektiven, 4 das eingeschwenkte Objektiv, 5 Objekttisch mit dem Objektträger, 6 Blende unter dem Tisch, 7 Grobtrieb, das große Rad, 8 Feintrieb, das kleine Rad, 9 Stativ als Säule hinten, 10 Lampe unten im Fuß."
+        caption: Ein Lichtmikroskop von der Seite.
+        legend: true
+        labels:
+          - { marker: "1", x: 42.5, y: 7.5, text: Okular }
+          - { marker: "2", x: 42.5, y: 21.1, text: Tubus }
+          - { marker: "3", x: 42.5, y: 32.7, text: Objektivrevolver }
+          - { marker: "4", x: 42.5, y: 40.4, text: Objektiv }
+          - { marker: "5", x: 38.8, y: 54.8, text: Objekttisch }
+          - { marker: "6", x: 42.5, y: 62, text: Blende }
+          - { marker: "7", x: 71, y: 64.3, text: Grobtrieb (großes Rad) }
+          - { marker: "8", x: 71, y: 76.4, text: Feintrieb (kleines Rad) }
+          - { marker: "9", x: 71, y: 42.9, text: Stativ }
+          - { marker: "10", x: 42.5, y: 84.1, text: Lampe }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Mikroskop
+        explanation: Ein Gerät, das sehr kleine Dinge stark vergrößert zeigt.
+      - type: definition
+        term: Mikrometer
+        explanation: Eine sehr kleine Länge. 1 µm ist ein Tausendstel Millimeter.
+      - type: definition
+        term: Okular
+        explanation: Die Linse, in die du hineinschaust. Sie vergrößert das Bild noch einmal.
+      - type: definition
+        term: Objektiv
+        explanation: Die Linse über dem Präparat. Das Mikroskop hat meist drei Objektive mit verschiedener Stärke.
+  - type: section
+    id: teile
+    title: Die Teile und ihre Aufgaben
+    blocks:
+      - type: text
+        text: |
+          - **Okular und Tubus: eine Linse oben, darunter ein Rohr.** Du schaust hinein. Das Okular vergrößert 10-fach. *Warum so?* Eine Glaslinse ist in der Mitte dick und lenkt Licht so, dass Dinge größer aussehen, wie bei einer Lupe. Das Mikroskop hat zwei Linsen hintereinander und vergrößert darum stärker. Das Rohr hält den Abstand fest.
+          - **Objektivrevolver mit drei Objektiven: kurz, mittel, lang. Je länger das Objektiv, desto stärker.** Du schwenkst ein Objektiv ein: 4×, 10× oder 40×. *Warum so?* Ein schwaches Objektiv zeigt viel und hilft beim Finden. Ein starkes zeigt wenig, aber groß, wie wenn du mit der Nase dicht an ein Blatt gehst: viele Einzelheiten, aber nur ein kleines Stück. Es lässt auch weniger Licht durch und hat eine andere scharfe Stelle: Nach dem Wechsel stellst du neu scharf und öffnest die Blende weiter. Mit der drehbaren Scheibe wechselst du schnell.
+          - **Objekttisch mit Klammern: eine flache Platte mit einem Loch in der Mitte.** Hier liegt der Objektträger. *Warum so?* Durch das Loch kommt das Licht von unten zum Präparat. Die Klammern halten das Glas fest. Sonst wackelt das Bild schon bei kleiner Berührung.
+          - **Blende: ein Ring mit verstellbarer Öffnung unter dem Tisch.** Sie lässt viel oder wenig Licht durch. *Warum so?* Zellen sind fast durchsichtig. Zu viel Licht lässt sie verschwinden, zu wenig macht das Bild dunkel.
+          - **Grobtrieb (großes Rad) und Feintrieb (kleines Rad).** Sie bewegen den Tisch nach oben oder unten, bis das Bild scharf ist. *Warum so?* Das große Rad bewegt in großen Schritten, das geht schnell. Das kleine Rad bewegt in winzigen Schritten und stellt genau scharf.
+          - **Lampe im Fuß und Stativ als Säule.** Die Lampe leuchtet von unten durch das Präparat. Das Stativ trägt alles. *Warum so?* Das Licht geht durch das Präparat in dein Auge, darum muss ein Präparat dünn sein. Der schwere Fuß verhindert Wackeln.
+      - type: definition
+        term: Objektträger
+        explanation: Eine kleine, flache Glasplatte. Das Präparat liegt darauf.
+      - type: definition
+        term: Präparat
+        explanation: Das, was du unter dem Mikroskop ansiehst, zum Beispiel ein dünnes Stück Zwiebelhaut.
+  - type: section
+    id: ausprobieren
+    title: Stelle selbst scharf
+    blocks:
+      - type: text
+        text: |
+          Das Mikroskop vergrößert in zwei Schritten: Okular mal Objektiv. Mit Okular 10× und Objektiv 10× siehst du das
+          Bild 10 · 10 = 100-fach vergrößert. Je stärker, desto kleiner der Ausschnitt: bei 100-fach siehst du 1,8 mm, bei 400-fach nur 0,45 mm. Unten liegt ein Zwiebelhaut-Präparat. Du siehst einen runden Ausschnitt: das
+          **Sichtfeld**. Die violetten Punkte sind die Zellkerne, die Steuerzentren der Zellen. Beginne mit dem kleinsten Objektiv. Am echten Mikroskop
+          stellst du erst mit dem Grobtrieb grob scharf und dann mit dem Feintrieb fein. Dabei schaust du ins Okular und
+          drehst den Tisch nach unten, vom Präparat weg, nie nach oben darauf zu, sonst stößt das Objektiv ans Glas. Hier im Modell gibt es nur den Feintrieb. Trage ein Mikroskop immer mit
+          zwei Händen. Probiere dann alle drei Objektive aus. Achte auf den Ausschnitt, auf die
+          Zellen und auf den schwarzen Balken im Bild.
+      - type: definition
+        term: Sichtfeld
+        explanation: Der runde Ausschnitt, den du im Mikroskop siehst.
+      - type: vue-component
+        component: MikroskopZoom
+        props:
+          eyepiece: 10
+          objectives: [4, 10, 40]
+          objectiveLabel: Objektiv wählen
+          focusLabel: Feintrieb drehen (Schärfe einstellen)
+          magnificationText: "Gesamtvergrößerung: {n}-fach"
+          fieldText: "Sichtfeld: {w} breit"
+          scaleText: "Der schwarze Balken unten links im Bild ist in Wirklichkeit {l} lang."
+          sharpText: Das Bild ist scharf.
+          tooLowText: Das Bild ist unscharf. Drehe den Regler ein Stück nach rechts.
+          tooHighText: Das Bild ist unscharf. Drehe den Regler ein Stück nach links.
+          ruleText: "Tipp: Beginne immer mit dem kleinsten Objektiv. Mit dem starken Objektiv findest du das Präparat sonst kaum."
+          unitNames: [Zentimeter, Millimeter, Mikrometer]
+          barLabel: "Größenleiste: Das Bild zeigt gerade Größen im Bereich {unit}."
+          pictureLabel: "Zwiebelhaut-Zellen im Sichtfeld des Mikroskops. Längliche Zellen liegen wie Backsteine, jede hat einen runden Zellkern."
+        nojs: |
+          Ein virtuelles Mikroskop zeigt Zwiebelhaut-Zellen. Mit dem Objektiv 4× (Gesamtvergrößerung 40-fach) siehst du
+          etwa 4,5 mm und sehr viele kleine Zellen. Mit 10× (100-fach) siehst du 1,8 mm und weniger, größere Zellen.
+          Mit 40× (400-fach) siehst du 0,45 mm und nur wenige große Zellen mit Zellkern. Ein starkes Objektiv zeigt
+          also einen kleineren Ausschnitt größer. Stelle immer zuerst mit dem kleinsten Objektiv scharf.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: teile-benennen
+        text: Ordne jedem Teil des Mikroskops seinen Namen zu.
+        pairsFrom: material
+        distractors: [Spiegelring, Lupe]
+        material:
+          - type: labelled-figure
+            image: images/mikroskop-schema.svg
+            alt: "Ein Lichtmikroskop von der Seite mit acht Marken: 1 oben am Tubus, 2 unter dem Tubus über dem Präparat, 3 an der Platte mit dem Objektträger, 4 unter der Platte, 5 großes Rad an der Säule, 6 kleines Rad an der Säule, 7 die Säule hinten, 8 unten im Fuß."
+            legend: false
+            labels:
+              - { marker: "1", x: 42.5, y: 7.5, text: Okular }
+              - { marker: "2", x: 42.5, y: 40.4, text: Objektiv }
+              - { marker: "3", x: 38.8, y: 54.8, text: Objekttisch }
+              - { marker: "4", x: 42.5, y: 62, text: Blende }
+              - { marker: "5", x: 71, y: 64.3, text: Grobtrieb }
+              - { marker: "6", x: 71, y: 76.4, text: Feintrieb }
+              - { marker: "7", x: 71, y: 42.9, text: Stativ }
+              - { marker: "8", x: 42.5, y: 84.1, text: Lampe }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        explanation: "Du schaust durch das Okular. Das Objektiv sitzt über dem Präparat. Das große Rad ist der Grobtrieb, das kleine der Feintrieb."
+      - type: number
+        id: zellen-im-sichtfeld
+        text: "Bei 100-fach ist das Sichtfeld 1,8 mm breit. Eine Zwiebelzelle ist 0,3 mm lang, also passen 6 solche Zellen in die Breite. Das Sichtfeld bei 400-fach ist 0,45 mm breit. Wie viele solche Zellen passen jetzt in die Breite? Tippe die Zahl, mit Komma."
+        answer: 1.5
+        tolerance: 0.1
+        mistakes:
+          - {
+              answer: 24,
+              message: "Du hast 6 mal 4 gerechnet. Bei stärkerer Vergrößerung passen weniger Zellen ins Sichtfeld, nicht mehr.",
+            }
+          - { answer: 6, message: "Das ist der Wert bei 100-fach. Das Sichtfeld wird bei 400-fach kleiner." }
+        hint: "Wie oft passen 0,3 mm in 0,45 mm?"
+        explanation: "0,45 : 0,3 = 1,5. Je stärker die Vergrößerung, desto kleiner das Sichtfeld und desto weniger Zellen siehst du."
+      - type: single-choice
+        id: zu-dunkel
+        text: "Bei 10× ist dein Bild scharf. Du schwenkst auf 40× und lässt alles andere stehen. Das Bild ist unscharf und dunkler. Was machst du?"
+        options:
+          - text: "Ich stelle mit dem Feintrieb nach und öffne die Blende etwas."
+            correct: true
+            info: "Bei jedem Objektiv liegt die scharfe Stelle woanders, und das stärkere Objektiv lässt weniger Licht ankommen."
+          - text: "Ich lege das Präparat neu auf, denn es ist bestimmt verrutscht."
+            correct: false
+            info: "Das Präparat liegt noch richtig. Bei 40× siehst du einen anderen, kleineren Ausschnitt."
+          - text: "Ich nehme wieder das 10×-Objektiv, denn das 40× funktioniert nicht."
+            correct: false
+            info: "Das 40×-Objektiv funktioniert. Es braucht nur neue Einstellungen."
+        explanation: "Nach dem Wechsel stellst du Schärfe und Licht neu ein."
+      - type: number
+        id: objektiv-erkennen
+        text: "Auf einem Foto vom Mikroskopbild passt eine Zwiebelzelle von 0,3 mm Länge genau 6-mal in die Breite des Sichtfelds. Welches Objektiv war eingeschwenkt? Tippe nur die Zahl vor dem ×."
+        answer: 10
+        tolerance: 0
+        mistakes:
+          - { answer: 4, message: "Bei 4× ist das Sichtfeld 4,5 mm breit. Dort passen 15 solche Zellen hinein." }
+          - {
+              answer: 40,
+              message: "Bei 40× ist das Sichtfeld nur 0,45 mm breit. Dort passen 1,5 solche Zellen hinein.",
+            }
+        hint: "Rechne 6 mal 0,3 mm. Welches Sichtfeld hat diese Breite?"
+        explanation: "6 · 0,3 mm = 1,8 mm. So breit ist das Sichtfeld bei Objektiv 10×."
+      - type: single-choice
+        id: muenze
+        text: "Ein Kind will eine Münze unter dem Mikroskop ansehen. Sie liegt auf dem Objekttisch, aber das Bild bleibt schwarz. Woran liegt das?"
+        options:
+          - text: Das Licht kommt von unten und geht durch das Präparat. Durch Metall geht es nicht.
+            correct: true
+            info: "Dieses Mikroskop durchleuchtet Dinge. Darum müssen Präparate dünn und durchsichtig sein."
+          - text: Das Kind hat die Blende zu weit geöffnet, darum ist alles schwarz.
+            correct: false
+            info: "Eine offene Blende macht das Bild eher heller. Hier fehlt das Licht von unten."
+          - text: Die Münze ist zu klein für das Objektiv, es kann sie nicht erkennen.
+            correct: false
+            info: "Auch kleine Dinge sieht ein Mikroskop. Es braucht nur Licht durch das Objekt."
+        explanation: "Der Bau mit der Lampe unten verlangt dünne, durchsichtige Präparate."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Du kannst jetzt ein Mikroskop einstellen. Auf der nächsten Seite stellst du selbst ein Präparat aus
+              Zwiebelhaut her und zeichnest, was du siehst.

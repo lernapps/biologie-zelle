@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/zellen
+title: "Die Zelle: Zoom ins Lebendige"
+intro: |
+  Woran erkennst du, ob etwas lebt? Alle Lebewesen bestehen aus Zellen, die man nur mit dem Mikroskop sieht. Du lernst,
+  Lebewesen zu erkennen, ein Mikroskop zu benutzen und Zellen zu zeichnen. Dann vergleichst du Zellen von Pflanze und Tier
+  und siehst, wie aus vielen Zellen ein ganzes Lebewesen wird.
+languages: [de]
+chapters: [leben-unter-dem-mikroskop, von-der-zelle-zum-organismus]

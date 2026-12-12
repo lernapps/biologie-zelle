@@ -1,0 +1,174 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ist eine Kerze lebendig?
+description: "An den sechs Kennzeichen des Lebendigen erklären, ob etwas ein Lebewesen ist."
+competencies: [kennzeichen-des-lebendigen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Lebt die Kerze?
+    blocks:
+      - type: figure
+        image: images/kerze.svg
+        alt: "Eine brennende Kerze mit gelb-oranger Flamme, herabgelaufenen Wachstropfen und einem blauen Halter."
+        caption: Eine brennende Kerze.
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Die Flamme tanzt. Die Kerze wird beim Brennen kleiner und gibt Wärme ab. Sie scheint zu „arbeiten“. Ist sie
+          also lebendig? Denke kurz nach und halte deine Vermutung fest. Prüfe sie dann mit den Kennzeichen.
+  - type: section
+    id: kennzeichen
+    title: Die sechs Kennzeichen des Lebendigen
+    blocks:
+      - type: definition
+        term: Kennzeichen des Lebendigen
+        explanation: Eigenschaften, an denen man ein Lebewesen erkennt. Es sind sechs, zum Beispiel Bewegung und Stoffwechsel.
+      - type: definition
+        term: Stoffwechsel
+        explanation: Ein Lebewesen nimmt Stoffe auf, baut sie um und gibt andere Stoffe wieder ab.
+      - type: definition
+        term: Reizbarkeit
+        explanation: Ein Lebewesen reagiert auf Reize wie Licht oder Berührung.
+      - type: text
+        text: |
+          - **Bewegung.** Es bewegt sich selbst, auch langsam. Eine Schnecke kriecht, ein Vogel fliegt. *Wozu?* Es kann Nahrung suchen und Gefahr ausweichen. Wer still stehen bliebe, würde verhungern oder gefressen.
+          - **Reizbarkeit.** Es reagiert auf Reize wie Licht oder Berührung. Tiere haben dafür Sinnesorgane. Jedes ist für einen Reiz gebaut: Augen für Licht, Ohren für Schall. Tasthaare sind lang und dünn, sie ragen weit über das Fell hinaus und haben an der Wurzel viele Nerven. Darum spürt eine Katze schon eine leichte Berührung, auch im Dunkeln. Pflanzen haben keine Sinnesorgane, reagieren aber auch: Ein Keimling wächst zum Licht. Das geht langsam. *Wozu?* Es merkt, wo Nahrung oder Gefahr ist, und kann reagieren.
+          - **Stoffwechsel.** Es nimmt Stoffe auf, baut sie um und gibt Stoffe ab. Ein Baum nimmt Wasser und Luft auf und bildet mit Licht Zucker. Die Hefe im Brotteig baut Zucker um und gibt dabei Gas ab. *Wozu?* Es gewinnt daraus Kraft zum Leben (Energie) und Baustoffe für den eigenen Körper. Nur ein Lebewesen baut aus aufgenommenen Stoffen seinen eigenen Körper, eine Flamme nicht.
+          - **Wachstum und Entwicklung.** Es wird größer und verändert sich. Aus einer Kaulquappe wird ein Frosch. *Wozu?* Es nimmt Stoffe auf und baut daraus neue Teile. Darum wird aus einem kleinen Keim eine große Pflanze.
+          - **Fortpflanzung.** Lebewesen einer Art bekommen Nachkommen. Eine Henne legt Eier, Küken schlüpfen. *Wozu?* Die Art bleibt bestehen, auch wenn einzelne Lebewesen sterben.
+          - **Aufbau aus Zellen.** Es besteht aus Zellen. Ein Blatt besteht aus vielen kleinen Zellen. *Wozu?* Eine einzelne Zelle kann nur wenig, darum teilen sich viele die Arbeit. Sie sind Bausteine wie Steine in einer Mauer. Der Vergleich passt nur halb: Alle Steine sind gleich, Zellen haben verschiedene Aufgaben.
+      - type: definition
+        term: Lebewesen
+        explanation: Ein Lebewesen zeigt alle sechs Kennzeichen des Lebendigen, wenigstens in einem Abschnitt seines Lebens. Bei der Fortpflanzung zählt die Art. Nicht jedes einzelne Tier muss Nachkommen haben.
+      - type: definition
+        term: Zelle
+        explanation: Der kleinste Baustein eines Lebewesens. Die meisten Zellen sind so klein, dass man sie nur mit dem Mikroskop sieht.
+  - type: section
+    id: regel
+    title: Wann ist etwas ein Lebewesen?
+    blocks:
+      - type: text
+        text: |
+          Etwas ist ein Lebewesen, wenn es **alle** sechs Kennzeichen zeigt. Dabei zählt ein ganzes Leben: Ein Samen
+          liegt oft lange still da. Er keimt aber, wächst und bekommt später selbst Samen. Er zeigt alle Kennzeichen
+          wenigstens in einem Abschnitt seines Lebens. Fehlt auch nur ein Kennzeichen, ist es kein Lebewesen. Die Kerze vom Anfang ist kein Lebewesen: Die Flamme bewegt sich, aber Zellen, Wachstum und Nachkommen fehlen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: lebewesen-auswahl
+        text: Was davon sind Lebewesen? Wähle alle richtigen aus.
+        options:
+          - text: "Ein Salzkristall, der in der Lösung wächst"
+            correct: false
+            info: "Der Kristall wächst, hat aber keine Zellen und keinen Stoffwechsel."
+          - text: "Der Champignon aus dem Supermarkt"
+            correct: true
+            info: "Ein Pilz ist weder Tier noch Pflanze, aber ein Lebewesen aus Zellen."
+          - text: "Ein Roboterstaubsauger, der Hindernissen ausweicht"
+            correct: false
+            info: "Er bewegt sich und reagiert auf Reize, besteht aber nicht aus Zellen."
+          - text: "Die Hefe im Brotteig"
+            correct: true
+            info: "Hefe ist ein winziger Pilz aus einer Zelle. Pilze sind Lebewesen, die Zellen haben. Sie wächst und vermehrt sich."
+          - text: "Ein Stück Holz vom gefällten Baum"
+            correct: false
+            info: "Holz besteht aus Resten toter Zellen und wächst nicht mehr."
+          - text: "Der trockene Samen einer Bohne"
+            correct: true
+            info: "Er ruht, aber er keimt und wächst zur Pflanze."
+        explanation: "Lebewesen zeigen alle sechs Kennzeichen."
+      - type: matching
+        id: kennzeichen-zuordnen
+        text: Welches Kennzeichen des Lebendigen zeigt die Beobachtung? Zwei der Wörter rechts sind keine Kennzeichen.
+        distractors: [Größe, Farbe]
+        pairs:
+          - left: "Die Blätter einer Mimose klappen zusammen, wenn man sie anstupst."
+            right: "Reizbarkeit"
+          - left: "Ein Fisch frisst Algen und baut daraus seinen eigenen Körper auf."
+            right: "Stoffwechsel"
+          - left: "Ein Eichhörnchen bringt im Frühjahr Junge zur Welt."
+            right: "Fortpflanzung"
+          - left: "Unter dem Mikroskop besteht ein Zwiebelhäutchen aus lauter kleinen Kammern."
+            right: "Aufbau aus Zellen"
+        explanation: "Größe und Farbe gehören nicht zu den sechs Kennzeichen."
+      - type: number
+        id: lebewesen-zaehlen
+        text: "In der Tabelle steht, was Forscher an drei unbekannten Dingen beobachtet haben. Wie viele der drei Dinge sind Lebewesen? Tippe die Zahl."
+        material:
+          - type: table
+            caption: Beobachtungen an drei Dingen über ihr ganzes Leben
+            header: [Kennzeichen, Ding A, Ding B, Ding C]
+            rows:
+              - ["Bewegung", "ja", "ja", "ja, im Wachstum"]
+              - ["Reizbarkeit", "ja", "nein", "ja"]
+              - ["Stoffwechsel", "ja", "nein", "ja"]
+              - ["Wachstum", "ja", "ja", "ja"]
+              - ["Fortpflanzung", "ja", "nein", "ja"]
+              - ["Aufbau aus Zellen", "ja", "nein", "ja"]
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - { answer: 1, message: "Ding C ruht lange, zeigt aber insgesamt alle Kennzeichen. Zähle es mit." }
+          - { answer: 3, message: "Ding B zeigt nicht alle Kennzeichen. Es ist kein Lebewesen." }
+        hint: "Ein Lebewesen zeigt alle sechs Kennzeichen, wenigstens in einem Abschnitt seines Lebens."
+        explanation: "Ding A und Ding C zeigen alle sechs Kennzeichen. Ding B fehlen vier."
+      - type: single-choice
+        id: tasthaare
+        text: "Eine Katze hat lange, empfindliche Tasthaare an der Schnauze. Wozu nützt ihr dieser Bau?"
+        options:
+          - text: Die Haare spüren Berührung, so findet die Katze im Dunkeln den Weg.
+            correct: true
+            info: "Tasthaare sind Sinnesorgane. Sie nehmen Reize auf. Das ist Reizbarkeit."
+          - text: Die Haare halten die Schnauze warm, wenn die Katze schläft.
+            correct: false
+            info: "Zum Wärmen dient das dichte Fell. Tasthaare sind lang, dünn und sehr empfindlich."
+          - text: Die Haare machen die Katze schneller, wenn sie rennt.
+            correct: false
+            info: "Tasthaare haben nichts mit der Geschwindigkeit zu tun. Sie spüren Reize."
+        explanation: "Der Bau (lang, dünn, empfindlich) passt zur Aufgabe: Reize aufnehmen."
+      - type: multiple-choice
+        id: hefe-teig
+        text: "Hefeteig in einer warmen Schüssel hebt sich und bildet Blasen. Dieselbe Menge im Kühlschrank bleibt flach. Was folgt daraus? Wähle alle richtigen aus."
+        options:
+          - text: "Der Teig hebt sich, weil warme Luft ihn allein aufbläst."
+            correct: false
+            info: "Das Gas stammt aus der Hefe."
+          - text: "Die Hefe hat Stoffwechsel und bildet im Warmen Gas."
+            correct: true
+            info: "Hefe baut Zucker um und gibt Gas ab."
+          - text: "Die Hefe ist im Kühlschrank abgestorben."
+            correct: false
+            info: "Kälte macht die Hefe langsam, aber nicht tot."
+          - text: "Kälte verlangsamt den Stoffwechsel der Hefe."
+            correct: true
+            info: "Im Kühlschrank arbeitet die Hefe nur langsam."
+        explanation: "Die Blasen zeigen den Stoffwechsel der Hefe."
+      - type: single-choice
+        id: keimling
+        text: "Ein Bohnenkeimling steht in einem dunklen Karton. Nur links ist ein schmaler Lichtspalt. Was wirst du nach drei Tagen sehen?"
+        options:
+          - text: "Der Keimling wächst gerade hoch, denn Pflanzen spüren das Licht nicht."
+            correct: false
+            info: "Pflanzen reagieren auf Licht. Das ist Reizbarkeit."
+          - text: "Der Keimling bleibt klein, denn ohne volles Licht wächst keine Pflanze."
+            correct: false
+            info: "Keimlinge wachsen auch bei wenig Licht."
+          - text: "Der Keimling biegt sich zum Spalt, denn er reagiert auf Licht und wächst."
+            correct: true
+            info: "Pflanzen reagieren langsam, zum Beispiel durch Wachsen zum Licht."
+        explanation: "Die Biegung zum Licht zeigt Reizbarkeit und Wachstum."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Eines der sechs Kennzeichen heißt Aufbau aus Zellen. Zellen sind so klein, dass du sie nicht einzeln siehst.
+              Auf der nächsten Seite lernst du das Mikroskop kennen.

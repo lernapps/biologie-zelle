@@ -1,0 +1,238 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwiebelhaut und Mundschleimhaut
+description: "Tierzelle und Pflanzenzelle an Zellmembran, Zellplasma, Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden."
+competencies: [tierzelle-pflanzenzelle]
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Präparate nebeneinander
+    blocks:
+      - type: figure
+        image: images/zwiebel-40x-foto.jpg
+        alt: "Mikrofoto von Zwiebelhaut: lange, eckige Zellen mit dunklen Zellwänden liegen dicht nebeneinander. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
+        caption: "Zwiebelhaut, stark vergrößert. Die Zellwände sind dunkle Linien."
+        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (verkleinert)"
+        author: loganrickert
+        licence: CC-BY-2.0
+      - type: figure
+        image: images/mundschleimhaut.jpg
+        alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt: der Zellkern."
+        caption: "Zellen aus der Mundschleimhaut, angefärbt. Solche Zellen sind meist 50 µm bis 70 µm groß."
+        source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (verkleinert)"
+        author: Mulletsrokk
+        licence: CC-BY-SA-3.0
+      - type: figure
+        image: images/zoom-leiste-um.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
+        caption: "Die Größenleiste. Beide Zellarten sind kleiner als 1 mm. µm heißt Mikrometer, ein Tausendstel Millimeter. Darum steht der Zeiger auf µm."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Oben siehst du Zellen einer Pflanze, der Zwiebel, wie in deinem Präparat. Darunter siehst du Zellen aus der
+          Mundschleimhaut eines Menschen, also tierische Zellen. Auch der Mensch gehört zu den Tieren. Was sieht gleich
+          aus, was anders? Schau auf die Form, auf die Ränder und auf die dunklen Punkte in den Zellen. Zwiebelzellen sind eckig und liegen dicht wie Ziegel, denn sie haben eine feste Zellwand. Mundschleimhautzellen sind flach und rund, denn ihnen fehlt die Zellwand. Sie schützen die Mundhöhle.
+  - type: section
+    id: vergleich
+    title: Tierzelle und Pflanzenzelle im Vergleich
+    blocks:
+      - type: labelled-figure
+        image: images/zelle-3d-poster-tier.jpg
+        model: models/tierzelle.glb
+        alt: "Modell einer aufgeschnittenen Tierzelle. Die dünne orange Zellmembran liegt außen, innen das gelbliche Zellplasma mit einem großen violetten Zellkern und einigen kleinen grauen Körperchen. Marken: 1 Zellmembran, 2 Zellplasma, 3 Zellkern."
+        caption: "Modell einer Tierzelle. Lade das Modell, dann kannst du es drehen. Die grauen Körperchen heißen Mitochondrien. Es sind viele kleine Kraftwerke: Hier wird aus Nährstoffen Energie für die Zelle frei. Auch Pflanzenzellen haben sie, im Pflanzenmodell sind sie weggelassen."
+        legend: true
+        labels:
+          - { marker: "1", x: 9.7, y: 52.8, node: Zellmembran, text: Zellmembran }
+          - { marker: "2", x: 28, y: 24, node: Zellplasma, text: Zellplasma }
+          - { marker: "3", x: 54.3, y: 58, node: Zellkern, text: Zellkern }
+        source: "eigenes 3D-Modell (src/models/tierzelle.glb), Poster vorgerendert"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: figure
+        image: images/zelle-tier.svg
+        alt: "Zeichnung einer Tierzelle: ein Oval mit gelbem Zellplasma, einem großen violetten Zellkern, dünner Zellmembran außen und einigen grauen Körperchen."
+        caption: "Zeichnung einer Tierzelle: Zellmembran, Zellplasma und Zellkern, aber keine Zellwand."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: labelled-figure
+        image: images/zelle-3d-poster-pflanze.jpg
+        model: models/pflanzenzelle.glb
+        alt: "Modell einer aufgeschnittenen Pflanzenzelle. Außen liegt die dicke braune Zellwand, darin die dünne orange Zellmembran und das gelbliche Zellplasma. In der Mitte liegt eine große hellblaue Vakuole, rechts unten ein violetter Zellkern, dazu mehrere grüne Chloroplasten. Marken: 1 Zellwand, 2 Zellmembran, 3 Zellplasma, 4 Vakuole, 5 Zellkern, 6 Chloroplast."
+        caption: "Modell einer Pflanzenzelle. Lade das Modell, dann kannst du es drehen."
+        legend: true
+        labels:
+          - { marker: "1", x: 92.8, y: 72.3, node: Zellwand, text: Zellwand }
+          - { marker: "2", x: 93.4, y: 31, node: Zellmembran, text: Zellmembran }
+          - { marker: "3", x: 18.5, y: 66, node: Zellplasma, text: Zellplasma }
+          - { marker: "4", x: 44.3, y: 44.4, node: Vakuole, text: Vakuole }
+          - { marker: "5", x: 75.7, y: 64, node: Zellkern, text: Zellkern }
+          - { marker: "6", x: 15.4, y: 45, node: Chloroplast_5, text: Chloroplast }
+        source: "eigenes 3D-Modell (src/models/pflanzenzelle.glb), Poster vorgerendert"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: figure
+        image: images/zelle-pflanze.svg
+        alt: "Zeichnung einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, großer blauer Vakuole in der Mitte, violettem Zellkern und grünen Chloroplasten."
+        caption: "Zeichnung einer Pflanzenzelle: zusätzlich Zellwand, große Vakuole und Chloroplasten."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Zellmembran
+        explanation: Die dünne Haut um das Zellplasma. Sie lässt nur bestimmte Stoffe durch.
+      - type: definition
+        term: Zellplasma
+        explanation: Die zähe Flüssigkeit in der Zelle. In ihr liegen Zellkern und andere Teile.
+      - type: definition
+        term: Zellkern
+        explanation: Das Steuerzentrum der Zelle. Er enthält die Bauanleitung für das Lebewesen (die Erbinformation).
+      - type: definition
+        term: Zellwand
+        explanation: Eine feste Hülle um die Zellmembran. Pflanzenzellen haben sie, Tierzellen nicht. Sie gibt der Zelle ihre Form.
+      - type: table
+        caption: Welche Teile haben Tierzelle und Pflanzenzelle?
+        header: [Teil, Tier, Pflanze]
+        rows:
+          - - "Zellmembran"
+            - "ja"
+            - "ja"
+          - - "Zellplasma"
+            - "ja"
+            - "ja"
+          - - "Zellkern"
+            - "ja"
+            - "ja"
+          - - "Zellwand"
+            - "nein"
+            - "ja"
+          - - "Vakuole"
+            - "nein"
+            - "ja"
+          - - "Chloroplasten"
+            - "nein"
+            - "ja"
+  - type: section
+    id: pflanzenteile
+    title: Die Teile der Zelle und ihre Aufgaben
+    blocks:
+      - type: text
+        text: |
+          - **Zellmembran: eine hauchdünne Haut um die Zelle.** Sie lässt Nährstoffe hinein und Abfall hinaus. *Warum so?* Die Zelle braucht Nachschub, aber nicht alles darf hinein. Eine dünne Haut mit kleinen Durchlässen wählt aus.
+          - **Zellplasma: eine zähe, wässrige Masse.** Hier laufen viele Vorgänge der Zelle ab. Die Teile liegen darin. *Warum so?* Wasser erlaubt, dass Stoffe sich treffen. Die Teile bleiben an ihrem Platz, weil die Masse zäh ist.
+          - **Zellkern: eine Kugel mit eigener Hülle.** Er steuert die Zelle: In ihm liegt die Bauanleitung, nach der die Zelle ihre Teile baut. *Warum so?* Die Zelle braucht eine Zentrale, die weiß, was zu bauen ist. Die Hülle schützt sie wie eine Mappe im Schrank (der Vergleich passt nur zur Hülle).
+          - **Zellwand: eine feste Schicht außen, nur bei Pflanzen.** Sie stützt die Zelle und gibt ihr die Form. *Warum so?* Pflanzen haben kein Skelett. Die festen Wände vieler Zellen halten Stängel und Blätter aufrecht.
+          - **Vakuole: ein großer Raum voller Wasser.** Sie speichert Wasser und drückt die Zelle prall gegen die Zellwand. *Warum so?* Der Wasserdruck macht die Zelle steif, wie bei einem prall gefüllten Ballon. Anders als der Ballon dehnt sich die Zelle nicht weiter, denn die feste Zellwand hält sie in Form. Fehlt Wasser, welkt die Pflanze.
+          - **Chloroplast: ein grünes Körperchen, nur in grünen Teilen.** Er fängt Licht ein und bildet Traubenzucker. *Warum so?* Der grüne Farbstoff fängt Licht auf. Chloroplasten braucht nur, wer Licht bekommt. Darum sitzen sie in Blättern und nicht in Wurzeln im Dunkeln. Bekäme die Zwiebelhaut Licht, würden sich Chloroplasten bilden, wie bei einer Kartoffel am Fenster.
+      - type: definition
+        term: Vakuole
+        explanation: Ein Raum in der Zelle, gefüllt mit Wasser und gelösten Stoffen (Zellsaft). In Pflanzenzellen ist er groß und drückt das Zellplasma an den Rand.
+      - type: definition
+        term: Chloroplast
+        explanation: Ein grünes Körperchen in Pflanzenzellen. Es macht mit Licht aus Wasser und Kohlenstoffdioxid (einem Gas in der Luft) Traubenzucker. Man findet es nur in grünen Teilen wie Blättern.
+      - type: definition
+        term: Fotosynthese
+        explanation: So nennt man das Zuckerbilden mit Licht. Pflanzen bilden aus Wasser und Kohlenstoffdioxid Traubenzucker und Sauerstoff.
+      - type: text
+        text: |
+          Die Zwiebel wächst unter der Erde und speichert Nahrung. Ihre Haut bekommt kein Licht, darum hat sie keine
+          Chloroplasten, obwohl sie ein Teil einer Pflanze ist. Tierzellen wie die der Mundschleimhaut haben keine
+          Zellwand. Sie sind darum flexibler und haben ganz verschiedene Formen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: pflanzenzelle-benennen
+        text: Ordne jedem Teil der Pflanzenzelle seinen Namen zu.
+        pairsFrom: material
+        distractors: [Zellhaut, Zellkugel]
+        material:
+          - type: labelled-figure
+            image: images/zelle-pflanze.svg
+            alt: "Schema einer Pflanzenzelle mit sechs Marken: 1 dicke braune Außenschicht, 2 dünne Linie innen an der braunen Schicht, 3 gelbe Schicht am Rand, 4 große hellblaue Fläche in der Mitte, 5 violetter Kreis in der Ecke, 6 grünes Oval."
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 14.3, text: Zellwand }
+              - { marker: "2", x: 16.5, y: 63.3, text: Zellmembran }
+              - { marker: "3", x: 57.5, y: 77.3, text: Zellplasma }
+              - { marker: "4", x: 50, y: 50, text: Vakuole }
+              - { marker: "5", x: 76.5, y: 72.7, text: Zellkern }
+              - { marker: "6", x: 31.3, y: 22.7, text: Chloroplast }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        explanation: "Die Zellwand liegt ganz außen. Die große Vakuole füllt die Mitte, und der Zellkern liegt am Rand."
+      - type: single-choice
+        id: tom-kern
+        text: "Tom schaut das Zwiebelfoto an. Er sagt: „In den Zellen ohne dunklen Fleck fehlt der Zellkern. Die Zellen sind tot.“ Was stimmt?"
+        material:
+          - type: figure
+            image: images/zwiebel-40x-foto.jpg
+            alt: "Mikrofoto von Zwiebelhaut, stark vergrößert: lange, eckige Zellen mit dunklen Zellwänden. Nur in einigen Zellen liegt ein dunkler, runder Fleck."
+            caption: Zwiebelhaut, stark vergrößert.
+            source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (verkleinert)"
+            author: loganrickert
+            licence: CC-BY-2.0
+        options:
+          - text: "Diese Zellen sind Tierzellen, deshalb haben sie gar keinen Kern."
+            correct: false
+            info: "Auch Tierzellen haben einen Kern. Das Foto zeigt nur Zwiebelzellen."
+          - text: "Der Kern liegt dort wahrscheinlich in einer anderen Schicht des Präparats und ist nicht scharf zu sehen."
+            correct: true
+            info: "Das Präparat hat Tiefe. Der Kern ist in manchen Zellen nicht scharf im Bild."
+          - text: "Tom hat recht, denn Zellen ohne sichtbaren Fleck sind abgestorben."
+            correct: false
+            info: "Ob man einen Kern sieht, hängt vom Schärfebereich ab, nicht vom Leben der Zelle."
+        explanation: "Der Zellkern ist da, aber nicht in jeder Zelle scharf zu sehen."
+      - type: single-choice
+        id: kartoffel-gruen
+        text: "Eine Kartoffelknolle liegt im Dunkeln der Erde und ist hell. Wird sie am Fenster gelagert, färbt sich die Schale grün. Was vermutest du über die Zellen in der Schale?"
+        options:
+          - text: "Im Licht bilden sich dort Chloroplasten, und die Schale wird grün."
+            correct: true
+            info: "Chloroplasten sind grün. Wo Licht hinkommt, können sie sich bilden."
+          - text: "Die Kartoffel nimmt grünen Farbstoff aus der Luft in die Schale auf."
+            correct: false
+            info: "Die Farbe entsteht in den Zellen selbst, nicht aus der Luft."
+          - text: "Die Zellen haben im Licht eine Zellwand bekommen und sind darum grün."
+            correct: false
+            info: "Pflanzenzellen haben immer eine Zellwand. Grün machen die Chloroplasten."
+        explanation: "Chloroplasten bilden sich, wo Licht hinkommt. Grüne Stellen an Kartoffeln enthalten außerdem Solanin und werden nicht gegessen."
+      - type: single-choice
+        id: topfpflanze
+        text: "Eine Topfpflanze lässt die Blätter hängen. Nach dem Gießen richtet sie sich nach einigen Stunden wieder auf. Was geschieht in ihren Zellen?"
+        options:
+          - text: Die Vakuolen füllen sich mit Wasser und drücken die Zellen prall gegen die Zellwand.
+            correct: true
+            info: "Der Wasserdruck in den Zellen hält die Pflanze steif. Ohne Wasser fällt sie zusammen."
+          - text: Die Zellwände wachsen in den Stunden nach dem Gießen kräftig nach.
+            correct: false
+            info: "Zellwände wachsen langsam. Sie sind schon vorher da. Das Aufrichten kommt vom Wasserdruck."
+          - text: Die Chloroplasten pumpen das Gießwasser in die Blätter hoch.
+            correct: false
+            info: "Chloroplasten fangen Licht ein. Das Wasser füllt die Vakuolen."
+        explanation: "Der Bau von Zellwand und Vakuole erklärt das Welken und das Aufrichten."
+      - type: number
+        id: zellen-pro-mm
+        text: "Eine Zelle der Mundschleimhaut ist etwa 50 µm groß. Wie viele solche Zellen passen nebeneinander auf 1 mm? Tippe die Zahl."
+        answer: 20
+        tolerance: 0
+        mistakes:
+          - { answer: 1000, message: "Du hast 1 mm in µm umgerechnet, aber nicht durch die Zellgröße geteilt." }
+          - { answer: 50, message: "Das ist die Größe einer Zelle in µm, nicht die Anzahl." }
+        hint: "1 mm sind 1000 µm. Wie oft passen 50 µm hinein?"
+        explanation: "1 mm = 1000 µm. 1000 : 50 = 20. Es passen also 20 Zellen nebeneinander."
+  - type: section
+    id: ausblick
+    title: Wie geht es weiter?
+    blocks:
+      - type: note
+        title: Als Nächstes
+        blocks:
+          - type: text
+            text: |
+              Du kennst jetzt den Bau einer Tierzelle und einer Pflanzenzelle. Auf der nächsten Seite zoomst du heraus: Wie
+              werden aus vielen Zellen ein Gewebe, ein Organ und ein ganzes Lebewesen?
