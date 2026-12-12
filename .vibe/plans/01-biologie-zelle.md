@@ -46,6 +46,8 @@ Organsystem und Organismus. Ein Zoom mit Größenleiste zeigt immer, wo man gera
 - Musterseite ist `mikroskop` (nicht `kennzeichen`): sie trägt Zoom-Leiste und MikroskopZoom. Name, Farben, Stufen der Leiste
   mit der Musterseite melden.
 
+- Entscheidung des Menschen (über den Orchestrator, 2026-12-12): Die Apps der ersten Runde bleiben vorerst so, wie sie sind. Kein Merge, keine weiteren Änderungen an `work`, bis der Orchestrator sich meldet. Stand: Commit 8d56884, CI grün.
+
 ## Notes
 
 - Strang: `biologie/zellen` („Lebewesen bestehen aus Zellen"). Welle 1 = Stufe 5-6. Inhalt kommt vom Auftrag #403
