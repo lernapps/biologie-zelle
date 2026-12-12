@@ -11,14 +11,16 @@ blocks:
         image: images/zwiebel-40x-foto.jpg
         alt: "Mikrofoto von Zwiebelhaut, stark vergrößert: lange, eckige Zellen liegen dicht nebeneinander. Die Zellwände sind dunkle Linien. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
         caption: "Zwiebelhaut unter dem Mikroskop, stark vergrößert. Die Zellwände sind dunkle Linien, die Zellkerne dunkle Flecken."
-        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
-        licence: "CC-BY-2.0, loganrickert, verkleinert"
+        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (verkleinert)"
+        author: loganrickert
+        licence: CC-BY-2.0
       - type: figure
         image: images/zoom-leiste-um.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
         caption: "Die Größenleiste. Eine Zwiebelzelle ist etwa 0,3 mm lang, das sind 300 µm. Darum steht der Zeiger auf µm."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Das ist ein **Frischpräparat**: ein Stück Zwiebelhaut, das du frisch auf einen **Objektträger** legst, eine kleine
@@ -61,7 +63,8 @@ blocks:
           - { marker: "2", x: 85.4, y: 31.1, text: Zellkern }
           - { marker: "3", x: 85.4, y: 56.9, text: Zellplasma }
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Eine biologische Zeichnung zeigt, was wichtig ist. Dafür gelten Regeln:
@@ -104,7 +107,8 @@ blocks:
             alt: "Ein runder Blick durchs Mikroskop mit Zwiebelhaut-Zellen wie Backsteine, jede mit einem violetten Zellkern. Rechts oben liegt ein heller Kreis mit dunklem Rand."
             caption: Ein Blick durchs Mikroskop.
             source: eigene Zeichnung
-            licence: "CC-BY-SA-4.0, Oliver Jägle"
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
         options:
           - text: "Das sind Zellen, die sich gerade geteilt haben und noch rund sind."
             correct: false
@@ -167,7 +171,8 @@ blocks:
             alt: "Eine Zeichnung mit fünf Zwiebelzellen. Die Zellen sind dicht schraffiert, die Zellkerne bleiben als helle Kreise sichtbar. Zwei der drei Beschriftungslinien sind schräg und kreuzen sich. Unten sind Striche für Titel und Vergrößerung."
             caption: Eine Zeichnung mit Fehlern.
             source: eigene Zeichnung
-            licence: "CC-BY-SA-4.0, Oliver Jägle"
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
         options:
           - text: "Die Zeichnung müsste bunt ausgemalt sein."
             correct: false

@@ -12,7 +12,8 @@ blocks:
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, hervorgehoben, mit Zeiger darüber), Millimeter (blau), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
         caption: "Die Größenleiste. Beim Herauszoomen wandert der Zeiger von µm (Tausendstel Millimeter) über mm bis cm."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Du hast Zellen unter dem Mikroskop gesehen. Eine einzelne Zelle ist winzig. Eine Pflanze ist groß und besteht aus
@@ -27,13 +28,15 @@ blocks:
         alt: "Schema einer Pflanzenzelle mit brauner Zellwand, großer blauer Vakuole, violettem Zellkern und grünen Chloroplasten."
         caption: "Ebene 1: Die Zelle ist der kleinste Baustein."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: figure
         image: images/pflanze-2-gewebe.svg
         alt: "Viele gleiche grüne Pflanzenzellen liegen dicht nebeneinander in Reihen."
         caption: "Ebene 2: Viele gleiche Zellen mit derselben Aufgabe bilden ein Gewebe."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Warum bilden Zellen Gewebe? Viele gleiche Zellen schaffen eine Aufgabe besser als eine einzelne, wie viele
@@ -51,7 +54,8 @@ blocks:
         alt: "Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern."
         caption: "Ebene 3: Ein Blatt besteht aus mehreren Geweben. Es ist ein Organ."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Organ
         explanation: "Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten drei Gewebe zusammen: Die Haut schützt vor Austrocknen. Im Blattgrün-Gewebe liegen die Chloroplasten, hier entsteht der Zucker. Die Leitungsbahnen, die Adern des Blatts, bringen Wasser hin und Zucker weg. Das Blatt ist flach und dünn, damit viel Licht auftrifft."
@@ -60,7 +64,8 @@ blocks:
         alt: "Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze."
         caption: "Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es trägt die Blätter ins Licht. Es ist ein Organsystem."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Organsystem
         explanation: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung. Der Mund zerkleinert, der Magen mischt, der Darm nimmt Nährstoffe auf. Keines schafft das allein.
@@ -69,7 +74,8 @@ blocks:
         alt: "Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber."
         caption: "Ebene 5: Das Wurzelsystem hält die Pflanze fest und nimmt Wasser auf, das Sprosssystem bringt Blätter ins Licht. Beide arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Organismus
         explanation: Ein ganzes Lebewesen, in dem alle Teile zusammenarbeiten.
@@ -92,7 +98,8 @@ blocks:
           - { marker: "2", x: 59, y: 34.5, text: Magen }
           - { marker: "3", x: 47, y: 45, text: Darm }
         source: "eigene Zeichnung (Körperumriss aus lernapps/biologie-koerper)"
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
   - type: section
     id: uebung
     title: Übung

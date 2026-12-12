@@ -12,7 +12,8 @@ blocks:
         alt: "Eine brennende Kerze mit gelb-oranger Flamme, herabgelaufenen Wachstropfen und einem blauen Halter."
         caption: Eine brennende Kerze.
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Die Flamme tanzt. Die Kerze wird beim Brennen kleiner und gibt Wärme ab. Sie scheint zu „arbeiten“. Ist sie

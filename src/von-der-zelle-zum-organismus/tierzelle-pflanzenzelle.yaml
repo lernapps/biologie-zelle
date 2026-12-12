@@ -11,20 +11,23 @@ blocks:
         image: images/zwiebel-40x-foto.jpg
         alt: "Mikrofoto von Zwiebelhaut: lange, eckige Zellen mit dunklen Zellwänden liegen dicht nebeneinander. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
         caption: "Zwiebelhaut, stark vergrößert. Die Zellwände sind dunkle Linien."
-        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
-        licence: "CC-BY-2.0, loganrickert, verkleinert"
+        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (verkleinert)"
+        author: loganrickert
+        licence: CC-BY-2.0
       - type: figure
         image: images/mundschleimhaut.jpg
         alt: "Mikrofoto von Zellen der Mundschleimhaut, rosa angefärbt. Die Zellen sind flach und unregelmäßig rund. In jeder Zelle liegt ein dunkler Punkt: der Zellkern."
         caption: "Zellen aus der Mundschleimhaut, angefärbt. Solche Zellen sind meist 50 µm bis 70 µm groß."
-        source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (Foto: Mulletsrokk, verkleinert)"
-        licence: "CC-BY-SA-3.0, Mulletsrokk, verkleinert"
+        source: "https://commons.wikimedia.org/wiki/File:Cheekcells_stained.jpg (verkleinert)"
+        author: Mulletsrokk
+        licence: CC-BY-SA-3.0
       - type: figure
         image: images/zoom-leiste-um.svg
         alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
         caption: "Die Größenleiste. Beide Zellarten sind kleiner als 1 mm. µm heißt Mikrometer, ein Tausendstel Millimeter. Darum steht der Zeiger auf µm."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Oben siehst du Zellen einer Pflanze, der Zwiebel, wie in deinem Präparat. Darunter siehst du Zellen aus der
@@ -45,13 +48,15 @@ blocks:
           - { marker: "2", x: 28, y: 24, node: Zellplasma, text: Zellplasma }
           - { marker: "3", x: 54.3, y: 58, node: Zellkern, text: Zellkern }
         source: "eigenes 3D-Modell (src/models/tierzelle.glb), Poster vorgerendert"
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: figure
         image: images/zelle-tier.svg
         alt: "Zeichnung einer Tierzelle: ein Oval mit gelbem Zellplasma, einem großen violetten Zellkern, dünner Zellmembran außen und einigen grauen Körperchen."
         caption: "Zeichnung einer Tierzelle: Zellmembran, Zellplasma und Zellkern, aber keine Zellwand."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: labelled-figure
         image: images/zelle-3d-poster-pflanze.jpg
         model: models/pflanzenzelle.glb
@@ -66,13 +71,15 @@ blocks:
           - { marker: "5", x: 75.7, y: 64, node: Zellkern, text: Zellkern }
           - { marker: "6", x: 15.4, y: 45, node: Chloroplast_5, text: Chloroplast }
         source: "eigenes 3D-Modell (src/models/pflanzenzelle.glb), Poster vorgerendert"
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: figure
         image: images/zelle-pflanze.svg
         alt: "Zeichnung einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, großer blauer Vakuole in der Mitte, violettem Zellkern und grünen Chloroplasten."
         caption: "Zeichnung einer Pflanzenzelle: zusätzlich Zellwand, große Vakuole und Chloroplasten."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Zellmembran
         explanation: Die dünne Haut um das Zellplasma. Sie lässt nur bestimmte Stoffe durch.
@@ -87,7 +94,7 @@ blocks:
         explanation: Eine feste Hülle um die Zellmembran. Pflanzenzellen haben sie, Tierzellen nicht. Sie gibt der Zelle ihre Form.
       - type: table
         caption: Welche Teile haben Tierzelle und Pflanzenzelle?
-        header: [Teil, Tierzelle, Pflanzenzelle]
+        header: [Teil, Tier, Pflanze]
         rows:
           - - "Zellmembran"
             - "ja"
@@ -101,12 +108,12 @@ blocks:
           - - "Zellwand"
             - "nein"
             - "ja"
-          - - "große Vakuole"
+          - - "Vakuole"
             - "nein"
             - "ja"
           - - "Chloroplasten"
             - "nein"
-            - "ja, in grünen Teilen"
+            - "ja"
   - type: section
     id: pflanzenteile
     title: Die Teile der Zelle und ihre Aufgaben
@@ -155,7 +162,8 @@ blocks:
               - { marker: "5", x: 76.5, y: 72.7, text: Zellkern }
               - { marker: "6", x: 31.3, y: 22.7, text: Chloroplast }
             source: eigene Zeichnung
-            licence: "CC-BY-SA-4.0, Oliver Jägle"
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
         explanation: "Die Zellwand liegt ganz außen. Die große Vakuole füllt die Mitte, und der Zellkern liegt am Rand."
       - type: single-choice
         id: tom-kern
@@ -165,8 +173,9 @@ blocks:
             image: images/zwiebel-40x-foto.jpg
             alt: "Mikrofoto von Zwiebelhaut, stark vergrößert: lange, eckige Zellen mit dunklen Zellwänden. Nur in einigen Zellen liegt ein dunkler, runder Fleck."
             caption: Zwiebelhaut, stark vergrößert.
-            source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (Foto: loganrickert, verkleinert)"
-            licence: "CC-BY-2.0, loganrickert, verkleinert"
+            source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (verkleinert)"
+            author: loganrickert
+            licence: CC-BY-2.0
         options:
           - text: "Diese Zellen sind Tierzellen, deshalb haben sie gar keinen Kern."
             correct: false

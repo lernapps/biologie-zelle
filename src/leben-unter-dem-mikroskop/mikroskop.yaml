@@ -17,7 +17,8 @@ blocks:
         alt: "Eine Größenleiste mit vier Abschnitten nebeneinander: Zentimeter (orange), Millimeter (blau, hervorgehoben, mit Zeiger darüber), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
         caption: "Die Größenleiste. Sie zeigt, in welcher Größe du gerade schaust: cm (orange), mm (blau), µm (violett, ein Tausendstel Millimeter). Der Zeiger steht auf der aktuellen Größe, hier auf mm. Das grüne Kästchen brauchst du erst später."
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: labelled-figure
         image: images/mikroskop-schema.svg
         alt: "Ein Lichtmikroskop von der Seite mit zehn Marken. 1 Okular oben, 2 Tubus, 3 Objektivrevolver mit drei Objektiven, 4 das eingeschwenkte Objektiv, 5 Objekttisch mit dem Objektträger, 6 Blende unter dem Tisch, 7 Grobtrieb, das große Rad, 8 Feintrieb, das kleine Rad, 9 Stativ als Säule hinten, 10 Lampe unten im Fuß."
@@ -35,7 +36,8 @@ blocks:
           - { marker: "9", x: 71, y: 42.9, text: Stativ }
           - { marker: "10", x: 42.5, y: 84.1, text: Lampe }
         source: eigene Zeichnung
-        licence: "CC-BY-SA-4.0, Oliver Jägle"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Mikroskop
         explanation: Ein Gerät, das sehr kleine Dinge stark vergrößert zeigt.
@@ -128,7 +130,8 @@ blocks:
               - { marker: "7", x: 71, y: 42.9, text: Stativ }
               - { marker: "8", x: 42.5, y: 84.1, text: Lampe }
             source: eigene Zeichnung
-            licence: "CC-BY-SA-4.0, Oliver Jägle"
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
         explanation: "Du schaust durch das Okular. Das Objektiv sitzt über dem Präparat. Das große Rad ist der Grobtrieb, das kleine der Feintrieb."
       - type: number
         id: zellen-im-sichtfeld

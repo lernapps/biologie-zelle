@@ -112,3 +112,12 @@ Fakten übernehmen, keine Sätze. Fachlich geprüft durch den Fachprüfer vor Ve
 
 - Commons und Wikipedia sperren schnelle Abfragen (HTTP 429): eigener User-Agent, eine Anfrage nach der anderen, 1-2 s Pause,
   Vorschau über `Special:FilePath/<Datei>?width=1200`, jedes Bild vor dem Einbau ansehen.
+
+## Bildnachweis und Tabellen (Tooling 0.26)
+
+- Jedes Bild hat `source`, `author` und `licence`. `licence` ist nur die SPDX-Kennung (`CC-BY-SA-4.0`, `CC-BY-2.0`), den Urheber
+  nennt `author` (eigene Zeichnungen: Oliver Jägle). Den Hinweis „verkleinert“ trägt `source`. Modelle: Nachweis in `src/models/<name>.yaml`.
+- Tabellen dürfen auf 360 px nicht breiter als die Seite sein: höchstens drei Spalten mit kurzen Wörtern. Was Platz braucht
+  (Bau, Aufgabe, Warum), steht als Liste im Text.
+- 3D-Modelle: Die Marker sitzen selbst auf dem Teil (`node`). `x`/`y` gelten nur für das Poster, das auch eine Zeichnung sein darf.
+- Mehrfachauswahl: Jede `info` sagt etwas Wahres über die Option selbst, kein „richtig“ oder „falsch“.
