@@ -72,13 +72,13 @@ Bild: Zeichnung einer Pflanzenzelle: ein Rechteck mit dicker brauner Zellwand, g
 - **Zellwand**: Eine feste Hülle um die Zellmembran. Pflanzenzellen haben sie, Tierzellen nicht. Sie gibt der Zelle ihre Form.
 
 Welche Teile haben Tierzelle und Pflanzenzelle?:
-- Teil | Tierzelle | Pflanzenzelle
+- Teil | Tier | Pflanze
 - Zellmembran | ja | ja
 - Zellplasma | ja | ja
 - Zellkern | ja | ja
 - Zellwand | nein | ja
-- große Vakuole | nein | ja
-- Chloroplasten | nein | ja, in grünen Teilen
+- Vakuole | nein | ja
+- Chloroplasten | nein | ja
 
 ### Die Teile der Zelle und ihre Aufgaben
 
