@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- © 2026 Oliver Jägle, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/deed.de -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs><clipPath id="sehfeld"><circle cx="200" cy="200" r="186"/></clipPath></defs>
+  <rect width="400" height="400" rx="14" fill="#0B0B0B"/>
+  <circle cx="200" cy="200" r="186" fill="#FBF6E0"/>
+  <g clip-path="url(#sehfeld)">
+  <g transform="rotate(-9 200 200)">
+    <g fill="#F1E7B4" stroke="#8A6D3B" stroke-width="1.4">
+      <rect x="102.8" y="4" width="91.7" height="34" rx="4.4"/>
+      <rect x="194.4" y="4" width="119.1" height="34" rx="4.4"/>
+      <rect x="42" y="38" width="93.6" height="34" rx="4.4"/>
+      <rect x="135.7" y="38" width="93.4" height="34" rx="4.4"/>
+      <rect x="229.1" y="38" width="125.9" height="34" rx="4.4"/>
+      <rect x="-35" y="72" width="99.9" height="34" rx="4.4"/>
+      <rect x="64.9" y="72" width="133.5" height="34" rx="4.4"/>
+      <rect x="198.4" y="72" width="119.5" height="34" rx="4.4"/>
+      <rect x="317.9" y="72" width="104.8" height="34" rx="4.4"/>
+      <rect x="-62.1" y="106" width="133.7" height="34" rx="4.4"/>
+      <rect x="71.5" y="106" width="135.8" height="34" rx="4.4"/>
+      <rect x="207.3" y="106" width="134" height="34" rx="4.4"/>
+      <rect x="341.4" y="106" width="89.9" height="34" rx="4.4"/>
+      <rect x="-72.8" y="140" width="127.6" height="34" rx="4.4"/>
+      <rect x="54.8" y="140" width="123.3" height="34" rx="4.4"/>
+      <rect x="178.1" y="140" width="101" height="34" rx="4.4"/>
+      <rect x="279.1" y="140" width="134.2" height="34" rx="4.4"/>
+      <rect x="-72.5" y="174" width="97.5" height="34" rx="4.4"/>
+      <rect x="25.1" y="174" width="102.8" height="34" rx="4.4"/>
+      <rect x="127.9" y="174" width="113.3" height="34" rx="4.4"/>
+      <rect x="241.2" y="174" width="122.3" height="34" rx="4.4"/>
+      <rect x="363.5" y="174" width="100.8" height="34" rx="4.4"/>
+      <rect x="-46.3" y="208" width="108" height="34" rx="4.4"/>
+      <rect x="61.7" y="208" width="131.7" height="34" rx="4.4"/>
+      <rect x="193.4" y="208" width="126" height="34" rx="4.4"/>
+      <rect x="319.4" y="208" width="127" height="34" rx="4.4"/>
+      <rect x="-79.5" y="242" width="103.7" height="34" rx="4.4"/>
+      <rect x="24.3" y="242" width="107.5" height="34" rx="4.4"/>
+      <rect x="131.7" y="242" width="89.8" height="34" rx="4.4"/>
+      <rect x="221.6" y="242" width="106.1" height="34" rx="4.4"/>
+      <rect x="327.7" y="242" width="127.5" height="34" rx="4.4"/>
+      <rect x="15.2" y="276" width="109.1" height="34" rx="4.4"/>
+      <rect x="124.3" y="276" width="91.7" height="34" rx="4.4"/>
+      <rect x="215.9" y="276" width="128.3" height="34" rx="4.4"/>
+      <rect x="344.2" y="276" width="121.1" height="34" rx="4.4"/>
+      <rect x="-72.1" y="310" width="131.8" height="34" rx="4.4"/>
+      <rect x="59.7" y="310" width="99.7" height="34" rx="4.4"/>
+      <rect x="159.4" y="310" width="125.2" height="34" rx="4.4"/>
+      <rect x="284.5" y="310" width="118.7" height="34" rx="4.4"/>
+      <rect x="-25.3" y="344" width="126.1" height="34" rx="4.4"/>
+      <rect x="100.8" y="344" width="97.6" height="34" rx="4.4"/>
+      <rect x="198.4" y="344" width="99.2" height="34" rx="4.4"/>
+      <rect x="297.6" y="344" width="98.6" height="34" rx="4.4"/>
+      <rect x="97.8" y="378" width="102.4" height="34" rx="4.4"/>
+      <rect x="200.2" y="378" width="97.8" height="34" rx="4.4"/>
+    </g>
+    <g fill="#FFFDF0" stroke="#D9C88A" stroke-width="0.6">
+      <rect x="106.6" y="7.8" width="84.1" height="26.4" rx="5.7"/>
+      <rect x="198.2" y="7.8" width="111.5" height="26.4" rx="5.7"/>
+      <rect x="45.8" y="41.8" width="86" height="26.4" rx="5.7"/>
+      <rect x="139.5" y="41.8" width="85.8" height="26.4" rx="5.7"/>
+      <rect x="232.9" y="41.8" width="118.3" height="26.4" rx="5.7"/>
+      <rect x="-31.2" y="75.8" width="92.3" height="26.4" rx="5.7"/>
+      <rect x="68.7" y="75.8" width="125.9" height="26.4" rx="5.7"/>
+      <rect x="202.2" y="75.8" width="111.9" height="26.4" rx="5.7"/>
+      <rect x="321.7" y="75.8" width="97.2" height="26.4" rx="5.7"/>
+      <rect x="-58.3" y="109.8" width="126.1" height="26.4" rx="5.7"/>
+      <rect x="75.3" y="109.8" width="128.2" height="26.4" rx="5.7"/>
+      <rect x="211.1" y="109.8" width="126.4" height="26.4" rx="5.7"/>
+      <rect x="345.2" y="109.8" width="82.3" height="26.4" rx="5.7"/>
+      <rect x="-69" y="143.8" width="120" height="26.4" rx="5.7"/>
+      <rect x="58.6" y="143.8" width="115.7" height="26.4" rx="5.7"/>
+      <rect x="181.9" y="143.8" width="93.4" height="26.4" rx="5.7"/>
+      <rect x="282.9" y="143.8" width="126.6" height="26.4" rx="5.7"/>
+      <rect x="-68.7" y="177.8" width="89.9" height="26.4" rx="5.7"/>
+      <rect x="28.9" y="177.8" width="95.2" height="26.4" rx="5.7"/>
+      <rect x="131.7" y="177.8" width="105.7" height="26.4" rx="5.7"/>
+      <rect x="245" y="177.8" width="114.7" height="26.4" rx="5.7"/>
+      <rect x="367.3" y="177.8" width="93.2" height="26.4" rx="5.7"/>
+      <rect x="-42.5" y="211.8" width="100.4" height="26.4" rx="5.7"/>
+      <rect x="65.5" y="211.8" width="124.1" height="26.4" rx="5.7"/>
+      <rect x="197.2" y="211.8" width="118.4" height="26.4" rx="5.7"/>
+      <rect x="323.2" y="211.8" width="119.4" height="26.4" rx="5.7"/>
+      <rect x="-75.7" y="245.8" width="96.1" height="26.4" rx="5.7"/>
+      <rect x="28.1" y="245.8" width="99.9" height="26.4" rx="5.7"/>
+      <rect x="135.5" y="245.8" width="82.2" height="26.4" rx="5.7"/>
+      <rect x="225.4" y="245.8" width="98.5" height="26.4" rx="5.7"/>
+      <rect x="331.5" y="245.8" width="119.9" height="26.4" rx="5.7"/>
+      <rect x="19" y="279.8" width="101.5" height="26.4" rx="5.7"/>
+      <rect x="128.1" y="279.8" width="84.1" height="26.4" rx="5.7"/>
+      <rect x="219.7" y="279.8" width="120.7" height="26.4" rx="5.7"/>
+      <rect x="348" y="279.8" width="113.5" height="26.4" rx="5.7"/>
+      <rect x="-68.3" y="313.8" width="124.2" height="26.4" rx="5.7"/>
+      <rect x="63.5" y="313.8" width="92.1" height="26.4" rx="5.7"/>
+      <rect x="163.2" y="313.8" width="117.6" height="26.4" rx="5.7"/>
+      <rect x="288.3" y="313.8" width="111.1" height="26.4" rx="5.7"/>
+      <rect x="-21.5" y="347.8" width="118.5" height="26.4" rx="5.7"/>
+      <rect x="104.6" y="347.8" width="90" height="26.4" rx="5.7"/>
+      <rect x="202.2" y="347.8" width="91.6" height="26.4" rx="5.7"/>
+      <rect x="301.4" y="347.8" width="91" height="26.4" rx="5.7"/>
+      <rect x="101.6" y="381.8" width="94.8" height="26.4" rx="5.7"/>
+      <rect x="204" y="381.8" width="90.2" height="26.4" rx="5.7"/>
+    </g>
+    <g fill="#B24E8A" stroke="#5A1F45" stroke-width="0.7">
+      <ellipse cx="149.9" cy="25.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="277.5" cy="25.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="94.5" cy="50.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="204.4" cy="59.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="292.6" cy="59.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="28.1" cy="93.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="122" cy="93.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="261.9" cy="93.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="364.8" cy="84.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="-17" cy="118.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="166.2" cy="127.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="310.5" cy="118.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="365.3" cy="118.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="-30" cy="161.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="117" cy="152.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="225.1" cy="161.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="319.3" cy="161.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="-45.2" cy="195.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="104.7" cy="186.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="188.6" cy="186.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="334.9" cy="195.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="433.7" cy="186.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="3.4" cy="229.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="103.6" cy="220.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="280.3" cy="220.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="355.1" cy="220.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="-10.3" cy="263.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="48.6" cy="254.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="180.3" cy="263.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="274.5" cy="254.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="359.3" cy="254.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="72.1" cy="297.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="148.1" cy="297.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="276.5" cy="297.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="426.9" cy="297.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="-4.9" cy="331.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="114.7" cy="322.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="192" cy="322.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="330.9" cy="322.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="61.5" cy="356.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="146.4" cy="356.2" rx="9.2" ry="6.6"/>
+      <ellipse cx="265.4" cy="365.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="323.1" cy="365.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="145.9" cy="399.8" rx="9.2" ry="6.6"/>
+      <ellipse cx="275.5" cy="390.2" rx="9.2" ry="6.6"/>
+    </g>
+    <g fill="#3D1230">
+      <circle cx="151.7" cy="25.2" r="2.1"/>
+      <circle cx="279.3" cy="25.2" r="2.1"/>
+      <circle cx="96.3" cy="49.6" r="2.1"/>
+      <circle cx="206.2" cy="59.2" r="2.1"/>
+      <circle cx="294.4" cy="59.2" r="2.1"/>
+      <circle cx="29.9" cy="93.2" r="2.1"/>
+      <circle cx="123.8" cy="93.2" r="2.1"/>
+      <circle cx="263.7" cy="93.2" r="2.1"/>
+      <circle cx="366.6" cy="83.6" r="2.1"/>
+      <circle cx="-15.2" cy="117.6" r="2.1"/>
+      <circle cx="168" cy="127.2" r="2.1"/>
+      <circle cx="312.3" cy="117.6" r="2.1"/>
+      <circle cx="367.1" cy="117.6" r="2.1"/>
+      <circle cx="-28.2" cy="161.2" r="2.1"/>
+      <circle cx="118.8" cy="151.6" r="2.1"/>
+      <circle cx="226.9" cy="161.2" r="2.1"/>
+      <circle cx="321.1" cy="161.2" r="2.1"/>
+      <circle cx="-43.4" cy="195.2" r="2.1"/>
+      <circle cx="106.5" cy="185.6" r="2.1"/>
+      <circle cx="190.4" cy="185.6" r="2.1"/>
+      <circle cx="336.7" cy="195.2" r="2.1"/>
+      <circle cx="435.5" cy="185.6" r="2.1"/>
+      <circle cx="5.2" cy="229.2" r="2.1"/>
+      <circle cx="105.4" cy="219.6" r="2.1"/>
+      <circle cx="282.1" cy="219.6" r="2.1"/>
+      <circle cx="356.9" cy="219.6" r="2.1"/>
+      <circle cx="-8.5" cy="263.2" r="2.1"/>
+      <circle cx="50.4" cy="253.6" r="2.1"/>
+      <circle cx="182.1" cy="263.2" r="2.1"/>
+      <circle cx="276.3" cy="253.6" r="2.1"/>
+      <circle cx="361.1" cy="253.6" r="2.1"/>
+      <circle cx="73.9" cy="297.2" r="2.1"/>
+      <circle cx="149.9" cy="297.2" r="2.1"/>
+      <circle cx="278.3" cy="297.2" r="2.1"/>
+      <circle cx="428.7" cy="297.2" r="2.1"/>
+      <circle cx="-3.1" cy="331.2" r="2.1"/>
+      <circle cx="116.5" cy="321.6" r="2.1"/>
+      <circle cx="193.8" cy="321.6" r="2.1"/>
+      <circle cx="332.7" cy="321.6" r="2.1"/>
+      <circle cx="63.3" cy="355.6" r="2.1"/>
+      <circle cx="148.2" cy="355.6" r="2.1"/>
+      <circle cx="267.2" cy="365.2" r="2.1"/>
+      <circle cx="324.9" cy="365.2" r="2.1"/>
+      <circle cx="147.7" cy="399.2" r="2.1"/>
+      <circle cx="277.3" cy="389.6" r="2.1"/>
+    </g>
+  </g>
+  <g id="luftblase">
+    <circle cx="240.3" cy="173.4" r="11" fill="#FFFFFF" fill-opacity="0.88" stroke="#1B1B1B" stroke-width="2.2"/>
+    <circle cx="240.3" cy="173.4" r="7.9" fill="none" stroke="#9AA0A6" stroke-width="0.8"/>
+    <ellipse cx="237" cy="169.7" rx="2.2" ry="1.2" fill="#C9CED3" transform="rotate(-40 237 169.7)"/>
+  </g>
+  </g>
+  <circle cx="200" cy="200" r="186" fill="none" stroke="#3A3A3A" stroke-width="3"/>
+</svg>

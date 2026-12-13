@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zelle, Gewebe, Organ, Organismus
+description: "An Pflanze und Mensch die Ebenen Zelle, Gewebe, Organ, Organsystem und Organismus ordnen."
+competencies: [organisationsebenen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie wird aus Zellen eine Pflanze?
+    blocks:
+      - type: figure
+        image: images/zoom-leiste-cm.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange, hervorgehoben, mit Zeiger darüber), Millimeter (blau), Mikrometer (violett) und, blass gestrichelt, Nanometer (grün)."
+        caption: "Die Größenleiste. Beim Herauszoomen wandert der Zeiger von µm (Tausendstel Millimeter) über mm bis cm."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Du hast Zellen unter dem Mikroskop gesehen. Eine einzelne Zelle ist winzig. Eine Pflanze ist groß und besteht aus
+          Millionen Zellen. Wie arbeiten die Zellen zusammen? Wir zoomen heraus. Bei jedem Schritt entsteht etwas Größeres aus dem Kleineren. Jeden Schritt
+          nennt man eine **Ebene**.
+  - type: section
+    id: pflanze
+    title: Die Ebenen an einer Pflanze
+    blocks:
+      - type: figure
+        image: images/zelle-pflanze.svg
+        alt: "Schema einer Pflanzenzelle mit brauner Zellwand, großer blauer Vakuole, violettem Zellkern und grünen Chloroplasten."
+        caption: "Ebene 1: Die Zelle ist der kleinste Baustein."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: figure
+        image: images/pflanze-2-gewebe.svg
+        alt: "Viele gleiche grüne Pflanzenzellen liegen dicht nebeneinander in Reihen."
+        caption: "Ebene 2: Viele gleiche Zellen mit derselben Aufgabe bilden ein Gewebe."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Warum bilden Zellen Gewebe? Viele gleiche Zellen schaffen eine Aufgabe besser als eine einzelne, wie viele
+          Hände beim Tragen. Muskelzellen sind zum Beispiel lang, können sich zusammenziehen und sind fest miteinander verbunden. Viele davon nebeneinander
+          ziehen stark. Das Herz ist so ein Muskel: Es pumpt das Blut durch den Körper. Hautzellen liegen dicht an dicht, denn sonst kämen Schmutz und Keime durch Lücken. Blattzellen haben viele Chloroplasten und bilden Zucker.
+          Jeder Bau passt zur Aufgabe. Auch eine Wurzel ist ein Organ: Sie hält die Pflanze fest und nimmt Wasser aus dem Boden auf.
+      - type: definition
+        term: Ebene
+        explanation: Eine Stufe im Aufbau eines Lebewesens, von der Zelle bis zum ganzen Lebewesen.
+      - type: definition
+        term: Gewebe
+        explanation: Viele Zellen mit gleichem Bau und gleicher Aufgabe, zum Beispiel das Blattgewebe oder das Deckgewebe eines Blatts.
+      - type: figure
+        image: images/pflanze-3-blatt.svg
+        alt: "Ein grünes Laubblatt mit Stiel, Mittelrippe und Seitenadern."
+        caption: "Ebene 3: Ein Blatt besteht aus mehreren Geweben. Es ist ein Organ."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Organ
+        explanation: "Mehrere Gewebe, die zusammen eine Aufgabe erfüllen, die ein Gewebe allein nicht schafft. Das Blatt bildet zum Beispiel mit Licht, Wasser und Kohlenstoffdioxid Traubenzucker. Dafür arbeiten drei Gewebe zusammen: Die Haut schützt vor Austrocknen. Im Blattgrün-Gewebe liegen die Chloroplasten, hier entsteht der Zucker. Die Leitungsbahnen, die Adern des Blatts, bringen Wasser hin und Zucker weg. Das Blatt ist flach und dünn, damit viel Licht auftrifft."
+      - type: figure
+        image: images/pflanze-4-spross.svg
+        alt: "Ein Spross: ein aufrechter grüner Stängel mit vier Blättern und einer Blütenknospe an der Spitze."
+        caption: "Ebene 4: Stängel, Blätter und Blüten bilden das Sprosssystem. Es trägt die Blätter ins Licht. Es ist ein Organsystem."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Organsystem
+        explanation: Mehrere Organe, die gemeinsam eine größere Aufgabe erfüllen, zum Beispiel die Verdauung. Der Mund zerkleinert, der Magen mischt, der Darm nimmt Nährstoffe auf. Keines schafft das allein.
+      - type: figure
+        image: images/pflanze-5-pflanze.svg
+        alt: "Eine ganze Pflanze mit verzweigten braunen Wurzeln unter der Erde und grünem Spross mit Blüten darüber."
+        caption: "Ebene 5: Das Wurzelsystem hält die Pflanze fest und nimmt Wasser auf, das Sprosssystem bringt Blätter ins Licht. Beide arbeiten zusammen. Die ganze Pflanze ist ein Organismus."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Organismus
+        explanation: Ein ganzes Lebewesen, in dem alle Teile zusammenarbeiten.
+  - type: section
+    id: mensch
+    title: Dieselben Ebenen beim Menschen
+    blocks:
+      - type: text
+        text: |
+          Beim Menschen ist es genauso. Muskelzellen bilden Muskelgewebe. Der Magen ist ein Organ aus mehreren Geweben.
+          Die Speiseröhre ist ein Schlauch, der den Bissen zum Magen bringt. Der Magen mischt die Nahrung. Der Darm liegt in vielen Schlingen, damit er lang genug ist, um Nährstoffe aufzunehmen. Mit der Leber und anderen Organen bilden sie das Verdauungssystem. Alle Organsysteme
+          zusammen ergeben den ganzen Menschen.
+      - type: labelled-figure
+        image: images/koerper-verdauung-mit-umriss.svg
+        alt: "Umriss eines Menschen von vorn. Darin liegen die Verdauungsorgane: Speiseröhre von oben bis zum Magen, rechts im Bild der Magen, darunter der Darm in Schlingen. Marken: 1 Speiseröhre, 2 Magen, 3 Darm."
+        caption: "Das Verdauungssystem im Körper. Der Magen ist ein Organ."
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 22, text: Speiseröhre }
+          - { marker: "2", x: 59, y: 34.5, text: Magen }
+          - { marker: "3", x: 47, y: 45, text: Darm }
+        source: "eigene Zeichnung (Körperumriss aus lernapps/biologie-koerper)"
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: ebenen-ordnen
+        text: Ein Regenwurm kam auf dieser Seite nicht vor. Ordne seine Teile von der kleinsten zur größten Ebene.
+        items:
+          - Eine Zelle der Regenwurm-Haut
+          - Das Deckgewebe des Regenwurms
+          - Der Darm des Regenwurms
+          - Der Verdauungssystem des Regenwurms aus Mund, Darm und After
+          - Der ganze Regenwurm
+        explanation: "Zellen bilden das Gewebe, Gewebe den Darm als Organ, Organe den Verdauungssystem als Organsystem, alle Organsysteme den ganzen Regenwurm."
+      - type: matching
+        id: beispiele-ebenen
+        text: Welcher Ebene gehört jedes Beispiel an?
+        pairs:
+          - left: "Ein Wurzelhaar der Kresse"
+            right: "Zelle"
+          - left: "Das Muskelgewebe im Herzen"
+            right: "Gewebe"
+          - left: "Die Haut"
+            right: "Organ"
+          - left: "Das Verdauungssystem"
+            right: "Organsystem"
+          - left: "Eine Kressepflanze"
+            right: "Organismus"
+        explanation: "Ein Wurzelhaar ist eine einzige Zelle. Das Muskelgewebe besteht aus gleichen Zellen, die Haut aus mehreren Geweben."
+      - type: single-choice
+        id: moehre
+        text: "Eine Möhre ist die Wurzel der Möhrenpflanze. Sie besteht aus Speichergewebe, Leitungsbahnen und einer Haut. Auf welcher Ebene steht die Möhre?"
+        options:
+          - text: "Gewebe, denn die Möhre besteht aus vielen gleichen Zellen."
+            correct: false
+            info: "Alles besteht aus vielen Zellen. Ein Gewebe besteht nur aus gleichartigen Zellen."
+          - text: "Organ, denn mehrere Gewebe arbeiten in der Möhre zusammen."
+            correct: true
+            info: "Eine Wurzel hat mehrere Gewebe mit gemeinsamer Aufgabe. Das ist ein Organ."
+          - text: "Organismus, denn die Möhre lebt und wächst in der Erde."
+            correct: false
+            info: "Lebendig sind auch Zellen und Gewebe. Ein Organismus ist die ganze Pflanze."
+        explanation: "Mehrere Gewebe mit gemeinsamer Aufgabe bilden ein Organ."
+      - type: single-choice
+        id: herzmuskel
+        text: "Herzmuskelzellen sind lang, ziehen sich zusammen und sind fest miteinander verbunden. Was folgt daraus für das Herz?"
+        options:
+          - text: Viele solche Zellen als Gewebe ziehen gemeinsam stark und pumpen das Blut durch den Körper.
+            correct: true
+            info: "Gleicher Bau, gleiche Aufgabe: Zusammen sind die Zellen stark genug."
+          - text: Jede Zelle pumpt für sich allein, die Verbindung zu den anderen ist unwichtig.
+            correct: false
+            info: "Erst die feste Verbindung lässt viele Zellen gemeinsam ziehen."
+          - text: Die Zellen liegen locker und weit auseinander, das Herz ist darum ein Speicher.
+            correct: false
+            info: "Fest verbunden und zusammenziehbar passt zum gemeinsamen Pumpen, nicht zum Speichern."
+        explanation: "Der Bau der Zellen passt zur Aufgabe des Gewebes und des Organs."
+  - type: section
+    id: rueckblick
+    title: Rückblick auf das Kapitel
+    blocks:
+      - type: note
+        title: Das kannst du jetzt
+        blocks:
+          - type: text
+            text: |
+              Du kannst Tierzelle und Pflanzenzelle vergleichen. Du kannst die Ebenen Zelle, Gewebe, Organ, Organsystem und
+              Organismus ordnen, an der Pflanze und am Menschen. Jede Ebene besteht aus Teilen der Ebene darunter.

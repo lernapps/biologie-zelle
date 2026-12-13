@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Leben unter dem Mikroskop
+summary: Du lernst das Mikroskop kennen und stellst es richtig ein.
+pages: [kennzeichen, mikroskop, praeparat]
+selfAssessment:
+  pages:
+    - exercises:
+        - /leben-unter-dem-mikroskop/kennzeichen/#lebewesen-auswahl
+        - /leben-unter-dem-mikroskop/kennzeichen/#lebewesen-zaehlen
+        - /leben-unter-dem-mikroskop/kennzeichen/#hefe-teig
+    - exercises:
+        - /leben-unter-dem-mikroskop/mikroskop/#teile-benennen
+        - /leben-unter-dem-mikroskop/mikroskop/#zellen-im-sichtfeld
+        - /leben-unter-dem-mikroskop/mikroskop/#objektiv-erkennen
+    - exercises:
+        - /leben-unter-dem-mikroskop/praeparat/#kreise-deuten
+        - /leben-unter-dem-mikroskop/praeparat/#versuch-planen
+        - /leben-unter-dem-mikroskop/praeparat/#echte-laenge

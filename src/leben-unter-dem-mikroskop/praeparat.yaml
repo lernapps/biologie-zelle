@@ -1,0 +1,210 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwiebelhaut sehen und zeichnen
+description: "Ein Frischpräparat aus Zwiebelhaut herstellen und davon eine beschriftete Zeichnung nach Regeln anfertigen."
+competencies: [praeparat-und-zeichnung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was siehst du hier?
+    blocks:
+      - type: figure
+        image: images/zwiebel-40x-foto.jpg
+        alt: "Mikrofoto von Zwiebelhaut, stark vergrößert: lange, eckige Zellen liegen dicht nebeneinander. Die Zellwände sind dunkle Linien. In einigen Zellen liegt ein dunkler, runder Fleck: der Zellkern."
+        caption: "Zwiebelhaut unter dem Mikroskop, stark vergrößert. Die Zellwände sind dunkle Linien, die Zellkerne dunkle Flecken."
+        source: "https://commons.wikimedia.org/wiki/File:Onion_Epidermis_Cells_W.M._40x_-_183.jpg (verkleinert)"
+        author: loganrickert
+        licence: CC-BY-2.0
+      - type: figure
+        image: images/zoom-leiste-um.svg
+        alt: "Eine Größenleiste mit vier Abschnitten: Zentimeter (orange), Millimeter (blau), Mikrometer (violett, hervorgehoben, mit Zeiger darüber) und, blass gestrichelt, Nanometer (grün)."
+        caption: "Die Größenleiste. Eine Zwiebelzelle ist etwa 0,3 mm lang, das sind 300 µm. Darum steht der Zeiger auf µm."
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Das ist ein **Frischpräparat**: ein Stück Zwiebelhaut, das du frisch auf einen **Objektträger** legst, eine kleine
+          Glasplatte. Es ist so dünn, dass Licht hindurchgeht. Dann siehst du die **Zellen**, die kleinsten Bausteine der
+          Pflanze. Die dunklen Linien sind ihre Zellwände, die dunklen Flecken die Zellkerne, die Steuerzentren der Zellen. Was Zellwand, Zellkern und Zellplasma genau tun, erfährst du auf der nächsten Seite.
+          Wie kommst du zu so einem Präparat?
+  - type: section
+    id: praeparat
+    title: So stellst du das Präparat her
+    blocks:
+      - type: text
+        text: |
+          1. Eine erwachsene Person schneidet die Zwiebel in Viertel. Du löst ein dickes, fleischiges Blatt heraus.
+          2. Ziehe mit der Pinzette von der Innenseite ein hauchdünnes Häutchen ab. Die Pinzette fasst das Häutchen, ohne es zu zerreißen.
+          3. Lege es in einen Tropfen Wasser auf den Objektträger und streiche es glatt.
+          4. Setze das Deckglas schräg an und lasse es langsam sinken.
+          5. Sauge überschüssiges Wasser am Rand mit Filterpapier ab, damit nichts wegschwimmt und keine Luftblasen bleiben.
+          6. Schaue zuerst mit dem kleinsten Objektiv.
+
+          **Warum so?** Das Häutchen ist hauchdünn, damit Licht hindurchgeht und nur eine Schicht Zellen im Bild liegt. Zellen brauchen Wasser: Trocknen sie aus, schrumpfen sie und sehen anders aus. Das Deckglas
+          drückt das Wasser flach, damit das Bild überall scharf ist, und schützt das Objektiv vor Wasser. Du setzt es
+          schräg an, damit die Luft entweichen kann. Sonst bleiben Luftblasen. Sie sehen aus wie helle Kreise mit dunklem Rand.
+      - type: definition
+        term: Frischpräparat
+        explanation: Ein Präparat aus frischem, lebendem Material. Es liegt in Wasser auf dem Objektträger und wird nicht haltbar gemacht.
+      - type: definition
+        term: Deckglas
+        explanation: Ein sehr dünnes Glasplättchen. Es liegt über dem Präparat und hält es flach.
+  - type: section
+    id: zeichnen
+    title: So zeichnest du, was du siehst
+    blocks:
+      - type: labelled-figure
+        image: images/zeichnung-gut.svg
+        alt: "Eine Zeichnung mit fünf Zwiebelzellen in zwei Reihen. Jede Zelle hat einen runden Zellkern. Drei gerade, waagerechte Linien führen nach rechts. Marken: 1 Zellwand, 2 Zellkern, 3 Zellplasma. Unten sind Striche für Titel und Vergrößerung."
+        caption: "So sieht eine Zeichnung nach den Regeln aus. In deinem Heft stehen die Wörter direkt rechts neben den Linien."
+        legend: true
+        labels:
+          - { marker: "1", x: 85.4, y: 24.4, text: Zellwand }
+          - { marker: "2", x: 85.4, y: 31.1, text: Zellkern }
+          - { marker: "3", x: 85.4, y: 56.9, text: Zellplasma }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Eine biologische Zeichnung zeigt, was wichtig ist. Dafür gelten Regeln:
+
+          - Zeichne mit einem spitzen Bleistift nur Umrisse, denn Ausmalen und Schraffur verdecken, was man erkennen soll.
+          - Zeichne wenige, typische Zellen, denn so bleibt die Zeichnung klar.
+          - Beschrifte mit geraden, waagerechten Linien, die sich nicht kreuzen, denn so ist klar, welches Wort zu welchem Teil gehört.
+          - Schreibe darunter einen Titel und die Vergrößerung, denn so weiß jeder, was und wie groß es ist, zum Beispiel „Zwiebelhaut, 100-fach“. Das Bild ist dann 100-mal so groß wie in Wirklichkeit. Eine Länge in der Zeichnung teilst du darum durch 100, dann hast du die echte Länge.
+
+          **Dunkler Fleck im Bild?** Dreh das Okular: Wandert der Fleck mit, sitzt er im Okular. Schiebe den Objektträger: Wandert er mit, sitzt er auf dem Präparat. Wandert er bei keinem von beiden mit, sitzt er im Objektiv.
+  - type: section
+    id: versuch
+    title: Mach es selbst
+    blocks:
+      - type: note
+        title: Versuch für die Klasse mit der Lehrkraft
+        blocks:
+          - type: text
+            text: |
+              Du brauchst eine Zwiebel, Pinzette, Objektträger, Deckglas, Wasser, Iod-Kaliumiodid-Lösung und ein Mikroskop.
+              **Sicherheit:** Das Messer benutzt nur ein Erwachsener. Iod-Lösung gibt es nur in der Schule mit deiner
+              Lehrkraft und mit Schutzbrille. Sie darf nicht an Haut, Augen oder in den Mund und macht Flecken. Gläser
+              können brechen. Trage das Mikroskop mit zwei Händen. Wasche danach die Hände.
+
+              Iod färbt den Zellkern gelb-braun. Er ist sonst fast durchsichtig und kaum zu sehen, darum färbt man ihn an. Das Iod kommt so ans Präparat: Ein Tropfen am Deckglasrand, am anderen Rand saugt das Filterpapier ihn durch, so musst du das Deckglas nicht abheben.
+              Wer allergisch auf Iod ist, arbeitet mit Wasser.
+
+              Plane den Versuch selbst. Schreibe auf: **Vermutung** (Was erwartest du?), **Variable** (Was änderst du?),
+              **Kontrolle** (Womit vergleichst du?) und nach dem Versuch das **Ergebnis**. Ändere nur eine Sache, sonst weißt du nicht, was gewirkt hat. Beispiel: Du vermutest, dass Salz Zellen schrumpfen lässt. Variable: mit oder ohne Salz im Wasser. Kontrolle: ein Präparat nur mit Wasser.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: kreise-deuten
+        text: "In deinem Präparat siehst du runde Kreise, die nicht zu den Zellen passen: innen hell und außen mit dunklem Rand. Was ist die wahrscheinlichste Ursache?"
+        material:
+          - type: figure
+            image: images/zwiebel-40x.svg
+            alt: "Ein runder Blick durchs Mikroskop mit Zwiebelhaut-Zellen wie Backsteine, jede mit einem violetten Zellkern. Rechts oben liegt ein heller Kreis mit dunklem Rand."
+            caption: Ein Blick durchs Mikroskop.
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        options:
+          - text: "Das sind Zellen, die sich gerade geteilt haben und noch rund sind."
+            correct: false
+            info: "Zellen der Zwiebelhaut sind eckig und liegen in einer Schicht. Die Kreise liegen darüber."
+          - text: "Beim Auflegen des Deckglases wurde Luft im Wasser eingeschlossen."
+            correct: true
+            info: "Das sind Luftblasen. Du vermeidest sie, wenn du das Deckglas schräg ansetzt."
+          - text: "Das sind Zellkerne, die in der Zwiebelhaut besonders groß geworden sind."
+            correct: false
+            info: "Zellkerne sind dunkel gefüllt und liegen in den Zellen. Die Kreise sind innen hell."
+        explanation: "Helle Kreise mit dunklem Rand sind Luftblasen."
+      - type: single-choice
+        id: fleck-ort
+        text: "Im Sichtfeld sitzt ein dunkler Fleck. Er bleibt an derselben Stelle, wenn du den Objektträger verschiebst. Er dreht sich mit, wenn du das Okular drehst. Wo sitzt er?"
+        options:
+          - text: "Im Präparat, zum Beispiel als besonders dunkler Zellkern."
+            correct: false
+            info: "Ein Fleck im Präparat würde mit dem Objektträger wandern."
+          - text: "Im Okular, zum Beispiel als Staubkorn auf der Linse."
+            correct: true
+            info: "Was sich mit dem Okular dreht, sitzt im Okular."
+          - text: "Auf dem Deckglas, zum Beispiel als Fingerabdruck."
+            correct: false
+            info: "Ein Fleck auf dem Deckglas würde wie das Präparat wandern."
+        explanation: "Der Fleck verrät seinen Ort: Er bewegt sich mit dem Teil, an dem er sitzt."
+      - type: single-choice
+        id: ohne-deckglas
+        text: "Mia legt statt des hauchdünnen Häutchens ein dickes Stück Zwiebel unter das Mikroskop. Das Bild ist dunkel, und die Zellen liegen übereinander. Warum?"
+        options:
+          - text: Das Licht kommt von unten und muss durch das Stück hindurch. Durch ein dickes Stück geht kaum Licht, und mehrere Schichten liegen im Bild übereinander.
+            correct: true
+            info: "Ein Präparat muss dünn sein, sonst kommt kein Licht durch und die Schichten verdecken sich."
+          - text: Das dicke Stück vergrößert die Zellen zu stark, darum wird das Bild dunkel.
+            correct: false
+            info: "Vergrößern können nur die Linsen. Das Bild ist dunkel, weil zu wenig Licht durchkommt."
+          - text: Die Blende ist zu weit offen, die Zellen verschwinden im Licht.
+            correct: false
+            info: "Mit zu viel Licht ist das Bild hell, nicht dunkel. Hier ist das Stück zu dick."
+        explanation: "Die Lampe leuchtet von unten, darum muss ein Präparat dünn sein."
+      - type: matching
+        id: versuch-planen
+        text: "Du vermutest: Iod macht die Zellkerne einer Zwiebelhaut sichtbar. Ordne die Teile des Versuchs zu. Eine Möglichkeit rechts gehört zu keinem Teil."
+        distractors: [Ein zweites Häutchen mit doppelt so viel Iod]
+        pairs:
+          - left: "Vermutung"
+            right: "Mit Iod sehe ich die Zellkerne besser."
+          - left: "Variable"
+            right: "Das Iod, das ich zugebe oder weglasse."
+          - left: "Kontrolle"
+            right: "Ein zweites Häutchen, nur mit Wasser."
+          - left: "Ergebnis"
+            right: "Mit Iod sind die Kerne gelb-braun, ohne kaum zu sehen."
+        explanation: "Eine Kontrolle unterscheidet sich vom Versuch nur in der Variablen."
+      - type: multiple-choice
+        id: zeichenfehler
+        text: "Diese Zeichnung folgt nicht allen Regeln für biologische Zeichnungen. Welche Fehler siehst du? Wähle alle richtigen aus."
+        material:
+          - type: figure
+            image: images/zeichnung-fehler.svg
+            alt: "Eine Zeichnung mit fünf Zwiebelzellen. Die Zellen sind dicht schraffiert, die Zellkerne bleiben als helle Kreise sichtbar. Zwei der drei Beschriftungslinien sind schräg und kreuzen sich. Unten sind Striche für Titel und Vergrößerung."
+            caption: Eine Zeichnung mit Fehlern.
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        options:
+          - text: "Die Zeichnung müsste bunt ausgemalt sein."
+            correct: false
+            info: "Biologische Zeichnungen werden nicht ausgemalt."
+          - text: "Die Zellen sind schraffiert."
+            correct: true
+            info: "Es gibt nur Umrisse. Schraffur verdeckt, was man erkennen soll."
+          - text: "Es müssten alle Zellen des Bildes gezeichnet sein."
+            correct: false
+            info: "Man zeichnet nur wenige, typische Zellen."
+          - text: "Zwei Beschriftungslinien kreuzen sich."
+            correct: true
+            info: "Beschriftungslinien sind gerade und kreuzen sich nicht."
+        explanation: "Eine gute Zeichnung hat nur Umrisse und klare, gerade Beschriftungslinien."
+      - type: number
+        id: echte-laenge
+        text: "Auf deiner Zeichnung mit der Angabe „100-fach“ ist eine Zelle 30 mm lang. Wie lang ist sie in Wirklichkeit, in mm? Tippe die Zahl, mit Komma."
+        answer: 0.3
+        tolerance: 0.01
+        mistakes:
+          - { answer: 3000, message: "Du hast mal 100 gerechnet. Die Zeichnung ist vergrößert, also teilst du." }
+          - { answer: 30, message: "Das ist die Länge auf der Zeichnung. In Wirklichkeit ist die Zelle viel kleiner." }
+        hint: "Teile die Länge auf der Zeichnung durch die Vergrößerung."
+        explanation: "30 mm : 100 = 0,3 mm. Das passt zu einer Zwiebelzelle."
+  - type: section
+    id: rueckblick
+    title: Rückblick auf das Kapitel
+    blocks:
+      - type: note
+        title: Das kannst du jetzt
+        blocks:
+          - type: text
+            text: |
+              Du stellst ein Zwiebelhaut-Präparat her und zeichnest es nach Regeln. Als Nächstes vergleichst du Zellen von
+              Pflanze und Tier.
