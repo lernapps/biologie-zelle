@@ -58,6 +58,8 @@
 
 ## 3. Prinzipien des Fachs (aus #417)
 
+- **Struktur und Funktion zuerst (Mensch, Nachtrag 7).** Zu jedem Teil erklärt die Seite vollständig und kindgerecht,
+  wie es gebaut ist, wozu es dient und warum es so gebaut ist, bevor eine Frage dazu kommt.
 - **Erst beobachten, dann erklären.** Jedes Kapitel beginnt, wo es geht, mit etwas, das man sehen, messen oder
   ausprobieren kann (virtuelles Mikroskop, Nährstoffnachweis, Puls messen, Keimungsversuch).
 - **Experimente planen die Lernenden mit:** Vermutung, Variable, Kontrolle, Ergebnis. Diese vier Wörter in allen
@@ -73,7 +75,7 @@
   Körperumriss, Netz oder Kreislauf, Steckbrief mit Vergleichstabelle, Zeitleiste). Wer ein Bild zuerst baut, das
   andere Explainer auch zeigen, legt Name, Farben und Aussehen fest und meldet es dem Orchestrator. Gemeinsam sind:
   - **Körperumriss** (zuerst #410; dann #411, #412, #413, #414): derselbe neutrale Umriss, Organsysteme werden
-    eingezeichnet.
+    eingezeichnet. Die Organsysteme selbst kommen, wo möglich, aus vorhandenen freien Zeichnungen (Nachtrag 3).
   - **Zoom mit Größenleiste** (zuerst #403; dann #404, #405).
   - **Steckbrief mit Vergleichstabelle** (zuerst #406; dann #407, #415, #416).
   - **Kreislauf- und Netzpfeile** (zuerst #405 Stoffbilanz und #415 Nahrungsnetz; abstimmen über den Orchestrator).
@@ -83,6 +85,12 @@
 ## 4. Aufgaben und Rückmeldungen
 
 - Jede Seite außer einer Wiederholung hat eine Pflichtübung, wie die Runtime es verlangt.
+- **Keine trivialen Übungen (Mensch, 2026-12-08):** Eine Übung, deren Antwort jedes Kind ohne die Seite weiß, macht
+  die Seite lächerlich (Beispiel: „Was passiert, wenn ich einer Pflanze die Wurzel abschneide?“). Jede Übung verlangt
+  etwas, das die Seite lehrt. Mindestens die Hälfte der Übungen einer Seite verlangt Anwenden, Erklären oder Deuten
+  (Anforderungsbereich II/III): ein neuer Fall, eine Beobachtung oder Messung deuten, eine Vorhersage begründen, einen
+  Fehler in einer Aussage finden, zwei Fälle vergleichen. Falsche Antworten sind Fehlvorstellungen, die Kinder
+  wirklich haben, keine absurden Optionen.
 - **Rückmeldung sagt, warum.** Jede falsche Antwort mit typischem Fehler bekommt einen eigenen Hinweis. Typische
   Fehlvorstellungen der Biologie gehören hinein (z. B. „Pflanzen holen ihre Nahrung aus dem Boden“, „Pflanzen atmen
   nicht“, „Wale sind Fische“).
@@ -119,6 +127,7 @@ Recherche mit.
   Genehmigung“, unklare Lizenz, Bilder aus Suchmaschinen ohne Lizenzseite. Prüf die Lizenz auf der Seite der
   einzelnen Datei, nicht auf der Startseite der Sammlung.
 - **Gute Quellen** (Lizenz je Datei prüfen):
+  - Klexikon (https://klexikon.zum.de): Texte CC BY-SA 4.0, Bilder mit Lizenz je Dateiseite (Nachtrag 2);
   - Wikimedia Commons, besonders „Featured“/„Quality images“ und die Kategorien zu Mikroskopie und Arten;
   - Biodiversity Heritage Library und historische Lehrtafeln (meist gemeinfrei);
   - Servier Medical Art (CC BY 4.0, Zellen, Organe, Anatomie als Zeichnung);
@@ -141,8 +150,14 @@ Recherche mit.
 
 ### Selbst zeichnen und 3D: mit einem Fable-Agenten
 
-- **Was du selbst zeichnen lässt:** Schemata, Modelle, Prozesse, Kreisläufe, Zoom-Stufen, Körperumriss,
-  Vergleichsbilder, also alles, was ein Foto nicht zeigt oder vereinfachen muss.
+- **Vorhandenes vor Neuem (Mensch, 2026-12-08):** Auch für Schemata, Anatomie und Körperbilder suchst du zuerst
+  eine gute, frei lizenzierte Zeichnung (Klexikon, Commons, Servier, NIH BioArt, die gemeinfreien Schemata von
+  LadyofHats/Mariana Ruiz Villarreal). Gibt es eine, nimmst du sie, auch wenn sie nicht genau im Stil deiner anderen
+  Bilder ist. Beschriftung setzt du auf Deutsch über Marker und Legende (`labelled-figure`), nicht im Bild.
+- **Was du selbst zeichnen lässt:** nur, was es in brauchbarer Qualität und Lizenz nicht gibt: eigene Modelle und
+  Simulationen, Prozesse und Kreisläufe deiner Geschichte, Zoom-Stufen, Vergleichsbilder. Bearbeite lieber eine
+  vorhandene Vorlage (Farben, Ausschnitt, Ebenen), als neu zu zeichnen. Schreib im Plan unter „Key decisions“ zu jeder
+  neuen Zeichnung, welche Vorlagen du geprüft hast und warum keine passte.
 - **Zeichnen, Illustrieren und 3D gibst du einem Agenten mit dem Modell Fable** (Werkzeug `Agent` mit
   `model: "fable"`). Du zeichnest nicht selbst. Gib ihm einen vollständigen Auftrag: Zweck und Aussage des Bildes,
   Zielgruppe (Alter), Format (SVG, Größe, viewBox), festgelegte Farben und Formen aus diesen Regeln, Beschriftung über
@@ -192,7 +207,8 @@ Recherche mit.
   `plan done --answer "Orchestrator: …"` ein, damit die Retrospektive sie von menschlichen Antworten trennt.
 - **Prüfen durch Dritte:** Zwei Prüfer startest du selbst, bevor du „Veröffentlichen“ meldest: einer in der Rolle der
   Lernenden (Alter der Welle), einer fachlich (Biologie). Beide über die Musterseite **und** über die ganze App; die
-  meisten Funde liegen zwischen den Seiten. Ihre Funde und deine Änderungen stehen im PR.
+  meisten Funde liegen zwischen den Seiten. Ihre Funde und deine Änderungen stehen im PR. Beide bekommen zusätzlich
+  den Prüfauftrag **„Anspruch der Übungen“** aus Nachtrag 4, wörtlich.
 - **Prüfen über Eigenschaften:** Probier per Skript alle möglichen Antworten jeder Übung durch. Leite falsche Antworten
   aus der richtigen ab; jede muss scheitern. Typische Fehler müssen paarweise unterscheidbar sein.
 - **Geteilte Komponenten:** Nach jeder Änderung alle Kapitel bei 360 und 1280 px ansehen (kleine Playwright-Skripte).
@@ -203,4 +219,122 @@ Recherche mit.
 
 ## Nachträge
 
-(noch keine)
+**1 · 2026-12-08 · Neue Bausteine in app-templates (Orchestrator)**
+- Es entstehen der Block `model-3d` (3D-Betrachter für GLB, lädt auf Klick, eigenes Budget) und ein Ausbau von
+  `ordering` (Ziehen und Tastatur, Einträge mit Bild, `layout: list | timeline | cycle`, Gruppen `{ group: [ … ] }`,
+  `mistakes` mit falschen Folgen). Bis zur Veröffentlichung: heutiges `ordering`, im Plan „ordering+“ vermerken;
+  3D wie in Abschnitt 5. Der Orchestrator meldet die Version.
+
+**2 · 2026-12-08 · Klexikon als Quelle (Mensch)**
+- Das **Klexikon** (https://klexikon.zum.de) und das MiniKlexikon sind eine gute Quelle für Kinder von 5 bis 15
+  Jahren: Fakten, Sprachniveau und Bilder.
+- **Texte** stehen unter CC BY-SA 4.0, wie unsere Inhalte. Schreib trotzdem eigene Sätze für deine Seite. Übernimmst
+  oder bearbeitest du einen Satz oder Absatz, nenne Artikel, Link und Lizenz in der Medienübersicht bzw. im Nachweis
+  der Seite.
+- **Bilder** haben jedes eine eigene Lizenz: Öffne die Dateiseite (`/wiki/Datei:…`) und prüf sie dort, wie in
+  Abschnitt 5. Die meisten kommen von Wikimedia Commons; nenne dann die Commons-Seite und den Urheber als Quelle.
+
+**3 · 2026-12-08 · Vorhandene Bilder vor neuen Zeichnungen (Mensch)**
+- „Wir sollten nichts neu erfinden, wo es schon gute Quellen gibt.“ Abschnitt 5 ist angepasst: Erst eine gute, frei
+  lizenzierte Zeichnung suchen und nehmen (Klexikon, Commons, Servier, NIH BioArt, LadyofHats). Nur was es nicht
+  gibt, lässt du von Fable zeichnen, und dann am besten als Bearbeitung einer Vorlage.
+- Beispiel: Für das Skelett gibt es `Human bones.svg` (Klexikon „Skelett“, CC BY-SA 3.0, Kazukiokumura) und
+  `Human skeleton front en.svg` (gemeinfrei, LadyofHats). Beide sind besser als eine neue Zeichnung.
+- CC BY-SA 3.0 und 2.x darfst du übernehmen und bearbeiten. Die Bearbeitung steht dann unter CC BY-SA 4.0, wie
+  unsere Inhalte. Nenne Urheber, ursprüngliche Lizenz und Bearbeitung im Nachweis.
+- Prüf deine schon gebauten Seiten: Jede selbst gezeichnete Abbildung, für die es eine gute Vorlage gibt, ersetzt du.
+
+**4 · 2026-12-08 · Anspruch der Übungen (Mensch)**
+- Neue Regel in Abschnitt 4: keine trivialen Übungen, mindestens die Hälfte im Anforderungsbereich II/III, falsche
+  Antworten aus echten Fehlvorstellungen.
+- Beide Prüfer (Lernende und Fachprüfer) bekommen diesen Auftrag zusätzlich, wörtlich:
+
+  > Prüf jede Übung der App auf ihren Anspruch. Beantworte für jede: (1) Könnte ein Kind der Klasse <Stufe> sie
+  > richtig lösen, ohne die Seite gelesen zu haben, nur mit Alltagswissen, aus dem Titel oder durch Ausschluss
+  > absurder Optionen? Dann ist sie trivial. (2) Was muss man dafür können: wiedergeben, anwenden, erklären oder deuten?
+  > (3) Sind die falschen Antworten Fehlvorstellungen, die Kinder wirklich haben? Melde jede triviale Übung mit Zitat
+  > und einem Vorschlag, was sie stattdessen fragen könnte: einen neuen Fall, eine Beobachtung deuten, eine Vorhersage
+  > begründen. Melde je Seite den Anteil der Übungen, die mehr als Wiedergabe verlangen.
+
+- Prüf die Übungen deiner schon gebauten Seiten selbst nach dieser Regel, bevor du weiterbaust, und ersetz triviale.
+
+**5 · 2026-12-08 · 3D-Modelle und neue Tooling-Version (Orchestrator)**
+- **Version:** `@lernapps/tooling` 0.24.1 bringt `@lernapps/app-templates` 0.39.0 und die neuen Prüftexte (Lernende
+  fragen nach trivialen Übungen; neuer Prüftext `subject.md` für den Fachprüfer, ein Sub-Agent in der Rolle einer
+  Fachlehrkraft). Heb deine App mit `npx --no -- lernapps update` darauf (vorher `.epic/` kurz wegschieben, falls es
+  abbricht) und lies danach `AGENTS.md` und die geänderten Skills. Nachtrag 4 bleibt zusätzlich gültig.
+- **3D ist eine Option von `labelled-figure`**, kein eigener Block. Nachtrag 1 und der Abschnitt „3D“ in Abschnitt 5
+  sind damit überholt, soweit sie `model-3d` nennen:
+  ```yaml
+  - type: labelled-figure
+    image: images/zelle.svg        # Poster: Modell von vorn, Marker an den Teilen
+    alt: …
+    caption: …
+    source: …
+    licence: …
+    model: models/zelle.glb
+    labels:
+      - { x: 44, y: 46, node: Zellkern, text: Zellkern }   # node = Name des Teils im Modell
+  ```
+  - Datei `src/models/<name>.glb` (glTF 2.0 binär) und daneben `src/models/<name>.yaml` mit `title`, `source`,
+    `author`, `licence` (alle Pflicht).
+  - In der App: `npm install --save-dev --save-exact three@0.187.0`.
+  - Der Build bricht ab: Marker ohne `node`, `node` fehlt im Modell oder doppelt, Modell unbenutzt oder ohne Nachweis,
+    Nachladen von außen oder Dekoder (Draco, meshopt, KTX2), über 3 MB (Warnung ab 1,5 MB), 150 000 Dreiecke, Texturen
+    über 2048 px.
+  - Ohne JavaScript und vor dem Klick zeigt die Seite das Poster mit Markern und Legende. Der Klick lädt three.js und
+    das Modell. Drehen, Zoomen, Teile ein- und ausblenden.
+  - Übung „Benenne die Teile“: `matching` mit der Abbildung als `material`, `legend: false`, `pairsFrom: material`.
+    Das Modell zeigt nur.
+  - Beispiel: lernapps/app-templates `test/fixtures/explainer-biology`.
+  - Nachtrag 3 gilt auch hier: Prüf zuerst freie Modelle (NIH 3D, Sketchfab nur CC BY/CC BY-SA/CC0,
+    Smithsonian 3D CC0). Fable baut nur, was es nicht gibt. Die Teile brauchen eindeutige Namen (`node`).
+  - 3D nur, wo der Raum der Inhalt ist. Prüf es auf einem schwachen Gerät (Playwright mit CPU-Drosselung); ungeprüft
+    ist der Lauf auf echten Schul-Tablets.
+- **Reihenfolge-Übung** (`ordering+`): kommt nicht in diesem Release. Bleib beim heutigen `ordering` und deinen
+  Markierungen `# ordering+`.
+
+
+**6 · 2026-12-08 · BodyParts3D für 3D-Anatomie (Mensch)**
+- Für 3D-Modelle des menschlichen Körpers ist **BodyParts3D** (DBCLS, CC BY-SA 2.1 JP) die erste Quelle, alternativ
+  **Z-Anatomy** (CC BY-SA 4.0, darauf aufgebaut). Jedes Teil hat einen anatomischen Namen; du nimmst nur die Teile,
+  die du brauchst, vereinfachst sie und gibst jedem Marker einen eindeutigen `node`. Bearbeitung unter CC BY-SA 4.0,
+  Nachweis in `src/models/<name>.yaml` mit Quelle, Urheber, ursprünglicher Lizenz und Bearbeitung.
+- Nur Skelett, Gelenke und einzelne Organe (z. B. Herz und Lunge in #411, Auge in #412). Keine Geschlechtsorgane,
+  kein ganzer Körper mit Weichteilen.
+- Grenzen wie in Nachtrag 5; unter 1,5 MB je Modell anstreben. Prüf jedes Modell in vier Drehungen: Jeder Marker sitzt
+  in mindestens einer Ansicht sichtbar am richtigen Teil, auch nach dem Drehen ist das Innere erkennbar.
+- #410 wird erst mit 3D veröffentlicht (Skelett, Schulter- und Ellbogengelenk).
+- Ergänzung (aus #407): **Poster und Modell zeigen dieselbe Ansicht.** Der Betrachter setzt jeden Marker im Modell auf
+  den Punkt des Teils, der den Poster-Koordinaten am nächsten liegt. Ein anderes Poster (z. B. ein Längsschnitt)
+  lässt Marker im Modell übereinanderrutschen. Darum: Poster = Rendering der ersten Modell-Ansicht; eine Zeichnung
+  (Schnitt, Schema) steht als eigene Abbildung daneben. Legendentexte kurz (nur der Name des Teils), die Erklärung
+  steht im Text. Bei 360 px prüfen, dass der Knopf „3D-Modell laden“ keine Marker verdeckt.
+
+**7 · 2026-12-08 · Struktur und Funktion (Mensch)**
+- „Im gesamten Fach Biologie ist es immer wichtig, dass der Zusammenhang zwischen Struktur und Funktion klar wird.
+  Das heißt auch, dass dieser logisch von Anfang bis zum jeweiligen Ende kindgerecht erklärt wird, bevor Fragen dazu
+  kommen.“ Das gilt für jede Seite jedes Explainers und geht allen anderen Regeln zu Aufbau und Übungen vor.
+- **Auf jeder Seite:** Zu jedem Teil, das die Seite zeigt oder benennt (Organ, Zellteil, Blütenteil, Knochen, Gelenk,
+  Organell …), steht im Text, wie es gebaut ist und wozu es dient, und **warum** es gerade so gebaut ist („weil …,
+  darum …“). Die Kette ist vollständig: vom Bau über den Grund bis zur Aufgabe, ohne Sprung. Ein Name ohne Funktion
+  oder eine Funktion ohne Bau reicht nicht.
+- **Reihenfolge:** Erst die ganze Erklärung, dann die Übungen. Keine Übung fragt einen Zusammenhang ab, den die Seite
+  vorher nicht vollständig erklärt hat. Auch der Einstieg verrät keinen Zusammenhang, den die Seite erst später
+  erklärt, und fragt ihn nicht ab.
+- **Kindgerecht:** in der Sprache der Stufe, mit einem Bild oder Vergleich aus dem Alltag, wo es hilft (z. B.
+  Darmzotten: viel Fläche wie ein Handtuch; Gelenkknorpel: glatt wie Eis), und mit dem Hinweis, wo der Vergleich
+  nicht passt.
+- **Übungen:** Mindestens eine Übung je Seite verlangt, von einem Bau auf eine Funktion zu schließen oder umgekehrt,
+  an einem Fall, der nicht auf der Seite steht.
+- **Prüfen:** Geh jede Seite deiner App durch und schreib für dich eine Tabelle Teil | Bau | Funktion | Grund | Stelle
+  im Text | Übung dazu. Jede leere Zelle ist ein Fund. Beide Prüfer bekommen diese Frage zusätzlich zu ihrem
+  Prüftext: „Ist für jedes Teil erklärt, wie Bau und Aufgabe zusammenhängen, vollständig und vor jeder Frage dazu?“
+
+
+**8 · 2026-12-12 · Bilder, wenn Wikimedia drosselt (Orchestrator)**
+- Commons, die Wikipedia-API und Openverse antworten aus der Umgebung oft mit 429 (gemeinsame Proxy-Adresse). Dann:
+  1. **Fotos von Arten: iNaturalist** (erreichbar): `https://api.inaturalist.org/v1/observations?taxon_name=<Art>&photo_license=cc0,cc-by,cc-by-sa&quality_grade=research&per_page=20`; Datei über `photos[].url` mit `large` (1024 px) oder `original` statt `square` auf `inaturalist-open-data.s3.amazonaws.com`. `license_code` → `licence` (SPDX), `attribution` → `author`, Quelle = Beobachtungs-URL. Jedes Foto selbst ansehen.
+  2. **GBIF** (`api.gbif.org/v1/occurrence/search?mediaType=StillImage&…`) als Ausweichquelle, Lizenz je Bild prüfen.
+  3. **Commons** über den Web-Fetch-Agenten (Agent-Werkzeug, Typ `web-fetch`), eine Datei nach der anderen, mit Pausen.
+  4. Erst dann Fable.
