@@ -315,14 +315,15 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version
+- [x] (skipped: Squash-Merge nach main macht der Orchestrator) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: Erst nach dem Merge durch den Orchestrator möglich) Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -333,6 +334,31 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Die Zelle: Zoom ins Lebendige"
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Von der Kerze zur Zelle: Woran erkennst du ein Lebewesen? Du stellst ein Mikroskop scharf, siehst Zwiebelhaut und
+  Mundschleimhaut und lernst, wie Zellen zu Geweben, Organen und ganzen Lebewesen werden. Mit Bildern, zwei 3D-Zellen
+  und Aufgaben mit sofortiger Rückmeldung.
+url: https://lernapps.github.io/biologie-zelle/   # TODO: Adresse aus dem Lauf "deploy" nach der Veröffentlichung eintragen, nicht ableiten
+topics:
+  - { title: "Ist eine Kerze lebendig?", path: leben-unter-dem-mikroskop/kennzeichen/ }
+  - { title: "Das Mikroskop kennenlernen", path: leben-unter-dem-mikroskop/mikroskop/ }
+  - { title: "Zwiebelhaut sehen und zeichnen", path: leben-unter-dem-mikroskop/praeparat/ }
+  - { title: "Tierzelle und Pflanzenzelle", path: von-der-zelle-zum-organismus/tierzelle-pflanzenzelle/ }
+  - { title: "Von der Zelle zum Lebewesen", path: von-der-zelle-zum-organismus/ebenen/ }
+keywords: [Zelle, Mikroskop, Zwiebelhaut, Tierzelle, Pflanzenzelle, Gewebe, Organ, Lebewesen, Kennzeichen des Lebendigen]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-zelle
+commit: TODO nach dem Merge die volle Id des Commits auf main eintragen
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
@@ -343,10 +369,21 @@ Geschichte: keine feste Rahmenhandlung (Klasse 5-6: ein Ort/Aufgabe genügt); wi
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Commit; Recherche, Plan, Musterseite und Veröffentlichen bestanden (Veröffentlichen zweimal: nach Nachtrag 7 neu). Veröffentlichen mit Ja des Menschen. Merge, Katalogeintrag und Schließen des Issues liegen bei Orchestrator und Mensch.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Sechs Nachträge und fünf weitere Anweisungen des Orchestrators (im Namen des Menschen), weit über dem Ziel von drei: Klexikon als Quelle, vorhandene Bilder vor eigenen, Übungsniveau, Tooling 0.24.1 und 3D als beschriftete Abbildung, Poster und Legenden, Struktur und Funktion, drei kleine Lücken, Anhebung auf Tooling 0.26.1, Stopp, Ja zur Veröffentlichung.
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Medienübersicht zeigte nur `licence`: Urheber dort eingetragen (bis Tooling 0.26, jetzt `author`).
+- Musterseite: `mikroskop` statt `kennzeichen`.
+- Reihenfolge der Richtigantworten bei Auswahlfragen von Hand gesetzt, weil die Optionen nicht gemischt werden.
+- Adresse der App im Entwurf aus Repository-Namen abgeleitet: vor dem Eintrag durch die Adresse aus dem Lauf `deploy` ersetzen.
+- Textmenge pro Seite liegt über dem Hinweis-Wert (360 bis 605 Wörter): bewusst, weil Struktur und Funktion vor den Übungen erklärt sein müssen.
+- Prüfläufe der Lernenden und der Fachlehrkraft liefen mit Modell-Agenten, nicht mit Kindern.

@@ -121,3 +121,16 @@ Fakten übernehmen, keine Sätze. Fachlich geprüft durch den Fachprüfer vor Ve
   (Bau, Aufgabe, Warum), steht als Liste im Text.
 - 3D-Modelle: Die Marker sitzen selbst auf dem Teil (`node`). `x`/`y` gelten nur für das Poster, das auch eine Zeichnung sein darf.
 - Mehrfachauswahl: Jede `info` sagt etwas Wahres über die Option selbst, kein „richtig“ oder „falsch“.
+
+## Aufgaben je Seite (Stand der ersten Version)
+
+| Seite | Aufgaben (id, Art) |
+|---|---|
+| kennzeichen | `lebewesen-auswahl` (Mehrfachauswahl), `kennzeichen-zuordnen` (Zuordnung mit Ablenkern), `lebewesen-zaehlen` (Zahl), `hefe-teig` (Mehrfachauswahl), `keimling`, `tasthaare` (Bau → Aufgabe) |
+| mikroskop | `teile-benennen` (Zuordnung), `zellen-im-sichtfeld` (Zahl), `zu-dunkel`, `objektiv-erkennen` (Zahl), `muenze` (Bau → Folge) |
+| praeparat | `kreise-deuten`, `fleck-ort`, `ohne-deckglas` (dickes Stück statt Häutchen), `versuch-planen` (Zuordnung), `zeichenfehler` (Mehrfachauswahl), `echte-laenge` (Zahl) |
+| tierzelle-pflanzenzelle | `pflanzenzelle-benennen` (Zuordnung), `tom-kern`, `kartoffel-gruen`, `topfpflanze` (Bau → Aufgabe), `zellen-pro-mm` (Zahl) |
+| ebenen | `ebenen-ordnen` (Reihenfolge), `beispiele-ebenen` (Zuordnung), `moehre`, `herzmuskel` (Bau → Aufgabe) |
+
+Jede Seite endet mit einem Block `ausblick` bzw. `rueckblick`. Der Abschnitt `pflanzenteile` auf `tierzelle-pflanzenzelle` erklärt alle Zellteile
+als Liste mit Bau, Aufgabe und „Warum so?“. Kapitel 3 (Bakterien, Viren) ist nicht gebaut.
